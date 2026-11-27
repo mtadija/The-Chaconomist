@@ -1,21 +1,58 @@
 {
- "izracunato": "2026-11-27T16:00:00+01:00",
+ "izracunato": "2026-11-27T16:22:00+01:00",
  "prag_izvora": 30,
  "izvori_merenje": {
   "021.rs": {
    "citira": {
     "srbija:SL": 1,
-    "srbija:SNS": 1
+    "srbija:SNS": 2,
+    "srbija:institucije": 2,
+    "srbija:ostale_stranke": 1
    },
    "komentar": 0,
-   "n": 2,
+   "n": 4,
    "naslov_jaci": 0,
    "oblasti": {
-    "srbija": 2
+    "srbija": 4
+   }
+  },
+  "Al Jazeera Balkans": {
+   "citira": {
+    "geopolitika:strucnjaci": 1,
+    "srbija:EU_strani": 1,
+    "svet:zapadne_vlade": 1
+   },
+   "komentar": 1,
+   "n": 3,
+   "naslov_jaci": 0,
+   "oblasti": {
+    "geopolitika": 1,
+    "srbija": 1,
+    "svet": 1
+   }
+  },
+  "Al Jazeera English": {
+   "citira": {
+    "geopolitika:medjunarodne_org": 1,
+    "geopolitika:zalivske_drzave": 1,
+    "svet:EU_institucije": 1,
+    "svet:Iran": 1,
+    "svet:Ukrajina": 1,
+    "svet:strucnjaci": 1,
+    "svet:zalivske_drzave": 1,
+    "svet:zapadne_vlade": 5
+   },
+   "komentar": 1,
+   "n": 6,
+   "naslov_jaci": 0,
+   "oblasti": {
+    "geopolitika": 1,
+    "svet": 5
    }
   },
   "B92": {
    "citira": {
+    "srbija:EU_strani": 1,
     "srbija:SL": 1,
     "srbija:SNS": 1,
     "svet:Rusija": 1,
@@ -23,11 +60,37 @@
     "svet:zapadne_vlade": 1
    },
    "komentar": 0,
-   "n": 4,
+   "n": 5,
    "naslov_jaci": 2,
    "oblasti": {
-    "srbija": 2,
+    "srbija": 3,
     "svet": 2
+   }
+  },
+  "BBC na srpskom": {
+   "citira": {
+    "srbija:SL": 1,
+    "srbija:SNS": 1,
+    "srbija:institucije": 1
+   },
+   "komentar": 0,
+   "n": 1,
+   "naslov_jaci": 0,
+   "oblasti": {
+    "srbija": 1
+   }
+  },
+  "Beta": {
+   "citira": {
+    "srbija:SL": 1,
+    "srbija:SNS": 1,
+    "srbija:niko": 1
+   },
+   "komentar": 0,
+   "n": 3,
+   "naslov_jaci": 0,
+   "oblasti": {
+    "srbija": 3
    }
   },
   "Daily News Egypt": {
@@ -47,22 +110,50 @@
   },
   "Danas": {
    "citira": {
-    "srbija:EU_strani": 2,
+    "srbija:EU_strani": 3,
     "srbija:SL": 1,
-    "srbija:SNS": 1,
+    "srbija:SNS": 2,
     "srbija:ostale_stranke": 1,
     "srbija:strucnjaci": 1
    },
    "komentar": 0,
-   "n": 4,
+   "n": 6,
    "naslov_jaci": 1,
    "oblasti": {
-    "srbija": 4
+    "srbija": 6
    }
   },
-  "Nova": {
+  "ECFR": {
    "citira": {
-    "srbija:SL": 1,
+    "geopolitika:niko": 2
+   },
+   "komentar": 2,
+   "n": 2,
+   "naslov_jaci": 0,
+   "oblasti": {
+    "geopolitika": 2
+   }
+  },
+  "Euronews": {
+   "citira": {
+    "svet:EU_institucije": 1,
+    "svet:Iran": 1,
+    "svet:Rusija": 2,
+    "svet:Ukrajina": 1,
+    "svet:medjunarodne_org": 1,
+    "svet:zalivske_drzave": 1,
+    "svet:zapadne_vlade": 5
+   },
+   "komentar": 0,
+   "n": 6,
+   "naslov_jaci": 0,
+   "oblasti": {
+    "svet": 6
+   }
+  },
+  "Euronews Srbija": {
+   "citira": {
+    "srbija:niko": 1,
     "srbija:strucnjaci": 1
    },
    "komentar": 1,
@@ -72,34 +163,286 @@
     "srbija": 2
    }
   },
-  "Security Council Report": {
+  "European Western Balkans": {
+   "citira": {
+    "geopolitika:strucnjaci": 1,
+    "geopolitika:zapadne_vlade": 1
+   },
+   "komentar": 1,
+   "n": 2,
+   "naslov_jaci": 0,
+   "oblasti": {
+    "geopolitika": 2
+   }
+  },
+  "FoNet": {
+   "citira": {
+    "srbija:institucije": 1
+   },
+   "komentar": 0,
+   "n": 1,
+   "naslov_jaci": 0,
+   "oblasti": {
+    "srbija": 1
+   }
+  },
+  "Fox News": {
+   "citira": {
+    "svet:Iran": 1,
+    "svet:Ukrajina": 1,
+    "svet:anonimni": 1,
+    "svet:strucnjaci": 1,
+    "svet:zalivske_drzave": 1,
+    "svet:zapadne_vlade": 2
+   },
+   "komentar": 0,
+   "n": 2,
+   "naslov_jaci": 1,
+   "oblasti": {
+    "svet": 2
+   }
+  },
+  "Informer": {
+   "citira": {
+    "srbija:SNS": 1
+   },
+   "komentar": 0,
+   "n": 1,
+   "naslov_jaci": 1,
+   "oblasti": {
+    "srbija": 1
+   }
+  },
+  "Insajder": {
+   "citira": {
+    "srbija:EU_strani": 1,
+    "srbija:ostale_stranke": 1
+   },
+   "komentar": 0,
+   "n": 2,
+   "naslov_jaci": 0,
+   "oblasti": {
+    "srbija": 2
+   }
+  },
+  "Kurir": {
+   "citira": {
+    "srbija:SL": 1,
+    "srbija:SNS": 1
+   },
+   "komentar": 0,
+   "n": 2,
+   "naslov_jaci": 0,
+   "oblasti": {
+    "srbija": 2
+   }
+  },
+  "Kyiv Independent": {
+   "citira": {
+    "svet:Ukrajina": 1,
+    "svet:anonimni": 1,
+    "svet:zapadne_vlade": 1
+   },
+   "komentar": 0,
+   "n": 1,
+   "naslov_jaci": 0,
+   "oblasti": {
+    "svet": 1
+   }
+  },
+  "Kyiv Post": {
    "citira": {
     "geopolitika:Rusija": 1,
     "geopolitika:Ukrajina": 1,
-    "geopolitika:medjunarodne_org": 1,
-    "geopolitika:zapadne_vlade": 1
+    "geopolitika:zapadne_vlade": 1,
+    "svet:anonimni": 1,
+    "svet:zapadne_vlade": 1
+   },
+   "komentar": 1,
+   "n": 2,
+   "naslov_jaci": 0,
+   "oblasti": {
+    "geopolitika": 1,
+    "svet": 1
+   }
+  },
+  "Meduza": {
+   "citira": {
+    "svet:anonimni": 1,
+    "svet:zapadne_vlade": 1
+   },
+   "komentar": 0,
+   "n": 1,
+   "naslov_jaci": 0,
+   "oblasti": {
+    "svet": 1
+   }
+  },
+  "N1": {
+   "citira": {
+    "srbija:SL": 2,
+    "srbija:SNS": 3,
+    "srbija:institucije": 3,
+    "srbija:niko": 1,
+    "srbija:ostale_stranke": 2,
+    "srbija:strucnjaci": 1
+   },
+   "komentar": 0,
+   "n": 6,
+   "naslov_jaci": 0,
+   "oblasti": {
+    "srbija": 6
+   }
+  },
+  "Nova": {
+   "citira": {
+    "srbija:SL": 1,
+    "srbija:SNS": 1,
+    "srbija:strucnjaci": 1
+   },
+   "komentar": 1,
+   "n": 3,
+   "naslov_jaci": 0,
+   "oblasti": {
+    "srbija": 3
+   }
+  },
+  "RTS": {
+   "citira": {
+    "srbija:EU_strani": 1,
+    "srbija:SL": 1,
+    "srbija:SNS": 1,
+    "srbija:institucije": 4,
+    "srbija:ostale_stranke": 1
+   },
+   "komentar": 0,
+   "n": 8,
+   "naslov_jaci": 0,
+   "oblasti": {
+    "srbija": 8
+   }
+  },
+  "Radar": {
+   "citira": {
+    "srbija:SNS": 1,
+    "srbija:institucije": 1
    },
    "komentar": 1,
    "n": 1,
    "naslov_jaci": 0,
    "oblasti": {
-    "geopolitika": 1
+    "srbija": 1
+   }
+  },
+  "Responsible Statecraft": {
+   "citira": {
+    "geopolitika:zapadne_vlade": 1,
+    "svet:EU_institucije": 1,
+    "svet:zapadne_vlade": 1
+   },
+   "komentar": 2,
+   "n": 2,
+   "naslov_jaci": 0,
+   "oblasti": {
+    "geopolitika": 1,
+    "svet": 1
+   }
+  },
+  "Security Council Report": {
+   "citira": {
+    "geopolitika:Rusija": 1,
+    "geopolitika:Ukrajina": 1,
+    "geopolitika:medjunarodne_org": 2,
+    "geopolitika:zapadne_vlade": 1
+   },
+   "komentar": 2,
+   "n": 2,
+   "naslov_jaci": 0,
+   "oblasti": {
+    "geopolitika": 2
+   }
+  },
+  "TASS": {
+   "citira": {
+    "svet:EU_institucije": 1,
+    "svet:Rusija": 5,
+    "svet:anonimni": 1
+   },
+   "komentar": 0,
+   "n": 7,
+   "naslov_jaci": 0,
+   "oblasti": {
+    "svet": 7
+   }
+  },
+  "Tanjug": {
+   "citira": {
+    "srbija:SL": 1
+   },
+   "komentar": 0,
+   "n": 1,
+   "naslov_jaci": 0,
+   "oblasti": {
+    "srbija": 1
    }
   },
   "Vecernje novosti": {
    "citira": {
     "srbija:EU_strani": 1,
     "srbija:SL": 1,
+    "srbija:institucije": 1,
     "svet:EU_institucije": 1,
     "svet:anonimni": 1,
     "svet:zapadne_vlade": 1
    },
    "komentar": 0,
-   "n": 3,
+   "n": 4,
    "naslov_jaci": 2,
    "oblasti": {
-    "srbija": 2,
+    "srbija": 3,
     "svet": 1
+   }
+  },
+  "Vlada Srbije": {
+   "citira": {
+    "srbija:institucije": 1
+   },
+   "komentar": 0,
+   "n": 1,
+   "naslov_jaci": 0,
+   "oblasti": {
+    "srbija": 1
+   }
+  },
+  "Vreme": {
+   "citira": {
+    "srbija:EU_strani": 1,
+    "srbija:SNS": 1,
+    "srbija:institucije": 2,
+    "srbija:niko": 1
+   },
+   "komentar": 0,
+   "n": 3,
+   "naslov_jaci": 0,
+   "oblasti": {
+    "srbija": 3
+   }
+  },
+  "Xinhua": {
+   "citira": {
+    "geopolitika:anonimni": 1,
+    "geopolitika:zalivske_drzave": 1,
+    "svet:Iran": 1,
+    "svet:niko": 2,
+    "svet:zalivske_drzave": 1,
+    "svet:zapadne_vlade": 1
+   },
+   "komentar": 0,
+   "n": 4,
+   "naslov_jaci": 0,
+   "oblasti": {
+    "geopolitika": 1,
+    "svet": 3
    }
   }
  },
