@@ -147,12 +147,19 @@ function ocena(v,T){
 }
 function aktivne(){return D.vesti.filter(function(v){return !S.procitano[v.id]&&!S.odbaceno[v.id]})}
 
+var KLJUC="chaconomist-stanje",lokalnoRadi=false;
+function ucitajLokalno(){
+  try{var x=JSON.parse(localStorage.getItem(KLJUC)||"{}");["procitano","sacuvano","odbaceno","beleske"].forEach(function(k){if(x[k]&&typeof x[k]==="object")S[k]=x[k]});lokalnoRadi=true}catch(e){lokalnoRadi=false}
+}
+function snimiLokalno(){
+  try{localStorage.setItem(KLJUC,JSON.stringify({procitano:S.procitano,sacuvano:S.sacuvano,odbaceno:S.odbaceno,beleske:S.beleske}));return true}catch(e){obavesti("Ovaj pregledac ne dozvoljava pamcenje, pa se citanje ne belezi.");return false}
+}
 function upis(kol,v,podaci){
-  if(!db)return Promise.resolve(false);
   var p=podaci||{id:v.id,oblast:v.oblast,oznake:v.oznake||[],izvor:v.izvor,naslov:v.naslov,link:v.link,vreme:new Date().toISOString()};
+  if(!db){if(!lokalnoRadi)return Promise.resolve(false);S[kol][v.id]=p;return Promise.resolve(snimiLokalno())}
   return db.doc(kol+"/"+v.id).set(p).then(function(){return true}).catch(function(){obavesti("Upis u bazu nije uspeo. Proveri vezu i pokusaj ponovo.");return false});
 }
-function brisi(kol,id){if(!db)return Promise.resolve();return db.doc(kol+"/"+id).delete().catch(function(){obavesti("Brisanje iz baze nije uspelo.")})}
+function brisi(kol,id){if(!db){if(lokalnoRadi)snimiLokalno();return Promise.resolve()}return db.doc(kol+"/"+id).delete().catch(function(){obavesti("Brisanje iz baze nije uspelo.")})}
 function obavesti(t){var o=document.getElementById("obavest");o.textContent=t;o.hidden=!t}
 
 function karta(v,opc){
@@ -350,11 +357,11 @@ if(window.claude&&window.claude.use){
   var sat=setTimeout(function(){if(!db)obavesti("Baza se jos nije javila: citanje se za sada ne belezi.")},10000);
   window.claude.use("db").then(function(x){
     clearTimeout(sat);
-    if(!x){obavesti("Baza nije dostupna u ovom prikazu: citanje, cuvanje i beleske se ne belezi.");return}
+    if(!x){ucitajLokalno();obavesti(lokalnoRadi?"Procitano, sacuvano i beleske pamte se samo u ovom pregledacu.":"Baza nije dostupna u ovom prikazu: citanje se ne belezi.");crtaj();return}
     db=x;obavesti("");["procitano","sacuvano","odbaceno","beleske"].forEach(slusaj);
     db.doc("podesavanja/profil").onSnapshot(function(d){S.reset=d.exists?(d.data().reset||""):"";crtaj()},function(){});
   });
-}else{obavesti("Pregled bez baze: citanje, cuvanje i beleske se ne belezi.")}
+}else{ucitajLokalno();obavesti(lokalnoRadi?"Javna kopija: procitano, sacuvano i beleske pamte se samo u ovom pregledacu na ovom uredjaju.":"Ovaj pregledac ne dozvoljava pamcenje, pa se citanje ne belezi.")}
 })();
 </script>
 </body>
