@@ -1,0 +1,361 @@
+<!DOCTYPE html>
+<html lang="sr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Chaconomist</title>
+<link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta property="og:title" content="The Chaconomist">
+<meta property="og:description" content="Licni pregled vesti">
+<meta property="og:image" content="https://mtadija.github.io/The-Chaconomist/pregled.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;900&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&display=swap" rel="stylesheet">
+<style>
+/* list: zaglavlje, glavna vest + sporedne u kolonama sa tankim linijama, pa rubrike */
+:root{
+  --papir:#fbfaf7; --mastilo:#16171a; --sivo:#5d6066; --linija:#d5d3cc; --akcenat:#7b1e24; --polje:#f1efe9;
+  --naslov:"Playfair Display","Georgia","Times New Roman",serif;
+  --tekst:"Source Serif 4","Georgia","Times New Roman",serif;
+  --sitno:-apple-system,"Segoe UI","Helvetica Neue",Arial,sans-serif;
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){--papir:#141516;--mastilo:#ecebe6;--sivo:#a3a6ab;--linija:#35373a;--akcenat:#e09a92;--polje:#1e2022;color-scheme:dark}
+}
+:root[data-theme="dark"]{--papir:#141516;--mastilo:#ecebe6;--sivo:#a3a6ab;--linija:#35373a;--akcenat:#e09a92;--polje:#1e2022;color-scheme:dark}
+*{box-sizing:border-box}
+html,body{margin:0}
+body{background:var(--papir);color:var(--mastilo);font-family:var(--tekst);font-size:17px;line-height:1.5}
+a{color:inherit;text-decoration:none}
+a:hover{color:var(--akcenat)}
+:focus-visible{outline:2px solid var(--akcenat);outline-offset:2px}
+.strana{max-width:1160px;margin:0 auto;padding:0 20px 60px}
+.zaglavlje{text-align:center;padding:22px 0 0}
+.traka{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;font:12px/1.4 var(--sitno);color:var(--sivo);text-transform:uppercase;letter-spacing:.06em}
+.ime{font-family:var(--naslov);font-weight:900;font-size:clamp(40px,8vw,84px);line-height:1;margin:10px 0 8px;letter-spacing:-.01em}
+.dvolinija{border-top:3px solid var(--mastilo);border-bottom:1px solid var(--mastilo);height:6px}
+nav{display:flex;flex-wrap:wrap;justify-content:center;gap:4px 18px;padding:9px 0;border-bottom:1px solid var(--mastilo);font:13px/1.6 var(--sitno);text-transform:uppercase;letter-spacing:.05em}
+nav a[aria-current="page"]{color:var(--akcenat);border-bottom:2px solid var(--akcenat)}
+.pokazatelji{display:flex;flex-wrap:wrap;gap:6px 26px;justify-content:center;padding:9px 0;border-bottom:1px solid var(--linija);font:13px/1.4 var(--sitno);color:var(--sivo)}
+.pokazatelji b{color:var(--mastilo);font-variant-numeric:tabular-nums}
+.kursevi{padding:10px 0;border-bottom:1px solid var(--linija);font:13px/1.4 var(--sitno);color:var(--sivo)}
+.kursevi table{max-width:520px;margin:0 auto 4px}
+.kursevi td.br{color:var(--mastilo)}
+.kursevi td.sr{font-weight:600}
+.kursevi p{margin:4px 0 0;text-align:center}
+.obavest{font:13px/1.5 var(--sitno);color:var(--sivo);padding:8px 0;text-align:center}
+h1,h2,h3{font-family:var(--naslov);text-wrap:balance;margin:0}
+.rubrika{font:12px/1.3 var(--sitno);text-transform:uppercase;letter-spacing:.08em;color:var(--akcenat)}
+.gore{display:grid;grid-template-columns:1.7fr 1fr;gap:0;margin-top:22px;border-bottom:1px solid var(--mastilo)}
+.glavna{padding:0 26px 22px 0;border-right:1px solid var(--linija)}
+.glavna h1{font-size:clamp(30px,4.6vw,52px);line-height:1.06;margin:8px 0 12px}
+.glavna .saz{font-size:19px;max-width:62ch}
+.sporedne{padding:0 0 10px 26px}
+.sporedne .vest{padding:0 0 14px;margin-bottom:14px;border-bottom:1px solid var(--linija)}
+.sporedne .vest:last-child{border-bottom:0;margin-bottom:0}
+.sporedne h3{font-size:21px;line-height:1.16;margin:5px 0 6px}
+.sporedne .vest:nth-child(n+3) .saz{display:none}
+.odeljak{margin-top:30px}
+.odeljak>header{display:flex;justify-content:space-between;align-items:baseline;border-top:3px solid var(--mastilo);padding-top:7px;margin-bottom:14px}
+.odeljak>header h2{font-size:24px}
+.odeljak>header a{font:12px var(--sitno);text-transform:uppercase;letter-spacing:.05em;color:var(--sivo)}
+.kolone{display:grid;grid-template-columns:repeat(3,1fr)}
+.kolone .vest{padding:0 20px 18px;border-right:1px solid var(--linija)}
+.kolone .vest:nth-child(3n+1){padding-left:0}
+.kolone .vest:nth-child(3n){border-right:0;padding-right:0}
+.kolone h3{font-size:20px;line-height:1.18;margin:5px 0 6px}
+.lista .vest{padding:16px 0;border-bottom:1px solid var(--linija);max-width:780px}
+.lista h3{font-size:23px;line-height:1.16;margin:5px 0 6px}
+.saz{margin:0 0 8px;max-width:68ch}
+.meta{font:12.5px/1.5 var(--sitno);color:var(--sivo)}
+.meta .v3{color:var(--akcenat);font-weight:600}
+.gledaj{color:var(--akcenat);font-weight:600;text-decoration:underline}
+.nap{font-size:15px;color:var(--sivo);margin:6px 0 8px;padding-left:10px;border-left:2px solid var(--linija);max-width:68ch}
+.dugmad{display:flex;flex-wrap:wrap;gap:6px 14px;margin-top:8px}
+button{font:12.5px/1 var(--sitno);background:none;color:var(--sivo);border:0;border-bottom:1px solid var(--linija);padding:4px 0;cursor:pointer}
+button:hover{color:var(--akcenat);border-color:var(--akcenat)}
+button[aria-pressed="true"]{color:var(--akcenat);border-color:var(--akcenat);font-weight:600}
+button.puno{border:1px solid var(--mastilo);color:var(--mastilo);padding:8px 12px}
+textarea{width:100%;max-width:68ch;margin-top:8px;font:15px/1.4 var(--tekst);background:var(--polje);color:var(--mastilo);border:1px solid var(--linija);padding:8px;min-height:64px}
+.izvori{font:13px/1.5 var(--sitno);color:var(--sivo);margin:6px 0 0;padding:0;list-style:none}
+.izvori li{padding:5px 0;border-top:1px dotted var(--linija)}
+.izvori a{color:var(--mastilo);text-decoration:underline;text-decoration-color:var(--linija)}
+.prazno{color:var(--sivo);font-style:italic;padding:18px 0}
+table{border-collapse:collapse;width:100%;font:13.5px/1.45 var(--sitno)}
+th,td{text-align:left;padding:6px 10px 6px 0;border-bottom:1px solid var(--linija);vertical-align:top}
+th{font-weight:600;color:var(--sivo);text-transform:uppercase;font-size:11.5px;letter-spacing:.05em}
+td.br{font-variant-numeric:tabular-nums;white-space:nowrap}
+.tabela{overflow-x:auto}
+.stanje-procitan{color:var(--mastilo)} .stanje-prazan{color:var(--sivo)} .stanje-nije_procitan{color:var(--akcenat)}
+.stub{display:inline-block;height:8px;background:var(--mastilo);vertical-align:middle;margin-right:8px}
+.uvod{max-width:70ch;margin:0 0 14px}
+.dva{display:grid;grid-template-columns:1fr 1fr;gap:0 30px}
+@media (max-width:820px){
+  .gore{grid-template-columns:1fr}
+  .glavna{padding-right:0;border-right:0;border-bottom:1px solid var(--linija)}
+  .sporedne{padding:16px 0 10px}
+  .kolone{grid-template-columns:1fr}
+  .kolone .vest,.kolone .vest:nth-child(3n+1),.kolone .vest:nth-child(3n){padding:0 0 14px;margin-bottom:14px;border-right:0;border-bottom:1px solid var(--linija)}
+  .dva{grid-template-columns:1fr}
+  body{font-size:16.5px}
+}
+</style>
+</head>
+<body>
+<div class="strana">
+  <div class="zaglavlje">
+    <div class="traka"><span id="datum"></span><span id="osvezeno">Ucitavanje...</span></div>
+    <div class="ime">The Chaconomist</div>
+    <div class="dvolinija"></div>
+  </div>
+  <nav id="nav" aria-label="Pregledi"></nav>
+  <div class="pokazatelji" id="pokazatelji" hidden></div>
+  <div class="kursevi" id="kursevi" hidden></div>
+  <div class="obavest" id="obavest" hidden></div>
+  <main id="sadrzaj"><p class="prazno">Ucitavanje vesti...</p></main>
+</div>
+<script>
+(function(){
+"use strict";
+var OBLASTI=[["srbija","Srbija"],["svet","Svet"],["geopolitika","Geopolitika"],["ekonomija","Ekonomija"],["kupci","Kljucni kupci"],["putovanja","Putovanja"],["ponude","Ponude putovanja"],["razvoj","Licni razvoj"],["komunikacija","Komunikacija"]];
+var IME={};OBLASTI.forEach(function(o){IME[o[0]]=o[1]});
+var D={vesti:[],profil:{},meta:{},izvori:{}};
+var S={procitano:{},sacuvano:{},odbaceno:{},beleske:{},reset:""};
+var db=null,otvorenaBeleska={},DAN=86400000;
+var MESECI=["januar","februar","mart","april","maj","jun","jul","avgust","septembar","oktobar","novembar","decembar"],DANI=["nedelja","ponedeljak","utorak","sreda","cetvrtak","petak","subota"];
+
+function el(t,a,d){var e=document.createElement(t);if(a)for(var k in a){if(k==="text")e.textContent=a[k];else if(k==="cls")e.className=a[k];else e.setAttribute(k,a[k])}
+  (d||[]).forEach(function(c){if(c)e.appendChild(typeof c==="string"?document.createTextNode(c):c)});return e}
+function dt(s){var d=new Date(s);if(isNaN(d))return"";return d.getDate()+"."+(d.getMonth()+1)+". "+("0"+d.getHours()).slice(-2)+":"+("0"+d.getMinutes()).slice(-2)}
+function bezbedan(u){return typeof u==="string"&&u.indexOf("https://")===0}
+function pogled(){var h=(location.hash||"#naslovna").slice(1);return h||"naslovna"}
+
+function tezine(){
+  var f=(D.profil&&D.profil.fokus)||{},ob=f.oblasti||{},jednako=!f.uci;
+  if(S.reset&&D.profil.izracunato&&new Date(S.reset)>new Date(D.profil.izracunato))jednako=true;
+  var t={};OBLASTI.forEach(function(o){t[o[0]]=jednako?1/OBLASTI.length:(ob[o[0]]||0)});
+  return {oblasti:t,oznake:jednako?{}:(f.oznake||{}),izvori:jednako?{}:(f.izvori||{}),uci:!jednako};
+}
+function ocena(v,T){
+  var s=v.vaznost*2+T.oblasti[v.oblast]*9;
+  (v.oznake||[]).forEach(function(o){s+=(T.oznake[o]||0)*6});
+  s+=(T.izvori[v.izvor]||0)*3;
+  var sati=(Date.now()-new Date(v.objavljeno).getTime())/3600000;
+  if(v.oblast!=="ponude")s-=Math.min(Math.max(sati,0),168)/36;
+  if(v.oblast==="kupci")s+=1;
+  return s;
+}
+function aktivne(){return D.vesti.filter(function(v){return !S.procitano[v.id]&&!S.odbaceno[v.id]})}
+
+function upis(kol,v,podaci){
+  if(!db)return Promise.resolve(false);
+  var p=podaci||{id:v.id,oblast:v.oblast,oznake:v.oznake||[],izvor:v.izvor,naslov:v.naslov,link:v.link,vreme:new Date().toISOString()};
+  return db.doc(kol+"/"+v.id).set(p).then(function(){return true}).catch(function(){obavesti("Upis u bazu nije uspeo. Proveri vezu i pokusaj ponovo.");return false});
+}
+function brisi(kol,id){if(!db)return Promise.resolve();return db.doc(kol+"/"+id).delete().catch(function(){obavesti("Brisanje iz baze nije uspelo.")})}
+function obavesti(t){var o=document.getElementById("obavest");o.textContent=t;o.hidden=!t}
+
+function karta(v,opc){
+  opc=opc||{};
+  var a=el("a",{href:bezbedan(v.link)?v.link:"#",target:"_blank",rel:"noopener",text:v.naslov});
+  a.addEventListener("click",function(){if(!S.procitano[v.id]){S.procitano[v.id]={vreme:new Date().toISOString()};upis("procitano",v);setTimeout(crtaj,400)}});
+  var vr=v.vaznost===3?el("span",{cls:"v3",text:"vazno · "}):null;
+  var meta=el("div",{cls:"meta"},[vr,v.izvor+" · "+dt(v.objavljeno)+(v.jezik==="en"?" · engleski":"")+(v.tip&&v.tip!=="vest"?" · "+v.tip:"")]);
+  var deca=[el("div",{cls:"rubrika",text:IME[v.oblast]||v.oblast}),el(opc.h||"h3",null,[a]),el("p",{cls:"saz",text:v.sazetak}),meta];
+  if(opc.puno){
+    if(v.napomena)deca.push(el("p",{cls:"nap",text:v.napomena}));
+    if(v.pokrivanje&&v.pokrivanje.length>1)deca.push(pokrivanje(v));
+  }
+  if(bezbedan(v.gledaj)){var g=el("a",{href:v.gledaj,target:"_blank",rel:"noopener",cls:"gledaj",text:v.gledaj.indexOf("youtube.com")>=0?"Gledaj na YouTube":(v.gledaj.indexOf("ted.com")>=0?"Gledaj na TED":"Gledaj ili slusaj")});deca.push(el("div",{cls:"meta"},[g]))}
+  if(opc.kad)deca.push(el("div",{cls:"meta",text:opc.kad}));
+  var sac=el("button",{type:"button","aria-pressed":S.sacuvano[v.id]?"true":"false",text:S.sacuvano[v.id]?"Sacuvano":"Sacuvaj"});
+  sac.addEventListener("click",function(){if(S.sacuvano[v.id]){delete S.sacuvano[v.id];brisi("sacuvano",v.id)}else{S.sacuvano[v.id]={vreme:new Date().toISOString()};upis("sacuvano",v)}crtaj()});
+  var odb=el("button",{type:"button",text:S.odbaceno[v.id]?"Vrati na listu":"Ne zanima me"});
+  odb.addEventListener("click",function(){if(S.odbaceno[v.id]){delete S.odbaceno[v.id];brisi("odbaceno",v.id)}else{S.odbaceno[v.id]={vreme:new Date().toISOString()};upis("odbaceno",v)}crtaj()});
+  var bel=el("button",{type:"button",text:S.beleske[v.id]&&S.beleske[v.id].tekst?"Beleska ✓":"Beleska"});
+  bel.addEventListener("click",function(){otvorenaBeleska[v.id]=!otvorenaBeleska[v.id];crtaj()});
+  var dug=[sac,odb,bel];
+  if(opc.vrati){var vr2=el("button",{type:"button",text:"Vrati u neprocitano"});vr2.addEventListener("click",function(){delete S.procitano[v.id];brisi("procitano",v.id);crtaj()});dug.push(vr2)}
+  if(!opc.puno&&(v.napomena||(v.pokrivanje&&v.pokrivanje.length>1))){var vise=el("a",{href:"#rubrika-"+v.oblast,cls:"meta",text:v.pokrivanje&&v.pokrivanje.length>1?v.pokrivanje.length+" izvora":"napomena"});dug.push(vise)}
+  deca.push(el("div",{cls:"dugmad"},dug));
+  if(otvorenaBeleska[v.id]||(opc.puno&&S.beleske[v.id]&&S.beleske[v.id].tekst)){
+    var ta=el("textarea",{id:"beleska-"+v.id,"aria-label":"Beleska uz vest",placeholder:"Tvoja beleska uz ovu vest"});
+    ta.value=(S.beleske[v.id]&&S.beleske[v.id].tekst)||"";
+    ta.addEventListener("change",function(){var t=ta.value.trim();if(t){S.beleske[v.id]={tekst:t};upis("beleske",v,{id:v.id,tekst:t,naslov:v.naslov,link:v.link,vreme:new Date().toISOString()})}else{delete S.beleske[v.id];brisi("beleske",v.id)}});
+    deca.push(ta);
+  }
+  return el("article",{cls:"vest"},deca);
+}
+function pokrivanje(v){
+  var ul=el("ul",{cls:"izvori"});
+  v.pokrivanje.forEach(function(p){
+    var a=el("a",{href:bezbedan(p.link)?p.link:"#",target:"_blank",rel:"noopener",text:p.izvor});
+    var red=[a," · "+(p.objavljeno?dt(p.objavljeno):"")+" · "+(p.tip||"vest"),el("br"),"Naslov: "+p.naslov,el("br"),"Citira: "+((p.citira||[]).join(", ")||"nikoga")+(p.naglasak?". Naglasak: "+p.naglasak:"")+(p.naslov_jaci?". Naslov tvrdi vise od teksta.":"")];
+    ul.appendChild(el("li",null,red));
+  });
+  return ul;
+}
+
+function naslovna(m){
+  var T=tezine(),sve=aktivne().map(function(v){return {v:v,o:ocena(v,T)}}).sort(function(a,b){return b.o-a.o});
+  if(!sve.length){m.appendChild(el("p",{cls:"prazno",text:"Nema neprocitanih vesti. Sledece osvezavanje je u 8:30, 12:30 ili 18:00."}));return}
+  var red=OBLASTI.map(function(o){return o[0]}).sort(function(a,b){return T.oblasti[b]-T.oblasti[a]});
+  var slabe=red.slice(Math.ceil(red.length/2));
+  var uzete={},vrh=[sve[0].v];uzete[sve[0].v.id]=1;
+  // oko petine prostora na vrhu: najvaznija vest iz oblasti koje se manje citaju
+  var istr=T.uci?sve.filter(function(x){return slabe.indexOf(x.v.oblast)>=0&&!uzete[x.v.id]}).sort(function(a,b){return b.v.vaznost-a.v.vaznost||b.o-a.o})[0]:null;
+  for(var i=1;i<sve.length&&vrh.length<(istr?4:5);i++){if(!uzete[sve[i].v.id]){vrh.push(sve[i].v);uzete[sve[i].v.id]=1}}
+  if(istr){vrh.push(istr.v);uzete[istr.v.id]=1}
+  var gl=el("div",{cls:"glavna"},[karta(vrh[0],{h:"h1",puno:true})]);
+  var sp=el("div",{cls:"sporedne"},vrh.slice(1).map(function(v){return karta(v)}));
+  m.appendChild(el("section",{cls:"gore"},[gl,sp]));
+  red.forEach(function(k){
+    var uRubrici=sve.filter(function(x){return x.v.oblast===k&&!uzete[x.v.id]});
+    if(!uRubrici.length)return;
+    var n=Math.max(slabe.indexOf(k)>=0?2:3,Math.min(9,Math.round(3+T.oblasti[k]*30)));
+    if(!T.uci)n=6;
+    var sec=el("section",{cls:"odeljak"},[el("header",null,[el("h2",{text:IME[k]}),el("a",{href:"#rubrika-"+k,text:"sve ("+uRubrici.length+")"})]),
+      el("div",{cls:"kolone"},uRubrici.slice(0,n).map(function(x){return karta(x.v)}))]);
+    m.appendChild(sec);
+  });
+}
+function rubrika(m,k){
+  var T=tezine(),l=aktivne().filter(function(v){return v.oblast===k}).sort(function(a,b){return ocena(b,T)-ocena(a,T)});
+  m.appendChild(zag(IME[k]||k,l.length+" neprocitanih"));
+  if(k==="kupci")m.appendChild(el("p",{cls:"uvod meta",text:"Prati se 35 kupaca: prvih 15 pri svakom osvezavanju, ostali jednom dnevno. Spisak je na strani Izvori."}));
+  if(!l.length){var pk=(D.meta.pokrivenost||[]).filter(function(p){return p.oblast===k&&p.stanje==="nije_procitan"});
+    m.appendChild(el("p",{cls:"prazno",text:pk.length?"Rubrika je prazna jer izvori nisu procitani: "+pk.map(function(p){return p.napomena}).join("; ")+".":"Nema neprocitanih vesti u ovoj rubrici."}));return}
+  m.appendChild(el("div",{cls:"lista"},l.map(function(v){return karta(v,{puno:true})})));
+}
+function zag(t,desno){return el("section",{cls:"odeljak"},[el("header",null,[el("h2",{text:t}),el("span",{cls:"meta",text:desno||""})])])}
+function izBaze(m,kol,naslov,prazno,opc){
+  var mapa={};D.vesti.forEach(function(v){mapa[v.id]=v});
+  var ids=Object.keys(S[kol]).filter(function(id){var t=S[kol][id].vreme;return !t||Date.now()-new Date(t).getTime()<30*DAN||kol==="sacuvano"});
+  ids.sort(function(a,b){return String(S[kol][b].vreme||"").localeCompare(String(S[kol][a].vreme||""))});
+  m.appendChild(zag(naslov,ids.length+""));
+  if(!ids.length){m.appendChild(el("p",{cls:"prazno",text:prazno}));return}
+  m.appendChild(el("div",{cls:"lista"},ids.map(function(id){
+    var z=S[kol][id],v=mapa[id]||{id:id,naslov:z.naslov||"(vest vise nije u listi)",link:z.link,izvor:z.izvor||"",oblast:z.oblast||"",oznake:z.oznake||[],sazetak:"",objavljeno:z.vreme,vaznost:1};
+    return karta(v,{puno:true,vrati:opc&&opc.vrati,kad:(opc&&opc.rec||"")+" "+dt(z.vreme)});
+  })));
+}
+function uporedi(m){
+  var l=D.vesti.filter(function(v){return v.pokrivanje&&v.pokrivanje.length>1}).sort(function(a,b){return String(b.objavljeno).localeCompare(String(a.objavljeno))});
+  m.appendChild(zag("Isti dogadjaj, razliciti izvori",l.length+""));
+  m.appendChild(el("p",{cls:"uvod",text:"Dogadjaji koje je procitalo vise izvora, sa naslovom svakog, time koga citira i sta naglasava. Razlike u cinjenicama su u napomeni."}));
+  if(!l.length){m.appendChild(el("p",{cls:"prazno",text:"Jos nema dogadjaja sa vise procitanih izvora."}));return}
+  m.appendChild(el("div",{cls:"lista"},l.map(function(v){return karta(v,{puno:true})})));
+}
+function knjige(m){
+  var l=D.vesti.filter(function(v){return v.tip==="knjiga"}).sort(function(a,b){return String(b.prvi||b.objavljeno).localeCompare(String(a.prvi||a.objavljeno))});
+  m.appendChild(zag("Knjige",l.length+""));
+  m.appendChild(el("p",{cls:"uvod",text:"Predlozi knjiga za licni razvoj i komunikaciju, sa kratkim sazetkom i linkom na snimak gde autor govori o knjizi. Ovde ostaju i kad ih otvoris."}));
+  if(!l.length){m.appendChild(el("p",{cls:"prazno",text:"Jos nema predloga knjiga."}));return}
+  m.appendChild(el("div",{cls:"lista"},l.map(function(v){return karta(v,{puno:true,kad:S.procitano[v.id]?"otvoreno "+dt(S.procitano[v.id].vreme):""})})));
+}
+function tabela(zagl,redovi){
+  var t=el("table"),tr=el("tr");zagl.forEach(function(z){tr.appendChild(el("th",{text:z}))});t.appendChild(el("thead",null,[tr]));
+  var tb=el("tbody");redovi.forEach(function(r){var x=el("tr");r.forEach(function(c){x.appendChild(c&&c.nodeType?c:el("td",{text:c==null?"":String(c)}))});tb.appendChild(x)});
+  t.appendChild(tb);return el("div",{cls:"tabela"},[t]);
+}
+function izvoriStrana(m){
+  var f=(D.profil.fokus)||{},T=tezine();
+  m.appendChild(zag("Sta sam naucio o tvom fokusu",""));
+  var opis=T.uci?"Redosled rubrika i izbor vesti prate ono sto si citao, cuvao i odbacivao u poslednjih 30 dana; novije se racuna jace.":
+    "Sve oblasti su jos jednake. Ucenje pocinje posle 7 dana rada i najmanje 15 zabelezenih citanja (do sada "+(f.dogadjaja||0)+" za "+(f.dana_rada||0)+" dana).";
+  m.appendChild(el("p",{cls:"uvod",text:opis}));
+  var maxw=Math.max.apply(null,OBLASTI.map(function(o){return T.oblasti[o[0]]}))||1;
+  m.appendChild(tabela(["Oblast","Tezina"],OBLASTI.slice().sort(function(a,b){return T.oblasti[b[0]]-T.oblasti[a[0]]}).map(function(o){
+    var td=el("td",{cls:"br"},[el("span",{cls:"stub",style:"width:"+Math.round(T.oblasti[o[0]]/maxw*120)+"px"}),Math.round(T.oblasti[o[0]]*100)+"%"]);return [o[1],td]})));
+  var oz=Object.keys(T.oznake).slice(0,15),iz=Object.keys(T.izvori).slice(0,10);
+  if(oz.length)m.appendChild(el("p",{cls:"uvod meta",text:"Teme koje najvise citas: "+oz.join(", ")+"."}));
+  if(iz.length)m.appendChild(el("p",{cls:"uvod meta",text:"Izvori koje najvise citas: "+iz.join(", ")+"."}));
+  var rb=el("button",{type:"button",cls:"puno",text:"Vrati na pocetno stanje"}),potv=el("span",{cls:"meta"});
+  rb.addEventListener("click",function(){
+    if(rb.getAttribute("data-korak")!=="2"){rb.setAttribute("data-korak","2");rb.textContent="Potvrdi: sve oblasti ponovo jednake";return}
+    if(!db){potv.textContent=" Baza nije dostupna.";return}
+    var sad=new Date().toISOString();
+    db.doc("podesavanja/profil").set({reset:sad}).then(function(){S.reset=sad;crtaj()}).catch(function(){potv.textContent=" Upis nije uspeo."});
+  });
+  m.appendChild(el("p",null,[rb,potv]));
+  m.appendChild(el("p",{cls:"meta uvod",text:"Vracanje ne brise procitano, sacuvano ni beleske. Samo se ucenje racuna od tog trenutka."}));
+
+  m.appendChild(zag("Pokrivenost izvora u poslednjem osvezavanju",D.meta.osvezeno?dt(D.meta.osvezeno):""));
+  if(D.meta.rezime)m.appendChild(el("p",{cls:"uvod",text:D.meta.rezime}));
+  var rec={procitan:"procitan",prazan:"pregledan, nista novo",nije_procitan:"NIJE procitan"};
+  m.appendChild(tabela(["Oblast","Izvor","Stanje","Napomena"],(D.meta.pokrivenost||[]).map(function(p){return [IME[p.oblast]||p.oblast,p.izvor,el("td",{cls:"stanje-"+p.stanje,text:rec[p.stanje]||p.stanje}),p.napomena||""]})));
+  if((D.meta.tumacenja||[]).length){m.appendChild(el("p",{cls:"meta uvod",text:"Tumacenja pri ovom osvezavanju: "+D.meta.tumacenja.join(" ")}))}
+
+  m.appendChild(zag("Izmereno o izvorima","prag "+(D.profil.prag_izvora||30)+" clanaka"));
+  m.appendChild(el("p",{cls:"uvod",text:"Brojke nastaju samo iz clanaka koje je osvezavanje otvorilo. Dok izvor ne skupi dovoljno clanaka, vazi pocetna oznaka iz registra, koja je procena a ne merenje."}));
+  var mer=D.profil.izvori_merenje||{},prag=D.profil.prag_izvora||30;
+  m.appendChild(tabela(["Izvor","Clanaka","Komentar i analiza","Naslov jaci od teksta","Koga citira"],Object.keys(mer).sort(function(a,b){return mer[b].n-mer[a].n}).map(function(k){
+    var x=mer[k],dosta=x.n>=prag,c=Object.keys(x.citira||{}).sort(function(a,b){return x.citira[b]-x.citira[a]}).map(function(q){return q.replace(":"," - ")+" "+x.citira[q]}).join("; ");
+    return [k,x.n+(dosta?"":" / "+prag),dosta?Math.round(x.komentar/x.n*100)+"%":x.komentar,dosta?Math.round(x.naslov_jaci/x.n*100)+"%":x.naslov_jaci,(dosta?"":"nedovoljno podataka; do sada: ")+c]})));
+
+  m.appendChild(zag("Registar izvora",((D.izvori.izvori||[]).length)+""));
+  OBLASTI.forEach(function(o){
+    var l=(D.izvori.izvori||[]).filter(function(i){return i.oblast===o[0]});if(!l.length)return;
+    m.appendChild(el("h3",{text:o[1],style:"font-size:18px;margin:18px 0 6px"}));
+    m.appendChild(tabela(["Izvor","Ko stoji iza","Pocetna oznaka"],l.map(function(i){return [i.naziv+(i.placanje?" (placa se)":""),i.iza||"",i.oznaka||""]})));
+  });
+  m.appendChild(zag("Kljucni kupci",((D.izvori.kupci||[]).length)+""));
+  m.appendChild(tabela(["Red","Sifra","Firma","Proverava se"],(D.izvori.kupci||[]).map(function(k){return [k.red,k.sifra,k.naziv,k.pretrazuje_se?k.ritam:"ne"]})));
+}
+
+function nav(){
+  var n=document.getElementById("nav"),p=pogled();n.textContent="";
+  var st=[["naslovna","Naslovna"]].concat(OBLASTI.map(function(o){return ["rubrika-"+o[0],o[1]]})).concat([["knjige","Knjige"],["uporedi","Uporedi izvore"],["sacuvano","Sacuvano"],["procitano","Procitano"],["izvori","Izvori"]]);
+  st.forEach(function(s){var a=el("a",{href:"#"+s[0],text:s[1]});if(s[0]===p)a.setAttribute("aria-current","page");n.appendChild(a)});
+}
+var ceka=false;
+function crtaj(){
+  var ae=document.activeElement;
+  if(ae&&ae.tagName==="TEXTAREA"&&!ceka){ceka=true;ae.addEventListener("blur",function(){ceka=false;setTimeout(crtaj,50)},{once:true});return}
+  if(ceka)return;
+  nav();kursevi();
+  var m=document.getElementById("sadrzaj"),p=pogled(),akt=document.activeElement&&document.activeElement.id;m.textContent="";
+  if(p.indexOf("rubrika-")===0)rubrika(m,p.slice(8));
+  else if(p==="sacuvano")izBaze(m,"sacuvano","Sacuvano","Nista nije sacuvano. Dugme Sacuvaj je uz svaku vest.",{rec:"sacuvano"});
+  else if(p==="procitano")izBaze(m,"procitano","Procitano u poslednjih 30 dana","Jos nista nije procitano. Klik na naslov otvara clanak i belezi citanje.",{vrati:true,rec:"procitano"});
+  else if(p==="izvori")izvoriStrana(m);
+  else if(p==="uporedi")uporedi(m);
+  else if(p==="knjige")knjige(m);
+  else naslovna(m);
+  if(akt){var e=document.getElementById(akt);if(e)e.focus()}
+}
+function zaglavlje(){
+  var d=new Date();document.getElementById("datum").textContent=DANI[d.getDay()]+", "+d.getDate()+". "+MESECI[d.getMonth()]+" "+d.getFullYear()+".";
+  document.getElementById("osvezeno").textContent=D.meta.osvezeno?"Osvezeno "+dt(D.meta.osvezeno)+" · "+(D.meta.ukupno||D.vesti.length)+" vesti":"";
+  var pk=document.getElementById("pokazatelji"),l=D.meta.pokazatelji||[];pk.textContent="";pk.hidden=!l.length;
+  l.forEach(function(x){pk.appendChild(el("span",{title:(x.izvor||"")+", "+(x.datum||"")},[x.naziv+" ",el("b",{text:x.vrednost})," ("+(x.datum||"")+", "+(x.izvor||"")+")"]))});
+}
+function kursevi(){
+  var k=document.getElementById("kursevi"),x=D.meta.kursevi;k.textContent="";
+  var naNaslovnoj=pogled()==="naslovna";
+  k.hidden=!(x&&x.valute&&x.valute.length&&naNaslovnoj);if(k.hidden)return;
+  k.appendChild(tabela([(x.lista||"Kursna lista NBS")+", "+(x.datum||""),"Kupovni","Srednji","Prodajni"],x.valute.map(function(v){
+    return [v.valuta,el("td",{cls:"br",text:v.kupovni||"nije procitan"}),el("td",{cls:"br sr",text:v.srednji||"nije procitan"}),el("td",{cls:"br",text:v.prodajni||"nije procitan"})]})));
+  if(x.izvor)k.appendChild(el("p",{text:"Dinara za 1 jedinicu valute. "+x.izvor}));
+}
+function ucitaj(put){return fetch(put,{cache:"no-store"}).then(function(r){if(!r.ok)throw new Error(put);return r.json()})}
+function slusaj(kol){
+  db.collection(kol).limit(1000).onSnapshot(function(sn){var m={};sn.docs.forEach(function(d){m[d.id]=d.data()||{}});S[kol]=m;crtaj()},function(){obavesti("Baza trenutno nije dostupna: citanje, cuvanje i beleske se ne prikazuju.")});
+}
+Promise.all([ucitaj("data/vesti.json"),ucitaj("data/profil.json"),ucitaj("data/meta.json"),ucitaj("data/izvori.json")]).then(function(r){
+  D.vesti=r[0];D.profil=r[1];D.meta=r[2];D.izvori=r[3];if(!(D.izvori.kupci||[]).length){OBLASTI=OBLASTI.filter(function(o){return o[0]!=="kupci"})}zaglavlje();crtaj();
+}).catch(function(e){document.getElementById("sadrzaj").textContent="Podaci nisu mogli da se ucitaju ("+e.message+"). Osvezi stranicu.";});
+window.addEventListener("hashchange",function(){crtaj();window.scrollTo(0,0)});
+if(window.claude&&window.claude.use){
+  var sat=setTimeout(function(){if(!db)obavesti("Baza se jos nije javila: citanje se za sada ne belezi.")},10000);
+  window.claude.use("db").then(function(x){
+    clearTimeout(sat);
+    if(!x){obavesti("Baza nije dostupna u ovom prikazu: citanje, cuvanje i beleske se ne belezi.");return}
+    db=x;obavesti("");["procitano","sacuvano","odbaceno","beleske"].forEach(slusaj);
+    db.doc("podesavanja/profil").onSnapshot(function(d){S.reset=d.exists?(d.data().reset||""):"";crtaj()},function(){});
+  });
+}else{obavesti("Pregled bez baze: citanje, cuvanje i beleske se ne belezi.")}
+})();
+</script>
+</body>
+</html>

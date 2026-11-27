@@ -1,0 +1,1334 @@
+{
+ "oblasti": [
+  {
+   "kljuc": "srbija",
+   "naziv": "Srbija"
+  },
+  {
+   "kljuc": "svet",
+   "naziv": "Svet"
+  },
+  {
+   "kljuc": "geopolitika",
+   "naziv": "Geopolitika"
+  },
+  {
+   "kljuc": "ekonomija",
+   "naziv": "Ekonomija"
+  },
+  {
+   "kljuc": "putovanja",
+   "naziv": "Putovanja"
+  },
+  {
+   "kljuc": "ponude",
+   "naziv": "Ponude putovanja"
+  },
+  {
+   "kljuc": "razvoj",
+   "naziv": "Licni razvoj"
+  },
+  {
+   "kljuc": "komunikacija",
+   "naziv": "Komunikacija"
+  }
+ ],
+ "izvori": [
+  {
+   "oblast": "srbija",
+   "naziv": "RTS",
+   "domen": "rts.rs",
+   "iza": "javni servis",
+   "oznaka": "zvanicna linija; pocetna oznaka pre promene vlasti: bliska SNS",
+   "placanje": false,
+   "vrsta": "medij"
+  },
+  {
+   "oblast": "srbija",
+   "naziv": "Tanjug",
+   "domen": "tanjug.rs",
+   "iza": "privatna firma Tacno (Minakord i RTV Pancevo)",
+   "oznaka": "pocetna oznaka: bliska SNS",
+   "placanje": false,
+   "vrsta": "agencija"
+  },
+  {
+   "oblast": "srbija",
+   "naziv": "Beta",
+   "domen": "beta.rs",
+   "iza": "privatna agencija",
+   "oznaka": "nezavisna",
+   "placanje": false,
+   "vrsta": "agencija"
+  },
+  {
+   "oblast": "srbija",
+   "naziv": "FoNet",
+   "domen": "fonet.rs",
+   "iza": "privatna agencija, osnivac Zoran Sekulic (preminuo)",
+   "oznaka": "nezavisna",
+   "placanje": false,
+   "vrsta": "agencija"
+  },
+  {
+   "oblast": "srbija",
+   "naziv": "N1",
+   "domen": "n1info.rs",
+   "iza": "od avgusta 2026. portugalski fond Alpac Capital (vlasnik i Euronews-a)",
+   "oznaka": "pocetna oznaka: kritican prema SNS; pratiti posle promene vlasnika",
+   "placanje": false,
+   "vrsta": "medij"
+  },
+  {
+   "oblast": "srbija",
+   "naziv": "Nova",
+   "domen": "nova.rs",
+   "iza": "Alpac Capital",
+   "oznaka": "pocetna oznaka: kritican prema SNS",
+   "placanje": false,
+   "vrsta": "medij"
+  },
+  {
+   "oblast": "srbija",
+   "naziv": "Danas",
+   "domen": "danas.rs",
+   "iza": "Alpac Capital",
+   "oznaka": "pocetna oznaka: kritican prema SNS",
+   "placanje": false,
+   "vrsta": "medij"
+  },
+  {
+   "oblast": "srbija",
+   "naziv": "Radar",
+   "domen": "radar.nova.rs",
+   "iza": "Alpac Capital",
+   "oznaka": "pocetna oznaka: kritican prema SNS",
+   "placanje": false,
+   "vrsta": "medij"
+  },
+  {
+   "oblast": "srbija",
+   "naziv": "Vreme",
+   "domen": "vreme.com",
+   "iza": "privatni nedeljnik",
+   "oznaka": "pocetna oznaka: kritican prema SNS",
+   "placanje": false,
+   "vrsta": "medij"
+  },
+  {
+   "oblast": "srbija",
+   "naziv": "Politika",
+   "domen": "politika.rs",
+   "iza": "Boban Rajic",
+   "oznaka": "pocetna oznaka: bliska SNS",
+   "placanje": false,
+   "vrsta": "medij"
+  },
+  {
+   "oblast": "srbija",
+   "naziv": "Vecernje novosti",
+   "domen": "novosti.rs",
+   "iza": "Boban Rajic",
+   "oznaka": "pocetna oznaka: bliske SNS",
+   "placanje": false,
+   "vrsta": "medij"
+  },
+  {
+   "oblast": "srbija",
+   "naziv": "NIN",
+   "domen": "nin.rs",
+   "iza": "od 2026. ponovo pod Politikom (Boban Rajic)",
+   "oznaka": "pocetna oznaka: blizak SNS",
+   "placanje": false,
+   "vrsta": "medij"
+  },
+  {
+   "oblast": "srbija",
+   "naziv": "Blic",
+   "domen": "blic.rs",
+   "iza": "Ringier (Svajcarska); glasine o prodaji demantovane",
+   "oznaka": "tabloid, sredina",
+   "placanje": false,
+   "vrsta": "medij"
+  },
+  {
+   "oblast": "srbija",
+   "naziv": "B92",
+   "domen": "b92.net",
+   "iza": "nije provereno pri izradi registra",
+   "oznaka": "nema pocetne oznake",
+   "placanje": false,
+   "vrsta": "medij"
+  },
+  {
+   "oblast": "srbija",
+   "naziv": "Kurir",
+   "domen": "kurir.rs",
+   "iza": "Telekom Srbija (drzavna vecina), preko Mondo Inc",
+   "oznaka": "pocetna oznaka: blizak SNS",
+   "placanje": false,
+   "vrsta": "medij"
+  },
+  {
+   "oblast": "srbija",
+   "naziv": "Informer",
+   "domen": "informer.rs",
+   "iza": "Insajder tim, Dragan J. Vucicevic",
+   "oznaka": "pocetna oznaka: otvoreno uz SNS",
+   "placanje": false,
+   "vrsta": "medij"
+  },
+  {
+   "oblast": "srbija",
+   "naziv": "Euronews Srbija",
+   "domen": "euronews.rs",
+   "iza": "Telekom Srbija, po licenci",
+   "oznaka": "pocetna oznaka: umeren, blizak SNS",
+   "placanje": false,
+   "vrsta": "medij"
+  },
+  {
+   "oblast": "srbija",
+   "naziv": "BIRN / Balkan Insight",
+   "domen": "balkaninsight.com",
+   "iza": "neprofitna redakcija, donatori",
+   "oznaka": "istrazivacki",
+   "placanje": false,
+   "vrsta": "medij"
+  },
+  {
+   "oblast": "srbija",
+   "naziv": "KRIK",
+   "domen": "krik.rs",
+   "iza": "neprofitna redakcija, donatori",
+   "oznaka": "istrazivacki",
+   "placanje": false,
+   "vrsta": "medij"
+  },
+  {
+   "oblast": "srbija",
+   "naziv": "CINS",
+   "domen": "cins.rs",
+   "iza": "neprofitna redakcija, donatori",
+   "oznaka": "istrazivacki",
+   "placanje": false,
+   "vrsta": "medij"
+  },
+  {
+   "oblast": "srbija",
+   "naziv": "Insajder",
+   "domen": "insajder.net",
+   "iza": "neprofitna redakcija",
+   "oznaka": "istrazivacki",
+   "placanje": false,
+   "vrsta": "medij"
+  },
+  {
+   "oblast": "srbija",
+   "naziv": "BBC na srpskom",
+   "domen": "bbc.com/serbian",
+   "iza": "britanski javni servis",
+   "oznaka": "spolja, neutralno",
+   "placanje": false,
+   "vrsta": "medij"
+  },
+  {
+   "oblast": "srbija",
+   "naziv": "Radio Slobodna Evropa",
+   "domen": "slobodnaevropa.org",
+   "iza": "americko finansiranje ukinuto 2026; nije potvrdjeno da Balkanski servis jos objavljuje",
+   "oznaka": "spolja",
+   "placanje": false,
+   "vrsta": "medij"
+  },
+  {
+   "oblast": "srbija",
+   "naziv": "021.rs",
+   "domen": "021.rs",
+   "iza": "lokalni portal, Novi Sad",
+   "oznaka": "nezavisan",
+   "placanje": false,
+   "vrsta": "medij"
+  },
+  {
+   "oblast": "srbija",
+   "naziv": "Istinomer",
+   "domen": "istinomer.rs",
+   "iza": "CRTA",
+   "oznaka": "provera cinjenica",
+   "placanje": false,
+   "vrsta": "medij"
+  },
+  {
+   "oblast": "srbija",
+   "naziv": "Vlada Srbije",
+   "domen": "srbija.gov.rs",
+   "iza": "zvanicni sajt",
+   "oznaka": "primarni izvor",
+   "placanje": false,
+   "vrsta": "zvanicno"
+  },
+  {
+   "oblast": "srbija",
+   "naziv": "Predsednik Republike",
+   "domen": "predsednik.rs",
+   "iza": "zvanicni sajt",
+   "oznaka": "primarni izvor",
+   "placanje": false,
+   "vrsta": "zvanicno"
+  },
+  {
+   "oblast": "srbija",
+   "naziv": "Narodna skupstina",
+   "domen": "parlament.gov.rs",
+   "iza": "zvanicni sajt",
+   "oznaka": "primarni izvor",
+   "placanje": false,
+   "vrsta": "zvanicno"
+  },
+  {
+   "oblast": "srbija",
+   "naziv": "RIK",
+   "domen": "rik.parlament.gov.rs",
+   "iza": "zvanicni sajt",
+   "oznaka": "primarni izvor",
+   "placanje": false,
+   "vrsta": "zvanicno"
+  },
+  {
+   "oblast": "svet",
+   "naziv": "Reuters",
+   "domen": "reuters.com",
+   "iza": "Thomson Reuters",
+   "oznaka": "agencijski, neutralno",
+   "placanje": false,
+   "vrsta": "medij"
+  },
+  {
+   "oblast": "svet",
+   "naziv": "AP",
+   "domen": "apnews.com",
+   "iza": "neprofitna zadruga americkih medija",
+   "oznaka": "agencijski, neutralno",
+   "placanje": false,
+   "vrsta": "medij"
+  },
+  {
+   "oblast": "svet",
+   "naziv": "AFP",
+   "domen": "afp.com",
+   "iza": "francuska agencija, delom drzavni novac",
+   "oznaka": "agencijski",
+   "placanje": false,
+   "vrsta": "medij"
+  },
+  {
+   "oblast": "svet",
+   "naziv": "BBC News",
+   "domen": "bbc.com",
+   "iza": "britanski javni servis",
+   "oznaka": "centar",
+   "placanje": false,
+   "vrsta": "medij"
+  },
+  {
+   "oblast": "svet",
+   "naziv": "Deutsche Welle",
+   "domen": "dw.com",
+   "iza": "nemacki savezni budzet",
+   "oznaka": "centar, nemacka perspektiva",
+   "placanje": false,
+   "vrsta": "medij"
+  },
+  {
+   "oblast": "svet",
+   "naziv": "France 24",
+   "domen": "france24.com",
+   "iza": "francuska drzava",
+   "oznaka": "francuska perspektiva",
+   "placanje": false,
+   "vrsta": "medij"
+  },
+  {
+   "oblast": "svet",
+   "naziv": "The Guardian",
+   "domen": "theguardian.com",
+   "iza": "Scott Trust",
+   "oznaka": "levi centar",
+   "placanje": false,
+   "vrsta": "medij"
+  },
+  {
+   "oblast": "svet",
+   "naziv": "Wall Street Journal",
+   "domen": "wsj.com",
+   "iza": "News Corp (Murdoch)",
+   "oznaka": "desni centar",
+   "placanje": true,
+   "vrsta": "medij"
+  },
+  {
+   "oblast": "svet",
+   "naziv": "Fox News",
+   "domen": "foxnews.com",
+   "iza": "Fox Corp (Murdoch)",
+   "oznaka": "desno",
+   "placanje": false,
+   "vrsta": "medij"
+  },
+  {
+   "oblast": "svet",
+   "naziv": "Politico Europe",
+   "domen": "politico.eu",
+   "iza": "Axel Springer",
+   "oznaka": "Brisel, centar",
+   "placanje": false,
+   "vrsta": "medij"
+  },
+  {
+   "oblast": "svet",
+   "naziv": "Euronews",
+   "domen": "euronews.com",
+   "iza": "Alpac Capital",
+   "oznaka": "evropski centar",
+   "placanje": false,
+   "vrsta": "medij"
+  },
+  {
+   "oblast": "svet",
+   "naziv": "Al Jazeera English",
+   "domen": "aljazeera.com",
+   "iza": "drzava Katar",
+   "oznaka": "bliskoistocna perspektiva",
+   "placanje": false,
+   "vrsta": "medij"
+  },
+  {
+   "oblast": "svet",
+   "naziv": "Xinhua",
+   "domen": "xinhuanet.com",
+   "iza": "kineska drzava",
+   "oznaka": "zvanicni stav Pekinga",
+   "placanje": false,
+   "vrsta": "medij"
+  },
+  {
+   "oblast": "svet",
+   "naziv": "TASS",
+   "domen": "tass.com",
+   "iza": "ruska drzava",
+   "oznaka": "zvanicni stav Moskve",
+   "placanje": false,
+   "vrsta": "medij"
+  },
+  {
+   "oblast": "geopolitika",
+   "naziv": "ISW",
+   "domen": "understandingwar.org",
+   "iza": "istrazivacki institut",
+   "oznaka": "",
+   "placanje": false,
+   "vrsta": "institut"
+  },
+  {
+   "oblast": "geopolitika",
+   "naziv": "Chatham House",
+   "domen": "chathamhouse.org",
+   "iza": "istrazivacki institut",
+   "oznaka": "",
+   "placanje": false,
+   "vrsta": "institut"
+  },
+  {
+   "oblast": "geopolitika",
+   "naziv": "CSIS",
+   "domen": "csis.org",
+   "iza": "istrazivacki institut",
+   "oznaka": "",
+   "placanje": false,
+   "vrsta": "institut"
+  },
+  {
+   "oblast": "geopolitika",
+   "naziv": "ECFR",
+   "domen": "ecfr.eu",
+   "iza": "istrazivacki institut",
+   "oznaka": "",
+   "placanje": false,
+   "vrsta": "institut"
+  },
+  {
+   "oblast": "geopolitika",
+   "naziv": "Carnegie Endowment",
+   "domen": "carnegieendowment.org",
+   "iza": "istrazivacki institut",
+   "oznaka": "",
+   "placanje": false,
+   "vrsta": "institut"
+  },
+  {
+   "oblast": "geopolitika",
+   "naziv": "IISS",
+   "domen": "iiss.org",
+   "iza": "istrazivacki institut",
+   "oznaka": "",
+   "placanje": false,
+   "vrsta": "institut"
+  },
+  {
+   "oblast": "geopolitika",
+   "naziv": "Security Council Report",
+   "domen": "securitycouncilreport.org",
+   "iza": "istrazivacki institut",
+   "oznaka": "",
+   "placanje": false,
+   "vrsta": "institut"
+  },
+  {
+   "oblast": "geopolitika",
+   "naziv": "Foreign Affairs",
+   "domen": "foreignaffairs.com",
+   "iza": "",
+   "oznaka": "",
+   "placanje": true,
+   "vrsta": "medij"
+  },
+  {
+   "oblast": "geopolitika",
+   "naziv": "Foreign Policy",
+   "domen": "foreignpolicy.com",
+   "iza": "",
+   "oznaka": "",
+   "placanje": true,
+   "vrsta": "medij"
+  },
+  {
+   "oblast": "geopolitika",
+   "naziv": "War on the Rocks",
+   "domen": "warontherocks.com",
+   "iza": "",
+   "oznaka": "",
+   "placanje": false,
+   "vrsta": "medij"
+  },
+  {
+   "oblast": "geopolitika",
+   "naziv": "Responsible Statecraft",
+   "domen": "responsiblestatecraft.org",
+   "iza": "",
+   "oznaka": "Quincy Institute, zagovara uzdrzanost",
+   "placanje": false,
+   "vrsta": "medij"
+  },
+  {
+   "oblast": "geopolitika",
+   "naziv": "The Diplomat",
+   "domen": "thediplomat.com",
+   "iza": "",
+   "oznaka": "Azija",
+   "placanje": false,
+   "vrsta": "medij"
+  },
+  {
+   "oblast": "geopolitika",
+   "naziv": "European Western Balkans",
+   "domen": "europeanwesternbalkans.com",
+   "iza": "",
+   "oznaka": "region",
+   "placanje": false,
+   "vrsta": "medij"
+  },
+  {
+   "oblast": "geopolitika",
+   "naziv": "Al Jazeera Balkans",
+   "domen": "balkans.aljazeera.net",
+   "iza": "",
+   "oznaka": "Al Jazeera, od 1.11.2026. digitalni servis",
+   "placanje": false,
+   "vrsta": "medij"
+  },
+  {
+   "oblast": "ekonomija",
+   "naziv": "NBS",
+   "domen": "nbs.rs",
+   "iza": "zvanicna institucija",
+   "oznaka": "primarni izvor",
+   "placanje": false,
+   "vrsta": "zvanicno"
+  },
+  {
+   "oblast": "ekonomija",
+   "naziv": "RZS",
+   "domen": "stat.gov.rs",
+   "iza": "zvanicna institucija",
+   "oznaka": "primarni izvor",
+   "placanje": false,
+   "vrsta": "zvanicno"
+  },
+  {
+   "oblast": "ekonomija",
+   "naziv": "Ministarstvo finansija",
+   "domen": "mfin.gov.rs",
+   "iza": "zvanicna institucija",
+   "oznaka": "primarni izvor",
+   "placanje": false,
+   "vrsta": "zvanicno"
+  },
+  {
+   "oblast": "ekonomija",
+   "naziv": "Fiskalni savet",
+   "domen": "fiskalnisavet.rs",
+   "iza": "zvanicna institucija",
+   "oznaka": "primarni izvor",
+   "placanje": false,
+   "vrsta": "zvanicno"
+  },
+  {
+   "oblast": "ekonomija",
+   "naziv": "ECB",
+   "domen": "ecb.europa.eu",
+   "iza": "zvanicna institucija",
+   "oznaka": "primarni izvor",
+   "placanje": false,
+   "vrsta": "zvanicno"
+  },
+  {
+   "oblast": "ekonomija",
+   "naziv": "Eurostat",
+   "domen": "ec.europa.eu/eurostat",
+   "iza": "zvanicna institucija",
+   "oznaka": "primarni izvor",
+   "placanje": false,
+   "vrsta": "zvanicno"
+  },
+  {
+   "oblast": "ekonomija",
+   "naziv": "Fed",
+   "domen": "federalreserve.gov",
+   "iza": "zvanicna institucija",
+   "oznaka": "primarni izvor",
+   "placanje": false,
+   "vrsta": "zvanicno"
+  },
+  {
+   "oblast": "ekonomija",
+   "naziv": "BLS",
+   "domen": "bls.gov",
+   "iza": "zvanicna institucija",
+   "oznaka": "primarni izvor",
+   "placanje": false,
+   "vrsta": "zvanicno"
+  },
+  {
+   "oblast": "ekonomija",
+   "naziv": "BEA",
+   "domen": "bea.gov",
+   "iza": "zvanicna institucija",
+   "oznaka": "primarni izvor",
+   "placanje": false,
+   "vrsta": "zvanicno"
+  },
+  {
+   "oblast": "ekonomija",
+   "naziv": "MMF",
+   "domen": "imf.org",
+   "iza": "zvanicna institucija",
+   "oznaka": "primarni izvor",
+   "placanje": false,
+   "vrsta": "zvanicno"
+  },
+  {
+   "oblast": "ekonomija",
+   "naziv": "Svetska banka",
+   "domen": "worldbank.org",
+   "iza": "zvanicna institucija",
+   "oznaka": "primarni izvor",
+   "placanje": false,
+   "vrsta": "zvanicno"
+  },
+  {
+   "oblast": "ekonomija",
+   "naziv": "IEA",
+   "domen": "iea.org",
+   "iza": "zvanicna institucija",
+   "oznaka": "primarni izvor",
+   "placanje": false,
+   "vrsta": "zvanicno"
+  },
+  {
+   "oblast": "ekonomija",
+   "naziv": "EIA",
+   "domen": "eia.gov",
+   "iza": "zvanicna institucija",
+   "oznaka": "primarni izvor",
+   "placanje": false,
+   "vrsta": "zvanicno"
+  },
+  {
+   "oblast": "ekonomija",
+   "naziv": "OPEC",
+   "domen": "opec.org",
+   "iza": "zvanicna institucija",
+   "oznaka": "primarni izvor",
+   "placanje": false,
+   "vrsta": "zvanicno"
+  },
+  {
+   "oblast": "ekonomija",
+   "naziv": "Reuters Business",
+   "domen": "reuters.com",
+   "iza": "Thomson Reuters",
+   "oznaka": "",
+   "placanje": false,
+   "vrsta": "medij"
+  },
+  {
+   "oblast": "ekonomija",
+   "naziv": "Financial Times",
+   "domen": "ft.com",
+   "iza": "Nikkei",
+   "oznaka": "",
+   "placanje": true,
+   "vrsta": "medij"
+  },
+  {
+   "oblast": "ekonomija",
+   "naziv": "Biznis.rs",
+   "domen": "biznis.rs",
+   "iza": "",
+   "oznaka": "",
+   "placanje": false,
+   "vrsta": "medij"
+  },
+  {
+   "oblast": "ekonomija",
+   "naziv": "Nova ekonomija",
+   "domen": "novaekonomija.rs",
+   "iza": "",
+   "oznaka": "",
+   "placanje": false,
+   "vrsta": "medij"
+  },
+  {
+   "oblast": "ekonomija",
+   "naziv": "eKapija",
+   "domen": "ekapija.com",
+   "iza": "",
+   "oznaka": "",
+   "placanje": false,
+   "vrsta": "medij"
+  },
+  {
+   "oblast": "ekonomija",
+   "naziv": "Bloomberg Adria",
+   "domen": "bloombergadria.com",
+   "iza": "Bloomberg Media i Mtel Swiss (vecina Telekom Srbija)",
+   "oznaka": "",
+   "placanje": false,
+   "vrsta": "medij"
+  },
+  {
+   "oblast": "ekonomija",
+   "naziv": "Fastmarkets (papir i celuloza)",
+   "domen": "fastmarkets.com",
+   "iza": "",
+   "oznaka": "",
+   "placanje": true,
+   "vrsta": "medij"
+  },
+  {
+   "oblast": "ekonomija",
+   "naziv": "EUWID Pulp and Paper",
+   "domen": "euwid-paper.com",
+   "iza": "",
+   "oznaka": "",
+   "placanje": true,
+   "vrsta": "medij"
+  },
+  {
+   "oblast": "ekonomija",
+   "naziv": "PrintWeek",
+   "domen": "printweek.com",
+   "iza": "",
+   "oznaka": "",
+   "placanje": false,
+   "vrsta": "medij"
+  },
+  {
+   "oblast": "putovanja",
+   "naziv": "Lonely Planet",
+   "domen": "lonelyplanet.com",
+   "iza": "",
+   "oznaka": "",
+   "placanje": false,
+   "vrsta": "medij"
+  },
+  {
+   "oblast": "putovanja",
+   "naziv": "Conde Nast Traveler",
+   "domen": "cntraveler.com",
+   "iza": "",
+   "oznaka": "",
+   "placanje": false,
+   "vrsta": "medij"
+  },
+  {
+   "oblast": "putovanja",
+   "naziv": "National Geographic Travel",
+   "domen": "nationalgeographic.com/travel",
+   "iza": "",
+   "oznaka": "",
+   "placanje": false,
+   "vrsta": "medij"
+  },
+  {
+   "oblast": "putovanja",
+   "naziv": "BBC Travel",
+   "domen": "bbc.com/travel",
+   "iza": "",
+   "oznaka": "",
+   "placanje": false,
+   "vrsta": "medij"
+  },
+  {
+   "oblast": "putovanja",
+   "naziv": "Guardian Travel",
+   "domen": "theguardian.com/travel",
+   "iza": "",
+   "oznaka": "",
+   "placanje": false,
+   "vrsta": "medij"
+  },
+  {
+   "oblast": "putovanja",
+   "naziv": "Travel + Leisure",
+   "domen": "travelandleisure.com",
+   "iza": "",
+   "oznaka": "",
+   "placanje": false,
+   "vrsta": "medij"
+  },
+  {
+   "oblast": "putovanja",
+   "naziv": "Atlas Obscura",
+   "domen": "atlasobscura.com",
+   "iza": "",
+   "oznaka": "",
+   "placanje": false,
+   "vrsta": "medij"
+  },
+  {
+   "oblast": "putovanja",
+   "naziv": "The Points Guy",
+   "domen": "thepointsguy.com",
+   "iza": "",
+   "oznaka": "",
+   "placanje": false,
+   "vrsta": "medij"
+  },
+  {
+   "oblast": "putovanja",
+   "naziv": "Travel Magazine",
+   "domen": "travelmagazine.rs",
+   "iza": "",
+   "oznaka": "",
+   "placanje": false,
+   "vrsta": "medij"
+  },
+  {
+   "oblast": "putovanja",
+   "naziv": "B92 Putovanja",
+   "domen": "b92.net/putovanja",
+   "iza": "",
+   "oznaka": "",
+   "placanje": false,
+   "vrsta": "medij"
+  },
+  {
+   "oblast": "putovanja",
+   "naziv": "EX-YU Aviation News",
+   "domen": "exyuaviation.com",
+   "iza": "",
+   "oznaka": "",
+   "placanje": false,
+   "vrsta": "medij"
+  },
+  {
+   "oblast": "putovanja",
+   "naziv": "Tango Six",
+   "domen": "tangosix.rs",
+   "iza": "",
+   "oznaka": "",
+   "placanje": false,
+   "vrsta": "medij"
+  },
+  {
+   "oblast": "putovanja",
+   "naziv": "YUTA",
+   "domen": "yuta.rs",
+   "iza": "",
+   "oznaka": "",
+   "placanje": false,
+   "vrsta": "medij"
+  },
+  {
+   "oblast": "putovanja",
+   "naziv": "MSP Srbije - putna upozorenja",
+   "domen": "mfa.gov.rs",
+   "iza": "",
+   "oznaka": "",
+   "placanje": false,
+   "vrsta": "medij"
+  },
+  {
+   "oblast": "ponude",
+   "naziv": "Jungle Tribe",
+   "domen": "jungletribe.rs",
+   "iza": "",
+   "oznaka": "",
+   "placanje": false,
+   "vrsta": "agencija"
+  },
+  {
+   "oblast": "ponude",
+   "naziv": "GlobeTracker",
+   "domen": "globetracker.rs",
+   "iza": "",
+   "oznaka": "",
+   "placanje": false,
+   "vrsta": "agencija"
+  },
+  {
+   "oblast": "ponude",
+   "naziv": "Your Way",
+   "domen": "yourway.rs",
+   "iza": "",
+   "oznaka": "",
+   "placanje": false,
+   "vrsta": "agencija"
+  },
+  {
+   "oblast": "ponude",
+   "naziv": "Kontiki",
+   "domen": "kontiki.rs",
+   "iza": "",
+   "oznaka": "",
+   "placanje": false,
+   "vrsta": "agencija"
+  },
+  {
+   "oblast": "ponude",
+   "naziv": "Filip Travel",
+   "domen": "filiptravel.rs",
+   "iza": "",
+   "oznaka": "",
+   "placanje": false,
+   "vrsta": "agencija"
+  },
+  {
+   "oblast": "ponude",
+   "naziv": "Odeon World Travel",
+   "domen": "odeontravel.rs",
+   "iza": "",
+   "oznaka": "",
+   "placanje": false,
+   "vrsta": "agencija"
+  },
+  {
+   "oblast": "ponude",
+   "naziv": "Fantast",
+   "domen": "fantast.rs",
+   "iza": "",
+   "oznaka": "",
+   "placanje": false,
+   "vrsta": "agencija"
+  },
+  {
+   "oblast": "ponude",
+   "naziv": "Travelland",
+   "domen": "travelland.rs",
+   "iza": "",
+   "oznaka": "",
+   "placanje": false,
+   "vrsta": "agencija"
+  },
+  {
+   "oblast": "ponude",
+   "naziv": "Big Blue",
+   "domen": "bigblue.rs",
+   "iza": "",
+   "oznaka": "",
+   "placanje": false,
+   "vrsta": "agencija"
+  },
+  {
+   "oblast": "ponude",
+   "naziv": "Argus Tours",
+   "domen": "argus.rs",
+   "iza": "",
+   "oznaka": "",
+   "placanje": false,
+   "vrsta": "agencija"
+  },
+  {
+   "oblast": "ponude",
+   "naziv": "Ponte Travel",
+   "domen": "pontetravel.rs",
+   "iza": "",
+   "oznaka": "",
+   "placanje": false,
+   "vrsta": "agencija"
+  },
+  {
+   "oblast": "ponude",
+   "naziv": "Robinson Adventure Team",
+   "domen": "robinson.rs",
+   "iza": "",
+   "oznaka": "",
+   "placanje": false,
+   "vrsta": "agencija"
+  },
+  {
+   "oblast": "ponude",
+   "naziv": "1A Travel",
+   "domen": "1atravel.rs",
+   "iza": "",
+   "oznaka": "",
+   "placanje": false,
+   "vrsta": "agencija"
+  },
+  {
+   "oblast": "ponude",
+   "naziv": "Viva Travel",
+   "domen": "vivatravel.rs",
+   "iza": "",
+   "oznaka": "",
+   "placanje": false,
+   "vrsta": "agencija"
+  },
+  {
+   "oblast": "ponude",
+   "naziv": "Dreamland",
+   "domen": "dreamland.travel",
+   "iza": "",
+   "oznaka": "",
+   "placanje": false,
+   "vrsta": "agencija"
+  },
+  {
+   "oblast": "ponude",
+   "naziv": "Manga Trip",
+   "domen": "mangatrip.rs",
+   "iza": "",
+   "oznaka": "",
+   "placanje": false,
+   "vrsta": "agencija"
+  },
+  {
+   "oblast": "ponude",
+   "naziv": "Air Serbia",
+   "domen": "airserbia.com",
+   "iza": "",
+   "oznaka": "",
+   "placanje": false,
+   "vrsta": "avio-kompanija"
+  },
+  {
+   "oblast": "ponude",
+   "naziv": "Turkish Airlines",
+   "domen": "turkishairlines.com",
+   "iza": "",
+   "oznaka": "",
+   "placanje": false,
+   "vrsta": "avio-kompanija"
+  },
+  {
+   "oblast": "ponude",
+   "naziv": "Qatar Airways",
+   "domen": "qatarairways.com",
+   "iza": "",
+   "oznaka": "",
+   "placanje": false,
+   "vrsta": "avio-kompanija"
+  },
+  {
+   "oblast": "ponude",
+   "naziv": "Emirates",
+   "domen": "emirates.com",
+   "iza": "",
+   "oznaka": "",
+   "placanje": false,
+   "vrsta": "avio-kompanija"
+  },
+  {
+   "oblast": "ponude",
+   "naziv": "flydubai",
+   "domen": "flydubai.com",
+   "iza": "",
+   "oznaka": "",
+   "placanje": false,
+   "vrsta": "avio-kompanija"
+  },
+  {
+   "oblast": "ponude",
+   "naziv": "Etihad",
+   "domen": "etihad.com",
+   "iza": "",
+   "oznaka": "",
+   "placanje": false,
+   "vrsta": "avio-kompanija"
+  },
+  {
+   "oblast": "ponude",
+   "naziv": "Wizz Air",
+   "domen": "wizzair.com",
+   "iza": "",
+   "oznaka": "",
+   "placanje": false,
+   "vrsta": "avio-kompanija"
+  },
+  {
+   "oblast": "razvoj",
+   "naziv": "Harvard Business Review",
+   "domen": "hbr.org",
+   "iza": "",
+   "oznaka": "",
+   "placanje": true,
+   "vrsta": "medij"
+  },
+  {
+   "oblast": "razvoj",
+   "naziv": "McKinsey Insights",
+   "domen": "mckinsey.com",
+   "iza": "",
+   "oznaka": "",
+   "placanje": false,
+   "vrsta": "medij"
+  },
+  {
+   "oblast": "razvoj",
+   "naziv": "MIT Sloan Management Review",
+   "domen": "sloanreview.mit.edu",
+   "iza": "",
+   "oznaka": "",
+   "placanje": true,
+   "vrsta": "medij"
+  },
+  {
+   "oblast": "razvoj",
+   "naziv": "Knowledge at Wharton",
+   "domen": "knowledge.wharton.upenn.edu",
+   "iza": "",
+   "oznaka": "",
+   "placanje": false,
+   "vrsta": "medij"
+  },
+  {
+   "oblast": "razvoj",
+   "naziv": "Stanford GSB Insights",
+   "domen": "gsb.stanford.edu",
+   "iza": "",
+   "oznaka": "",
+   "placanje": false,
+   "vrsta": "medij"
+  },
+  {
+   "oblast": "razvoj",
+   "naziv": "Behavioral Scientist",
+   "domen": "behavioralscientist.org",
+   "iza": "",
+   "oznaka": "",
+   "placanje": false,
+   "vrsta": "medij"
+  },
+  {
+   "oblast": "razvoj",
+   "naziv": "Greater Good",
+   "domen": "greatergood.berkeley.edu",
+   "iza": "",
+   "oznaka": "",
+   "placanje": false,
+   "vrsta": "medij"
+  },
+  {
+   "oblast": "razvoj",
+   "naziv": "Farnam Street",
+   "domen": "fs.blog",
+   "iza": "",
+   "oznaka": "",
+   "placanje": false,
+   "vrsta": "medij"
+  },
+  {
+   "oblast": "razvoj",
+   "naziv": "James Clear",
+   "domen": "jamesclear.com",
+   "iza": "",
+   "oznaka": "",
+   "placanje": false,
+   "vrsta": "medij"
+  },
+  {
+   "oblast": "razvoj",
+   "naziv": "Cal Newport",
+   "domen": "calnewport.com",
+   "iza": "",
+   "oznaka": "",
+   "placanje": false,
+   "vrsta": "medij"
+  },
+  {
+   "oblast": "razvoj",
+   "naziv": "Big Think",
+   "domen": "bigthink.com",
+   "iza": "",
+   "oznaka": "",
+   "placanje": false,
+   "vrsta": "medij"
+  },
+  {
+   "oblast": "razvoj",
+   "naziv": "Psyche",
+   "domen": "psyche.co",
+   "iza": "",
+   "oznaka": "",
+   "placanje": false,
+   "vrsta": "medij"
+  },
+  {
+   "oblast": "komunikacija",
+   "naziv": "Harvard Program on Negotiation",
+   "domen": "pon.harvard.edu",
+   "iza": "",
+   "oznaka": "",
+   "placanje": false,
+   "vrsta": "medij"
+  },
+  {
+   "oblast": "komunikacija",
+   "naziv": "Black Swan Group",
+   "domen": "blackswanltd.com",
+   "iza": "",
+   "oznaka": "",
+   "placanje": false,
+   "vrsta": "medij"
+  },
+  {
+   "oblast": "komunikacija",
+   "naziv": "Kellogg Insight",
+   "domen": "insight.kellogg.northwestern.edu",
+   "iza": "",
+   "oznaka": "",
+   "placanje": false,
+   "vrsta": "medij"
+  },
+  {
+   "oblast": "komunikacija",
+   "naziv": "Think Fast Talk Smart (Stanford)",
+   "domen": "gsb.stanford.edu",
+   "iza": "",
+   "oznaka": "",
+   "placanje": false,
+   "vrsta": "medij"
+  },
+  {
+   "oblast": "komunikacija",
+   "naziv": "Center for Creative Leadership",
+   "domen": "ccl.org",
+   "iza": "",
+   "oznaka": "",
+   "placanje": false,
+   "vrsta": "medij"
+  },
+  {
+   "oblast": "komunikacija",
+   "naziv": "Gallup Workplace",
+   "domen": "gallup.com",
+   "iza": "",
+   "oznaka": "",
+   "placanje": false,
+   "vrsta": "medij"
+  },
+  {
+   "oblast": "komunikacija",
+   "naziv": "First Round Review",
+   "domen": "review.firstround.com",
+   "iza": "",
+   "oznaka": "",
+   "placanje": false,
+   "vrsta": "medij"
+  },
+  {
+   "oblast": "komunikacija",
+   "naziv": "Radical Candor",
+   "domen": "radicalcandor.com",
+   "iza": "",
+   "oznaka": "",
+   "placanje": false,
+   "vrsta": "medij"
+  },
+  {
+   "oblast": "komunikacija",
+   "naziv": "Admired Leadership",
+   "domen": "admiredleadership.com",
+   "iza": "",
+   "oznaka": "",
+   "placanje": false,
+   "vrsta": "medij"
+  },
+  {
+   "oblast": "komunikacija",
+   "naziv": "Duarte",
+   "domen": "duarte.com",
+   "iza": "",
+   "oznaka": "",
+   "placanje": false,
+   "vrsta": "medij"
+  },
+  {
+   "oblast": "komunikacija",
+   "naziv": "Six Minutes",
+   "domen": "sixminutes.dlugan.com",
+   "iza": "",
+   "oznaka": "",
+   "placanje": false,
+   "vrsta": "medij"
+  },
+  {
+   "oblast": "komunikacija",
+   "naziv": "Toastmasters Magazine",
+   "domen": "toastmasters.org",
+   "iza": "",
+   "oznaka": "",
+   "placanje": false,
+   "vrsta": "medij"
+  }
+ ],
+ "kupci": [],
+ "ose": {
+  "srbija": [
+   "SL",
+   "SNS",
+   "ostale_stranke",
+   "EU_strani",
+   "institucije",
+   "strucnjaci",
+   "niko"
+  ],
+  "svet": [
+   "zapadne_vlade",
+   "Rusija",
+   "Ukrajina",
+   "Kina",
+   "Iran",
+   "zalivske_drzave",
+   "Izrael",
+   "EU_institucije",
+   "medjunarodne_org",
+   "strucnjaci",
+   "anonimni",
+   "niko"
+  ]
+ },
+ "napomena": "Oznake uz politicke izvore su pocetna procena, ne izmereni podatak. Zamenjuje ih merenje kad izvor skupi 30 clanaka. Polje domen je pomoc za pretragu i nije provereno za svaki izvor; sajt se uvek prvo trazi pretragom."
+}

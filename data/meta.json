@@ -1,0 +1,254 @@
+{
+ "kursevi": {
+  "datum": "27.11.2026.",
+  "izvor": "Srednji kurs: NBS. Kupovni i prodajni za devize: servisinfo.com, koji prenosi listu NBS; za EUR isto navodi i ukamati.com.",
+  "lista": "Kursna lista NBS br. 227",
+  "valute": [
+   {
+    "kupovni": "117,2790",
+    "prodajni": "117,9848",
+    "srednji": "117,6319",
+    "valuta": "EUR"
+   },
+   {
+    "kupovni": "106,8212",
+    "prodajni": "107,4640",
+    "srednji": "107,1426",
+    "valuta": "USD"
+   }
+  ]
+ },
+ "nove_po_oblasti": {
+  "ekonomija": 0,
+  "geopolitika": 0,
+  "komunikacija": 4,
+  "ponude": 0,
+  "putovanja": 0,
+  "razvoj": 0,
+  "srbija": 0,
+  "svet": 0
+ },
+ "osvezeno": "2026-11-27T16:00:00+01:00",
+ "po_oblasti": {
+  "ekonomija": 3,
+  "geopolitika": 3,
+  "komunikacija": 6,
+  "ponude": 3,
+  "putovanja": 0,
+  "razvoj": 1,
+  "srbija": 8,
+  "svet": 2
+ },
+ "pocetak": "2026-11-27T15:00:00+01:00",
+ "pokazatelji": [
+  {
+   "datum": "od 12.11.2026.",
+   "izvor": "NBS",
+   "naziv": "Referentna stopa NBS",
+   "vrednost": "6,00%"
+  },
+  {
+   "datum": "objavljeno 12.11.2026.",
+   "izvor": "NBS",
+   "naziv": "Inflacija u Srbiji, oktobar",
+   "vrednost": "4,4%"
+  },
+  {
+   "datum": "objavljeno 25.11.2026.",
+   "izvor": "ABC News",
+   "naziv": "PCE inflacija SAD, oktobar",
+   "vrednost": "3,8%"
+  },
+  {
+   "datum": "zatvaranje 24.11.2026.",
+   "izvor": "Daily News Egypt",
+   "naziv": "Nafta Brent",
+   "vrednost": "91,40 USD"
+  }
+ ],
+ "pokrivenost": [
+  {
+   "izvor": "Danas",
+   "napomena": "rubrika Politika pregledana ponovo u 15:10, nista novo posle 13:38",
+   "oblast": "srbija",
+   "stanje": "procitan"
+  },
+  {
+   "izvor": "Vecernje novosti",
+   "napomena": "strana Vesti i 3 clanka",
+   "oblast": "srbija",
+   "stanje": "procitan"
+  },
+  {
+   "izvor": "B92",
+   "napomena": "naslovna pregledana ponovo u 15:10, nista novo posle 13:25 u procitanom delu strane",
+   "oblast": "srbija",
+   "stanje": "procitan"
+  },
+  {
+   "izvor": "Politika",
+   "napomena": "sajt je odbio citanje",
+   "oblast": "srbija",
+   "stanje": "nije_procitan"
+  },
+  {
+   "izvor": "RTS, Tanjug, Beta, FoNet, N1, Radar, Vreme, NIN, Blic, Kurir, Informer, Euronews Srbija, BIRN, KRIK, CINS, Insajder, BBC na srpskom, RSE, Istinomer",
+   "napomena": "nisu otvarani ni pri rucnom osvezavanju u 15:25; na redu su u zakazanom osvezavanju",
+   "oblast": "srbija",
+   "stanje": "nije_procitan"
+  },
+  {
+   "izvor": "Reuters, AP, BBC, Deutsche Welle, Al Jazeera",
+   "napomena": "pretraga za agencijskim tekstom o napadu u Kuvajtu vratila je samo tekstove iz marta i aprila; naslovne strane ne mogu da se otvore bez linka iz pretrage",
+   "oblast": "svet",
+   "stanje": "nije_procitan"
+  },
+  {
+   "izvor": "Guardian, WSJ, Fox News, Politico Europe, Euronews, France 24, AFP, Xinhua, TASS",
+   "napomena": "nisu otvarani pri prvom punjenju",
+   "oblast": "svet",
+   "stanje": "nije_procitan"
+  },
+  {
+   "izvor": "Daily News Egypt",
+   "napomena": "dva dnevna pregleda; izvor nije u registru, koriscen jer agencije nisu mogle da se otvore",
+   "oblast": "geopolitika",
+   "stanje": "procitan"
+  },
+  {
+   "izvor": "Security Council Report",
+   "napomena": "1 tekst",
+   "oblast": "geopolitika",
+   "stanje": "procitan"
+  },
+  {
+   "izvor": "House of Commons Library",
+   "napomena": "sajt je odbio citanje",
+   "oblast": "geopolitika",
+   "stanje": "nije_procitan"
+  },
+  {
+   "izvor": "ISW, Chatham House, CSIS, ECFR, Carnegie, IISS, Foreign Affairs, Foreign Policy, War on the Rocks, Responsible Statecraft, The Diplomat, Balkan Insight, European Western Balkans, Al Jazeera Balkans",
+   "napomena": "nisu otvarani pri prvom punjenju",
+   "oblast": "geopolitika",
+   "stanje": "nije_procitan"
+  },
+  {
+   "izvor": "NBS",
+   "napomena": "naslovna strana: stope, inflacija, saopstenja; srednji kurs evra nije prikazan na toj strani",
+   "oblast": "ekonomija",
+   "stanje": "procitan"
+  },
+  {
+   "izvor": "Tanjug",
+   "napomena": "tekst o Izvestaju o inflaciji od 18.11. procitan, ali je stariji od 7 dana i nije unet",
+   "oblast": "ekonomija",
+   "stanje": "procitan"
+  },
+  {
+   "izvor": "Investing.com",
+   "napomena": "sajt je dva puta odbio citanje zbog ogranicenja broja zahteva",
+   "oblast": "ekonomija",
+   "stanje": "nije_procitan"
+  },
+  {
+   "izvor": "RZS, Ministarstvo finansija, Fiskalni savet, ECB, Eurostat, Fed, BLS, BEA, MMF, Svetska banka, IEA, EIA, OPEC, Reuters Business, Financial Times, Nova ekonomija, eKapija, Bloomberg Adria, Fastmarkets, EUWID, PrintWeek",
+   "napomena": "nisu otvarani pri prvom punjenju",
+   "oblast": "ekonomija",
+   "stanje": "nije_procitan"
+  },
+  {
+   "izvor": "svi izvori oblasti",
+   "napomena": "pretraga u 15:20 vratila je samo preglede pravila putovanja iz 2025. i sa pocetka 2026; nijedan tekst iz poslednja 3 dana",
+   "oblast": "putovanja",
+   "stanje": "nije_procitan"
+  },
+  {
+   "izvor": "Jungle Tribe",
+   "napomena": "strana Maldivi, prvih 100.000 znakova",
+   "oblast": "ponude",
+   "stanje": "procitan"
+  },
+  {
+   "izvor": "GlobeTracker",
+   "napomena": "strana Zanzibar",
+   "oblast": "ponude",
+   "stanje": "procitan"
+  },
+  {
+   "izvor": "Your Way",
+   "napomena": "samo naslovna strana",
+   "oblast": "ponude",
+   "stanje": "procitan"
+  },
+  {
+   "izvor": "Kontiki, Filip Travel, Odeon, Fantast, Travelland, Big Blue, Argus Tours, Ponte Travel, Robinson, 1A Travel, Viva Travel, avio-kompanije",
+   "napomena": "nisu otvarani pri prvom punjenju",
+   "oblast": "ponude",
+   "stanje": "nije_procitan"
+  },
+  {
+   "izvor": "Harvard Program on Negotiation",
+   "napomena": "spisak novembarskih tekstova i 1 clanak",
+   "oblast": "komunikacija",
+   "stanje": "procitan"
+  },
+  {
+   "izvor": "ostali izvori oblasti",
+   "napomena": "nisu otvarani pri prvom punjenju",
+   "oblast": "komunikacija",
+   "stanje": "nije_procitan"
+  },
+  {
+   "izvor": "021.rs",
+   "napomena": "rubrika Srbija i 2 clanka",
+   "oblast": "srbija",
+   "stanje": "procitan"
+  },
+  {
+   "izvor": "Nova",
+   "napomena": "rubrika Politika i 2 clanka",
+   "oblast": "srbija",
+   "stanje": "procitan"
+  },
+  {
+   "izvor": "NBS kursna lista",
+   "napomena": "srednji kurs sa strane NBS; kupovni i prodajni preko servisinfo.com (EUR i USD) i ukamati.com (EUR)",
+   "oblast": "ekonomija",
+   "stanje": "procitan"
+  },
+  {
+   "izvor": "Huberman Lab (podkast)",
+   "napomena": "strana podkasta, 1 epizoda; YouTube strana epizode je odbila citanje",
+   "oblast": "razvoj",
+   "stanje": "procitan"
+  },
+  {
+   "izvor": "clanci iz registra",
+   "napomena": "pretraga je vratila samo starije tekstove; nijedan clanak nije otvoren",
+   "oblast": "razvoj",
+   "stanje": "nije_procitan"
+  },
+  {
+   "izvor": "Global Leadership Podcast",
+   "napomena": "strana epizode 226",
+   "oblast": "komunikacija",
+   "stanje": "procitan"
+  },
+  {
+   "izvor": "predlozi knjiga",
+   "napomena": "4 knjige sa linkom na snimak; linkovi su iz rezultata pretrage, strane snimaka nisu otvarane",
+   "oblast": "komunikacija",
+   "stanje": "procitan"
+  },
+  {
+   "izvor": "predlozi knjiga",
+   "napomena": "za licni razvoj jos nema predloga; na redu je u ponedeljak ujutru",
+   "oblast": "razvoj",
+   "stanje": "nije_procitan"
+  }
+ ],
+ "rezime": "",
+ "tumacenja": [],
+ "ukupno": 26
+}
