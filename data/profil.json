@@ -1,6 +1,25 @@
 {
- "izracunato": "2026-11-27T16:22:00+01:00",
- "prag_izvora": 30,
+ "fokus": {
+  "dana_rada": 0.2,
+  "dogadjaja": 3,
+  "izvori": {},
+  "oblasti": {
+   "ekonomija": 0.1111,
+   "geopolitika": 0.1111,
+   "komunikacija": 0.1111,
+   "kupci": 0.1111,
+   "ponude": 0.1111,
+   "putovanja": 0.1111,
+   "razvoj": 0.1111,
+   "srbija": 0.1111,
+   "svet": 0.1111
+  },
+  "odbaceno_oznake": {},
+  "oznake": {},
+  "reset": "",
+  "uci": false
+ },
+ "izracunato": "2026-11-27T20:40:00+01:00",
  "izvori_merenje": {
   "021.rs": {
    "citira": {
@@ -40,30 +59,33 @@
     "svet:Ukrajina": 1,
     "svet:strucnjaci": 1,
     "svet:zalivske_drzave": 1,
-    "svet:zapadne_vlade": 5
+    "svet:zapadne_vlade": 6
    },
    "komentar": 1,
-   "n": 6,
+   "n": 7,
    "naslov_jaci": 0,
    "oblasti": {
     "geopolitika": 1,
-    "svet": 5
+    "svet": 6
    }
   },
   "B92": {
    "citira": {
     "srbija:EU_strani": 1,
     "srbija:SL": 1,
-    "srbija:SNS": 1,
+    "srbija:SNS": 2,
+    "srbija:institucije": 1,
+    "srbija:niko": 1,
+    "srbija:ostale_stranke": 1,
     "svet:Rusija": 1,
     "svet:anonimni": 2,
     "svet:zapadne_vlade": 1
    },
    "komentar": 0,
-   "n": 5,
+   "n": 9,
    "naslov_jaci": 2,
    "oblasti": {
-    "srbija": 3,
+    "srbija": 7,
     "svet": 2
    }
   },
@@ -110,17 +132,17 @@
   },
   "Danas": {
    "citira": {
-    "srbija:EU_strani": 3,
-    "srbija:SL": 1,
+    "srbija:EU_strani": 4,
+    "srbija:SL": 2,
     "srbija:SNS": 2,
-    "srbija:ostale_stranke": 1,
+    "srbija:ostale_stranke": 3,
     "srbija:strucnjaci": 1
    },
    "komentar": 0,
-   "n": 6,
+   "n": 10,
    "naslov_jaci": 1,
    "oblasti": {
-    "srbija": 6
+    "srbija": 10
    }
   },
   "ECFR": {
@@ -141,14 +163,15 @@
     "svet:Rusija": 2,
     "svet:Ukrajina": 1,
     "svet:medjunarodne_org": 1,
+    "svet:strucnjaci": 1,
     "svet:zalivske_drzave": 1,
     "svet:zapadne_vlade": 5
    },
-   "komentar": 0,
-   "n": 6,
+   "komentar": 1,
+   "n": 7,
    "naslov_jaci": 0,
    "oblasti": {
-    "svet": 6
+    "svet": 7
    }
   },
   "Euronews Srbija": {
@@ -165,14 +188,15 @@
   },
   "European Western Balkans": {
    "citira": {
-    "geopolitika:strucnjaci": 1,
+    "geopolitika:EU_institucije": 1,
+    "geopolitika:strucnjaci": 2,
     "geopolitika:zapadne_vlade": 1
    },
-   "komentar": 1,
-   "n": 2,
+   "komentar": 2,
+   "n": 3,
    "naslov_jaci": 0,
    "oblasti": {
-    "geopolitika": 2
+    "geopolitika": 3
    }
   },
   "FoNet": {
@@ -227,14 +251,15 @@
   },
   "Kurir": {
    "citira": {
-    "srbija:SL": 1,
-    "srbija:SNS": 1
+    "srbija:EU_strani": 1,
+    "srbija:SL": 2,
+    "srbija:SNS": 2
    },
    "komentar": 0,
-   "n": 2,
-   "naslov_jaci": 0,
+   "n": 5,
+   "naslov_jaci": 2,
    "oblasti": {
-    "srbija": 2
+    "srbija": 5
    }
   },
   "Kyiv Independent": {
@@ -280,18 +305,19 @@
   },
   "N1": {
    "citira": {
+    "srbija:EU_strani": 1,
     "srbija:SL": 2,
-    "srbija:SNS": 3,
-    "srbija:institucije": 3,
+    "srbija:SNS": 5,
+    "srbija:institucije": 4,
     "srbija:niko": 1,
-    "srbija:ostale_stranke": 2,
+    "srbija:ostale_stranke": 5,
     "srbija:strucnjaci": 1
    },
    "komentar": 0,
-   "n": 6,
+   "n": 10,
    "naslov_jaci": 0,
    "oblasti": {
-    "srbija": 6
+    "srbija": 10
    }
   },
   "Nova": {
@@ -310,16 +336,20 @@
   "RTS": {
    "citira": {
     "srbija:EU_strani": 1,
-    "srbija:SL": 1,
-    "srbija:SNS": 1,
-    "srbija:institucije": 4,
-    "srbija:ostale_stranke": 1
+    "srbija:SL": 2,
+    "srbija:SNS": 2,
+    "srbija:institucije": 5,
+    "srbija:ostale_stranke": 1,
+    "svet:Rusija": 1,
+    "svet:Ukrajina": 1,
+    "svet:zapadne_vlade": 1
    },
    "komentar": 0,
-   "n": 8,
+   "n": 12,
    "naslov_jaci": 0,
    "oblasti": {
-    "srbija": 8
+    "srbija": 11,
+    "svet": 1
    }
   },
   "Radar": {
@@ -365,14 +395,16 @@
   "TASS": {
    "citira": {
     "svet:EU_institucije": 1,
+    "svet:Iran": 1,
     "svet:Rusija": 5,
-    "svet:anonimni": 1
+    "svet:anonimni": 1,
+    "svet:zapadne_vlade": 1
    },
    "komentar": 0,
-   "n": 7,
+   "n": 8,
    "naslov_jaci": 0,
    "oblasti": {
-    "svet": 7
+    "svet": 8
    }
   },
   "Tanjug": {
@@ -446,10 +478,6 @@
    }
   }
  },
- "fokus": {
-  "uci": false,
-  "oblasti": {},
-  "dogadjaja": 0,
-  "dana_rada": 0
- }
+ "prag_izvora": 30,
+ "pravila": "procitano 1, sacuvano 3, odbaceno -2; tezina opada sa starosti (e^-dana/10); gleda se 30 dana"
 }
