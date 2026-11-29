@@ -261,6 +261,51 @@
   },
   {
    "oblast": "srbija",
+   "naziv": "TV Pink",
+   "domen": "pink.rs",
+   "iza": "nije provereno pri dopuni registra 29.11.2026.",
+   "oznaka": "pocetna oznaka pre promene vlasti: bliska SNS",
+   "placanje": false,
+   "vrsta": "medij"
+  },
+  {
+   "oblast": "srbija",
+   "naziv": "Prva",
+   "domen": "prva.rs",
+   "iza": "nije provereno pri dopuni registra 29.11.2026.",
+   "oznaka": "nema pocetne oznake",
+   "placanje": false,
+   "vrsta": "medij"
+  },
+  {
+   "oblast": "srbija",
+   "naziv": "Happy",
+   "domen": "happytv.rs",
+   "iza": "nije provereno pri dopuni registra 29.11.2026.",
+   "oznaka": "pocetna oznaka pre promene vlasti: bliska SNS",
+   "placanje": false,
+   "vrsta": "medij"
+  },
+  {
+   "oblast": "srbija",
+   "naziv": "Alo",
+   "domen": "alo.rs",
+   "iza": "nije provereno pri dopuni registra 29.11.2026.",
+   "oznaka": "pocetna oznaka: bliska SNS",
+   "placanje": false,
+   "vrsta": "medij"
+  },
+  {
+   "oblast": "srbija",
+   "naziv": "Telegraf",
+   "domen": "telegraf.rs",
+   "iza": "nije provereno pri dopuni registra 29.11.2026.",
+   "oznaka": "nema pocetne oznake",
+   "placanje": false,
+   "vrsta": "medij"
+  },
+  {
+   "oblast": "srbija",
    "naziv": "Vlada Srbije",
    "domen": "srbija.gov.rs",
    "iza": "zvanicni sajt",
@@ -1330,5 +1375,36 @@
    "niko"
   ]
  },
- "napomena": "Oznake uz politicke izvore su pocetna procena, ne izmereni podatak. Zamenjuje ih merenje kad izvor skupi 30 clanaka. Polje domen je pomoc za pretragu i nije provereno za svaki izvor; sajt se uvek prvo trazi pretragom."
+ "napomena": "Oznake uz politicke izvore su pocetna procena, ne izmereni podatak. Zamenjuje ih merenje kad izvor skupi 30 clanaka. Polje domen je pomoc za pretragu i nije provereno za svaki izvor; sajt se uvek prvo trazi pretragom.",
+ "vlast": [
+  {
+   "od": "",
+   "do": "2026-10-25",
+   "ko": "SNS i partneri (vlada i skupstinska vecina)",
+   "napomena": "stanje pre izbora 25.10.2026."
+  },
+  {
+   "od": "2026-10-25",
+   "do": "",
+   "ko": "Skupstinska vecina: Studentska lista. Vlada: tehnicki mandat (premijer Djuro Macut) do izbora nove vlade.",
+   "napomena": "Prelazni period: vlast je podeljena, zato se ton meri prema svakom taboru posebno."
+  }
+ ],
+ "merenje_medija": {
+  "opis": "Za svaki tekst o Srbiji sesija belezi ton prema SL i prema SNS i na cemu se zasniva glavna tvrdnja. Iz toga se racuna kako se izvor menja kroz vreme.",
+  "ton": {
+   "kritican": "tekst sam (ne samo citirani sagovornik) prikazuje tabor negativno: ocene u naslovu ili tekstu, samo optuzbe bez odgovora, izostavljanje cinjenica u korist tabora",
+   "neutralan": "prenosi sta je tabor uradio ili rekao uz navodjenje izvora; kad je tabor optuzen, daje i njegov odgovor ili kaze da ga nije dobio",
+   "naklonjen": "prenosi tvrdnje tabora bez provere ili pitanja, hvali ga ocenama, izostavlja poznate cinjenice protiv njega, ili je tekst promotivan",
+   "ne_odnosi_se": "tabor se u tekstu ne pominje ili je sporedan"
+  },
+  "osnov": {
+   "imenovan": "glavna tvrdnja ima imenovanog sagovornika ili ustanovu",
+   "dokument": "zasniva se na dokumentu, podatku ili snimku koji se navodi",
+   "anoniman": "neimenovani izvori, 'saznaje se', 'sagovornici'",
+   "bez_izvora": "tvrdnja bez ikakvog izvora"
+  },
+  "nagib": "Nagib = (udeo naklonjenih SNS - udeo kritickih SNS) - (udeo naklonjenih SL - udeo kritickih SL), od -2 (ka SL) do +2 (ka SNS); racuna se samo iz tekstova gde se tabor pominje. Blizu nule i uz kritiku prema oba tabora: znak nezavisnosti.",
+  "napomena": "Ocene daje sesija po ovim fiksnim pravilima; to je procena, ne nezavisno merenje. Ravnoteza nije isto sto i tacnost: medij moze citirati obe strane a birati sta prenosi."
+ }
 }
