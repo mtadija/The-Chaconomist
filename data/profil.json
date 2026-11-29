@@ -1,5 +1,5 @@
 {
- "izracunato": "2026-11-28T18:00:00+01:00",
+ "izracunato": "2026-11-29T08:30:00+01:00",
  "prag_izvora": 30,
  "izvori_merenje": {
   "021.rs": {
@@ -16,10 +16,9 @@
     "srbija": 4
    }
   },
-  "AFP": {
+  "ABC News (Australija)": {
    "citira": {
-    "svet:Izrael": 1,
-    "svet:medjunarodne_org": 1
+    "svet:niko": 1
    },
    "komentar": 0,
    "n": 1,
@@ -28,9 +27,33 @@
     "svet": 1
    }
   },
+  "AFP": {
+   "citira": {
+    "svet:Izrael": 1,
+    "svet:medjunarodne_org": 1,
+    "svet:niko": 1
+   },
+   "komentar": 0,
+   "n": 2,
+   "naslov_jaci": 0,
+   "oblasti": {
+    "svet": 2
+   }
+  },
   "AFP (preko Free Malaysia Today)": {
    "citira": {
     "svet:zalivske_drzave": 1
+   },
+   "komentar": 0,
+   "n": 1,
+   "naslov_jaci": 0,
+   "oblasti": {
+    "svet": 1
+   }
+  },
+  "ANI (preko WebIndia123)": {
+   "citira": {
+    "svet:Iran": 1
    },
    "komentar": 0,
    "n": 1,
@@ -95,25 +118,26 @@
     "geopolitika:medjunarodne_org": 1,
     "geopolitika:strucnjaci": 1,
     "geopolitika:zalivske_drzave": 1,
-    "geopolitika:zapadne_vlade": 1,
+    "geopolitika:zapadne_vlade": 2,
     "svet:EU_institucije": 1,
     "svet:Iran": 2,
+    "svet:Izrael": 2,
     "svet:Kina": 1,
-    "svet:Rusija": 1,
-    "svet:Ukrajina": 2,
+    "svet:Rusija": 2,
+    "svet:Ukrajina": 3,
     "svet:anonimni": 1,
     "svet:medjunarodne_org": 1,
-    "svet:niko": 1,
+    "svet:niko": 2,
     "svet:strucnjaci": 4,
     "svet:zalivske_drzave": 1,
     "svet:zapadne_vlade": 8
    },
-   "komentar": 2,
-   "n": 14,
+   "komentar": 3,
+   "n": 19,
    "naslov_jaci": 0,
    "oblasti": {
-    "geopolitika": 2,
-    "svet": 12
+    "geopolitika": 3,
+    "svet": 16
    }
   },
   "B92": {
@@ -205,17 +229,17 @@
   "Danas": {
    "citira": {
     "srbija:EU_strani": 4,
-    "srbija:SL": 3,
+    "srbija:SL": 5,
     "srbija:SNS": 2,
     "srbija:institucije": 1,
     "srbija:ostale_stranke": 3,
-    "srbija:strucnjaci": 1
+    "srbija:strucnjaci": 2
    },
-   "komentar": 0,
-   "n": 12,
+   "komentar": 1,
+   "n": 14,
    "naslov_jaci": 1,
    "oblasti": {
-    "srbija": 12
+    "srbija": 14
    }
   },
   "Direktno": {
@@ -241,6 +265,17 @@
     "srbija": 2
    }
   },
+  "Dotdotnews (prenosi Xinhua)": {
+   "citira": {
+    "svet:Kina": 1
+   },
+   "komentar": 0,
+   "n": 1,
+   "naslov_jaci": 0,
+   "oblasti": {
+    "svet": 1
+   }
+  },
   "ECFR": {
    "citira": {
     "geopolitika:niko": 2
@@ -254,21 +289,25 @@
   },
   "Euronews": {
    "citira": {
+    "geopolitika:EU_institucije": 1,
+    "geopolitika:medjunarodne_org": 1,
+    "geopolitika:niko": 1,
     "svet:EU_institucije": 2,
     "svet:Iran": 1,
-    "svet:Rusija": 2,
+    "svet:Rusija": 3,
     "svet:Ukrajina": 1,
     "svet:medjunarodne_org": 1,
-    "svet:niko": 2,
+    "svet:niko": 3,
     "svet:strucnjaci": 2,
     "svet:zalivske_drzave": 1,
     "svet:zapadne_vlade": 7
    },
    "komentar": 2,
-   "n": 11,
+   "n": 14,
    "naslov_jaci": 0,
    "oblasti": {
-    "svet": 11
+    "geopolitika": 1,
+    "svet": 13
    }
   },
   "Euronews Srbija": {
@@ -301,13 +340,14 @@
   },
   "FoNet": {
    "citira": {
-    "srbija:institucije": 1
+    "srbija:SL": 1,
+    "srbija:institucije": 2
    },
    "komentar": 0,
-   "n": 1,
+   "n": 2,
    "naslov_jaci": 0,
    "oblasti": {
-    "srbija": 1
+    "srbija": 2
    }
   },
   "Focus Taiwan": {
@@ -328,26 +368,27 @@
     "svet:anonimni": 1,
     "svet:strucnjaci": 1,
     "svet:zalivske_drzave": 1,
-    "svet:zapadne_vlade": 2
+    "svet:zapadne_vlade": 3
    },
    "komentar": 0,
-   "n": 2,
+   "n": 3,
    "naslov_jaci": 1,
    "oblasti": {
-    "svet": 2
+    "svet": 3
    }
   },
   "Gulf News": {
    "citira": {
-    "svet:Iran": 2,
-    "svet:zalivske_drzave": 2,
+    "svet:Iran": 3,
+    "svet:Izrael": 1,
+    "svet:zalivske_drzave": 4,
     "svet:zapadne_vlade": 1
    },
    "komentar": 0,
-   "n": 2,
+   "n": 5,
    "naslov_jaci": 0,
    "oblasti": {
-    "svet": 2
+    "svet": 5
    }
   },
   "ISW": {
@@ -390,30 +431,47 @@
     "srbija": 2
    }
   },
+  "JNS": {
+   "citira": {
+    "svet:Izrael": 1
+   },
+   "komentar": 0,
+   "n": 1,
+   "naslov_jaci": 0,
+   "oblasti": {
+    "svet": 1
+   }
+  },
   "Kurir": {
    "citira": {
     "srbija:EU_strani": 1,
-    "srbija:SL": 3,
-    "srbija:SNS": 2
+    "srbija:SL": 7,
+    "srbija:SNS": 5,
+    "srbija:institucije": 1,
+    "srbija:niko": 1,
+    "srbija:ostale_stranke": 1,
+    "srbija:strucnjaci": 2
    },
-   "komentar": 0,
-   "n": 6,
-   "naslov_jaci": 2,
+   "komentar": 1,
+   "n": 15,
+   "naslov_jaci": 3,
    "oblasti": {
-    "srbija": 6
+    "srbija": 15
    }
   },
   "Kyiv Independent": {
    "citira": {
-    "svet:Ukrajina": 2,
+    "svet:Rusija": 1,
+    "svet:Ukrajina": 3,
     "svet:anonimni": 1,
+    "svet:strucnjaci": 1,
     "svet:zapadne_vlade": 1
    },
    "komentar": 0,
-   "n": 2,
+   "n": 4,
    "naslov_jaci": 0,
    "oblasti": {
-    "svet": 2
+    "svet": 4
    }
   },
   "Kyiv Post": {
@@ -446,19 +504,19 @@
   },
   "N1": {
    "citira": {
-    "srbija:EU_strani": 1,
+    "srbija:EU_strani": 3,
     "srbija:SL": 3,
     "srbija:SNS": 7,
-    "srbija:institucije": 5,
+    "srbija:institucije": 6,
     "srbija:niko": 1,
-    "srbija:ostale_stranke": 6,
-    "srbija:strucnjaci": 3
+    "srbija:ostale_stranke": 7,
+    "srbija:strucnjaci": 4
    },
-   "komentar": 1,
-   "n": 15,
+   "komentar": 2,
+   "n": 18,
    "naslov_jaci": 0,
    "oblasti": {
-    "srbija": 15
+    "srbija": 18
    }
   },
   "N1 (FoNet)": {
@@ -474,15 +532,16 @@
   },
   "Nova": {
    "citira": {
-    "srbija:SL": 2,
-    "srbija:SNS": 1,
-    "srbija:strucnjaci": 1
+    "srbija:SL": 4,
+    "srbija:SNS": 2,
+    "srbija:ostale_stranke": 1,
+    "srbija:strucnjaci": 2
    },
    "komentar": 1,
-   "n": 4,
+   "n": 6,
    "naslov_jaci": 0,
    "oblasti": {
-    "srbija": 4
+    "srbija": 6
    }
   },
   "RTS": {
@@ -533,6 +592,18 @@
     "svet": 1
    }
   },
+  "SBS News": {
+   "citira": {
+    "svet:Kina": 1,
+    "svet:zapadne_vlade": 1
+   },
+   "komentar": 0,
+   "n": 1,
+   "naslov_jaci": 0,
+   "oblasti": {
+    "svet": 1
+   }
+  },
   "Sabq": {
    "citira": {
     "svet:Iran": 1,
@@ -564,17 +635,17 @@
    "citira": {
     "svet:EU_institucije": 2,
     "svet:Iran": 2,
-    "svet:Rusija": 6,
+    "svet:Rusija": 7,
     "svet:Ukrajina": 1,
     "svet:anonimni": 2,
     "svet:zalivske_drzave": 1,
     "svet:zapadne_vlade": 3
    },
    "komentar": 0,
-   "n": 12,
+   "n": 13,
    "naslov_jaci": 0,
    "oblasti": {
-    "svet": 12
+    "svet": 13
    }
   },
   "Taipei Times": {
@@ -598,6 +669,18 @@
    "naslov_jaci": 0,
    "oblasti": {
     "srbija": 5
+   }
+  },
+  "The American Conservative": {
+   "citira": {
+    "svet:Iran": 1,
+    "svet:zapadne_vlade": 1
+   },
+   "komentar": 0,
+   "n": 1,
+   "naslov_jaci": 0,
+   "oblasti": {
+    "svet": 1
    }
   },
   "The Independent (preko Yahoo News Australia)": {
@@ -677,18 +760,18 @@
     "svet:EU_institucije": 1,
     "svet:Iran": 1,
     "svet:Ukrajina": 1,
-    "svet:anonimni": 1,
-    "svet:niko": 2,
+    "svet:anonimni": 2,
+    "svet:niko": 3,
     "svet:strucnjaci": 1,
     "svet:zalivske_drzave": 1,
     "svet:zapadne_vlade": 2
    },
    "komentar": 1,
-   "n": 6,
+   "n": 7,
    "naslov_jaci": 0,
    "oblasti": {
     "geopolitika": 1,
-    "svet": 5
+    "svet": 6
    }
   },
   "bdnews24": {
