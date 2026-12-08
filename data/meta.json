@@ -1,43 +1,43 @@
 {
  "kursevi": {
-  "datum": "04.12.2026.",
-  "izvor": "Srednji EUR 117,6479 i USD 108,8123: NBS 'Zvanicni srednji kurs dinara' (webappcenter.nbs.rs), lista br. 232 od 4.12.2026. Kupovni i prodajni: kamatica.com ('Kursna lista Narodne banke Srbije na dan 04.12.2026') i servisinfo.com (na dan 04.12.2026), isti brojevi na oba, srednji se poklapa sa NBS. Na sajtovima decimalna tacka, prepisano sa zarezom. PRENETO iz meta.json bez izmene brojeva jer je vikend (nedelja 6.12.): lista br. 232 je poslednja formirana, novija nije potvrdjena.",
-  "lista": "Kursna lista NBS br. 232",
+  "datum": "08.12.2026.",
+  "izvor": "Kupovni, srednji i prodajni za EUR i USD: kamatica.com ('Kursna lista NBS', strana za 08.12.2026), decimalna tacka prepisana kao zarez. Srednji EUR 117,6460 poklapa se sa NBS kako ga prenose RTV (preko Naslovi.net, 'Srednji kurs dinara za evro 117,6460 dinara') i Gledaj.rs/Euronews (08.12.2026). Sa sajta NBS nije procitano (strana kursne liste prazna bez skripte). USD srednji 108,1902 nije potvrdjen drugim izvorom; Gledaj.rs navodi 'indikativni' kurs dolara 108,2798.",
+  "lista": "Kursna lista NBS za 08.12.2026 (broj liste nije procitan)",
   "valute": [
    {
-    "kupovni": "117,2950",
-    "prodajni": "118,0008",
-    "srednji": "117,6479",
+    "kupovni": "117,2931",
+    "prodajni": "117,9989",
+    "srednji": "117,6460",
     "valuta": "EUR"
    },
    {
-    "kupovni": "108,4859",
-    "prodajni": "109,1387",
-    "srednji": "108,8123",
+    "kupovni": "107,8656",
+    "prodajni": "108,5148",
+    "srednji": "108,1902",
     "valuta": "USD"
    }
   ]
  },
  "nove_po_oblasti": {
-  "ekonomija": 0,
-  "geopolitika": 0,
-  "komunikacija": 0,
-  "ponude": 0,
-  "putovanja": 0,
-  "razvoj": 0,
-  "srbija": 1,
-  "svet": 1
+  "ekonomija": 5,
+  "geopolitika": 3,
+  "komunikacija": 1,
+  "ponude": 3,
+  "putovanja": 2,
+  "razvoj": 1,
+  "srbija": 6,
+  "svet": 4
  },
- "osvezeno": "2026-12-07T18:00:00+01:00",
+ "osvezeno": "2026-12-08T08:30:00+01:00",
  "po_oblasti": {
-  "ekonomija": 100,
-  "geopolitika": 60,
-  "komunikacija": 55,
-  "ponude": 38,
-  "putovanja": 38,
-  "razvoj": 60,
-  "srbija": 115,
-  "svet": 107
+  "ekonomija": 105,
+  "geopolitika": 63,
+  "komunikacija": 56,
+  "ponude": 41,
+  "putovanja": 40,
+  "razvoj": 61,
+  "srbija": 121,
+  "svet": 111
  },
  "pocetak": "2026-11-27T15:00:00+01:00",
  "pokazatelji": [
@@ -54,16 +54,16 @@
    "vrednost": "4,4% (oktobar 2026)"
   },
   {
-   "datum": "07.12.2026.",
-   "izvor": "Zvanicni srednji kurs NBS za 7.12.2026 kako ga prenose Kurir Biznis (07.12. 7:00), Mondo (6:00) i Gledaj.rs; isti broj na sva tri. Na sajtu NBS nije procitano (strana kursne liste prazna bez skripte). USD prema istim izvorima 108,5706.",
+   "datum": "08.12.2026.",
+   "izvor": "NBS kako je prenose RTV (preko Naslovi.net) i Gledaj.rs/Euronews 08.12.2026; isti broj na kamatica.com. Na sajtu NBS nije procitano.",
    "naziv": "Srednji kurs EUR (NBS)",
-   "vrednost": "117,6471"
+   "vrednost": "117,6460"
   },
   {
-   "datum": "07.12.2026.",
-   "izvor": "Reuters preko Business Recorder ('Oil rises over $1 a barrel...', 07.12.2026); u petak Brent pao oko 1,4%.",
+   "datum": "08.12.2026.",
+   "izvor": "Reuters preko 103.7 The KRRO ('Oil extends decline as surplus concern outweighs Hormuz shipping risk'); OilPrice.com istog jutra 89,81.",
    "naziv": "Nafta Brent",
-   "vrednost": "93,05 USD/bbl (+1,55%, 7.12. u 05:13 GMT)"
+   "vrednost": "89,63 USD/bbl (-0,3%, 8.12. u 05:00 GMT; najnize od 24.11.)"
   },
   {
    "datum": "07.12.2026.",
@@ -81,882 +81,924 @@
  "pokrivenost": [
   {
    "izvor": "RTS",
-   "napomena": "Nije posebno pregledano u vecernjem terminu (budzet poziva usmeren na glavne dogadjaje dana).",
+   "napomena": "Tekst o proglasenju Karica unet kao glavni izvor zapisa.",
    "oblast": "srbija",
-   "stanje": "nije_procitan"
+   "stanje": "procitan"
   },
   {
    "izvor": "Tanjug",
-   "napomena": "Procitan tekst o kandidaturama ili kampanji.",
+   "napomena": "Procitana 4 teksta (Mihajlovic 208, pet kandidatura, Novi Becej, Cupic).",
    "oblast": "srbija",
    "stanje": "procitan"
   },
   {
    "izvor": "Beta",
-   "napomena": "Nije posebno pregledano u vecernjem terminu (budzet poziva usmeren na glavne dogadjaje dana).",
-   "oblast": "srbija",
-   "stanje": "nije_procitan"
-  },
-  {
-   "izvor": "FoNet",
-   "napomena": "Nije posebno pregledano u vecernjem terminu (budzet poziva usmeren na glavne dogadjaje dana).",
-   "oblast": "srbija",
-   "stanje": "nije_procitan"
-  },
-  {
-   "izvor": "N1",
-   "napomena": "Nije posebno pregledano u vecernjem terminu (budzet poziva usmeren na glavne dogadjaje dana).",
-   "oblast": "srbija",
-   "stanje": "nije_procitan"
-  },
-  {
-   "izvor": "Nova",
-   "napomena": "Nije posebno pregledano u vecernjem terminu (budzet poziva usmeren na glavne dogadjaje dana).",
-   "oblast": "srbija",
-   "stanje": "nije_procitan"
-  },
-  {
-   "izvor": "Danas",
-   "napomena": "Procitan tekst od 4.12 (Saicic u Pozarevcu), stariji i vec pokriven; novo nije nadjeno.",
-   "oblast": "srbija",
-   "stanje": "prazan"
-  },
-  {
-   "izvor": "Radar",
-   "napomena": "Nije posebno pregledano u vecernjem terminu (budzet poziva usmeren na glavne dogadjaje dana).",
-   "oblast": "srbija",
-   "stanje": "nije_procitan"
-  },
-  {
-   "izvor": "Vreme",
-   "napomena": "Procitan tekst o kandidaturama ili kampanji.",
+   "napomena": "Procitano preko 021.rs (Beta) o Karicu; sajt beta.rs nije otvaran.",
    "oblast": "srbija",
    "stanje": "procitan"
   },
   {
-   "izvor": "Politika",
-   "napomena": "Nije posebno pregledano u vecernjem terminu (budzet poziva usmeren na glavne dogadjaje dana).",
+   "izvor": "N1",
+   "napomena": "Procitan tekst o Mihajlovic (208 potpisa); tekst N1 o Vucevicevoj izjavi nije nadjen.",
    "oblast": "srbija",
-   "stanje": "nije_procitan"
+   "stanje": "procitan"
+  },
+  {
+   "izvor": "Danas",
+   "napomena": "Procitan tekst o kampanji i izlaznosti (5.12).",
+   "oblast": "srbija",
+   "stanje": "procitan"
   },
   {
    "izvor": "Vecernje novosti",
-   "napomena": "Otvoren tekst o tenzijama u SL, ali je od 10.11.2026 - nije unet.",
-   "oblast": "srbija",
-   "stanje": "prazan"
-  },
-  {
-   "izvor": "NIN",
-   "napomena": "Nije posebno pregledano u vecernjem terminu (budzet poziva usmeren na glavne dogadjaje dana).",
-   "oblast": "srbija",
-   "stanje": "nije_procitan"
-  },
-  {
-   "izvor": "Blic",
-   "napomena": "Nije posebno pregledano u vecernjem terminu (budzet poziva usmeren na glavne dogadjaje dana).",
-   "oblast": "srbija",
-   "stanje": "nije_procitan"
-  },
-  {
-   "izvor": "B92",
-   "napomena": "Procitan tekst o kandidaturama ili kampanji.",
+   "napomena": "Procitana 2 teksta (Karic/Mihajlovic, Vucevic o Saicicu).",
    "oblast": "srbija",
    "stanje": "procitan"
   },
   {
    "izvor": "Kurir",
-   "napomena": "Nije posebno pregledano u vecernjem terminu (budzet poziva usmeren na glavne dogadjaje dana).",
+   "napomena": "Procitana 3 teksta (Mihajlovic, Vucevic, plenum MATF i Soskic).",
    "oblast": "srbija",
-   "stanje": "nije_procitan"
+   "stanje": "procitan"
   },
   {
    "izvor": "Informer",
-   "napomena": "Pretraga nije vratila Informer tekst o izborima; kursnu listu Informera nije bilo moguce datirati (godina nejasna).",
+   "napomena": "Procitan tekst o Vucevicu i Saicicu.",
+   "oblast": "srbija",
+   "stanje": "procitan"
+  },
+  {
+   "izvor": "B92",
+   "napomena": "Procitana 2 teksta (Mihajlovic, Vucevic).",
+   "oblast": "srbija",
+   "stanje": "procitan"
+  },
+  {
+   "izvor": "Alo",
+   "napomena": "Procitan tekst o Karicu i Mihajlovic (534 potpisa).",
+   "oblast": "srbija",
+   "stanje": "procitan"
+  },
+  {
+   "izvor": "021.rs",
+   "napomena": "Procitan tekst o Karicu (Beta).",
+   "oblast": "srbija",
+   "stanje": "procitan"
+  },
+  {
+   "izvor": "Vreme",
+   "napomena": "Procitan tekst o kandidatima za mandatara (4.12) - vec pokriveno, nista novije od 7.12. nije nadjeno u pretrazi.",
+   "oblast": "srbija",
+   "stanje": "prazan"
+  },
+  {
+   "izvor": "Blic",
+   "napomena": "Blic tekst o RIK i Mihajlovic pojavio se samo kao izvod na Naslovi.net; otvaranje naslovi.net nije odobreno (dozvola nije data na vreme).",
    "oblast": "srbija",
    "stanje": "nije_procitan"
   },
   {
-   "izvor": "Euronews Srbija",
-   "napomena": "Nije posebno pregledano u vecernjem terminu (budzet poziva usmeren na glavne dogadjaje dana).",
-   "oblast": "srbija",
-   "stanje": "nije_procitan"
-  },
-  {
-   "izvor": "BIRN / Balkan Insight",
-   "napomena": "Nije posebno pregledano u vecernjem terminu (budzet poziva usmeren na glavne dogadjaje dana).",
-   "oblast": "srbija",
-   "stanje": "nije_procitan"
-  },
-  {
-   "izvor": "KRIK",
-   "napomena": "Nije posebno pregledano u vecernjem terminu (budzet poziva usmeren na glavne dogadjaje dana).",
-   "oblast": "srbija",
-   "stanje": "nije_procitan"
-  },
-  {
-   "izvor": "CINS",
-   "napomena": "Nije posebno pregledano u vecernjem terminu (budzet poziva usmeren na glavne dogadjaje dana).",
+   "izvor": "Nova",
+   "napomena": "Pojavio se u pretrazi samo sa starijim tekstovima; nijedan clanak od 7.12. nije pronadjen ni otvoren.",
    "oblast": "srbija",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "Insajder",
-   "napomena": "Nije posebno pregledano u vecernjem terminu (budzet poziva usmeren na glavne dogadjaje dana).",
+   "napomena": "U pretrazi se pojavio samo tekst o Nestorovicevoj predaji potpisa (vec pokriveno); nije otvaran.",
+   "oblast": "srbija",
+   "stanje": "nije_procitan"
+  },
+  {
+   "izvor": "Radar",
+   "napomena": "Nije posebno pretrazivan zbog budzeta poziva.",
+   "oblast": "srbija",
+   "stanje": "nije_procitan"
+  },
+  {
+   "izvor": "Politika",
+   "napomena": "Nije se pojavila u rezultatima pretraga za glavne teme; nije pretrazivana posebno.",
+   "oblast": "srbija",
+   "stanje": "nije_procitan"
+  },
+  {
+   "izvor": "NIN",
+   "napomena": "Nije pretrazivan zbog budzeta poziva.",
+   "oblast": "srbija",
+   "stanje": "nije_procitan"
+  },
+  {
+   "izvor": "Euronews Srbija",
+   "napomena": "Nije pretrazivan zbog budzeta poziva.",
+   "oblast": "srbija",
+   "stanje": "nije_procitan"
+  },
+  {
+   "izvor": "BIRN / Balkan Insight",
+   "napomena": "Nije pretrazivan zbog budzeta poziva.",
+   "oblast": "srbija",
+   "stanje": "nije_procitan"
+  },
+  {
+   "izvor": "KRIK",
+   "napomena": "Nije pretrazivan zbog budzeta poziva.",
+   "oblast": "srbija",
+   "stanje": "nije_procitan"
+  },
+  {
+   "izvor": "CINS",
+   "napomena": "Nije pretrazivan zbog budzeta poziva.",
    "oblast": "srbija",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "BBC na srpskom",
-   "napomena": "Nije posebno pregledano u vecernjem terminu (budzet poziva usmeren na glavne dogadjaje dana).",
+   "napomena": "Vodic kroz izbore (7.12) pojavio se samo kao izvod na Naslovi.net; nije otvaran.",
    "oblast": "srbija",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "Radio Slobodna Evropa",
-   "napomena": "Nije posebno pregledano u vecernjem terminu (budzet poziva usmeren na glavne dogadjaje dana).",
-   "oblast": "srbija",
-   "stanje": "nije_procitan"
-  },
-  {
-   "izvor": "021.rs",
-   "napomena": "Nije posebno pregledano u vecernjem terminu (budzet poziva usmeren na glavne dogadjaje dana).",
+   "napomena": "U pretrazi samo arhivski tekstovi; nije otvaran.",
    "oblast": "srbija",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "Istinomer",
-   "napomena": "Nije posebno pregledano u vecernjem terminu (budzet poziva usmeren na glavne dogadjaje dana).",
+   "napomena": "Nije pretrazivan zbog budzeta poziva.",
    "oblast": "srbija",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "TV Pink",
-   "napomena": "Nije posebno pregledano u vecernjem terminu (budzet poziva usmeren na glavne dogadjaje dana).",
+   "napomena": "Sajt nije otvaran; Vuceviceva izjava sa TV Pink procitana preko B92, Kurira, Informera i Novosti.",
    "oblast": "srbija",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "Prva",
-   "napomena": "Nije posebno pregledano u vecernjem terminu (budzet poziva usmeren na glavne dogadjaje dana).",
+   "napomena": "Nije se pojavila u rezultatima pretrage; nije pretrazivana posebno.",
    "oblast": "srbija",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "Happy",
-   "napomena": "Nije posebno pregledano u vecernjem terminu (budzet poziva usmeren na glavne dogadjaje dana).",
-   "oblast": "srbija",
-   "stanje": "nije_procitan"
-  },
-  {
-   "izvor": "Alo",
-   "napomena": "Nije posebno pregledano u vecernjem terminu (budzet poziva usmeren na glavne dogadjaje dana).",
+   "napomena": "Nije se pojavio u rezultatima pretrage; nije pretrazivan posebno.",
    "oblast": "srbija",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "Telegraf",
-   "napomena": "Procitan tekst o kandidaturama ili kampanji.",
+   "napomena": "Nije se pojavio u rezultatima pretrage za teme od 7.12.",
    "oblast": "srbija",
-   "stanje": "procitan"
+   "stanje": "nije_procitan"
+  },
+  {
+   "izvor": "FoNet",
+   "napomena": "Nije pretrazivan posebno; nijedan FoNet tekst od 7.12. nije se pojavio u pretrazi.",
+   "oblast": "srbija",
+   "stanje": "nije_procitan"
   },
   {
    "izvor": "Vlada Srbije",
-   "napomena": "Nije posebno pregledano u vecernjem terminu (budzet poziva usmeren na glavne dogadjaje dana).",
+   "napomena": "Sajt nije otvaran zbog budzeta poziva.",
    "oblast": "srbija",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "Predsednik Republike",
-   "napomena": "Nije posebno pregledano u vecernjem terminu (budzet poziva usmeren na glavne dogadjaje dana).",
+   "napomena": "Sajt nije otvaran; sastanak v.d. predsednika Cupica procitan preko Tanjuga.",
    "oblast": "srbija",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "Narodna skupstina",
-   "napomena": "Nije posebno pregledano u vecernjem terminu (budzet poziva usmeren na glavne dogadjaje dana).",
+   "napomena": "Sajt nije otvaran zbog budzeta poziva.",
    "oblast": "srbija",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "RIK",
-   "napomena": "Sajt RIK nije otvaran; odluke o tri kandidature trazene preko medija i nisu nadjene.",
+   "napomena": "Sajt RIK nije otvaran; odluke RIK od 7.12. prepisane iz RTS, Novosti, Alo i 021.",
    "oblast": "srbija",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "Reuters",
-   "napomena": "CNBC prenos Reuters vesti o nafti vratio gresku (client_error).",
+   "napomena": "Pretraga nije dala svez Reuters clanak (7-8.12.); pretraga ogranicena na reuters.com odbijena od posrednika (HTTP 400).",
    "oblast": "svet",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "AP",
-   "napomena": "Nije posebno pregledano u vecernjem terminu (budzet poziva usmeren na glavne dogadjaje dana).",
+   "napomena": "Nije posebno pretrazivan u ovom terminu zbog budzeta poziva; nijedan clanak sa ovog sajta nije otvoren.",
    "oblast": "svet",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "AFP",
-   "napomena": "Nije posebno pregledano u vecernjem terminu (budzet poziva usmeren na glavne dogadjaje dana).",
+   "napomena": "Nije posebno pretrazivan u ovom terminu zbog budzeta poziva; nijedan clanak sa ovog sajta nije otvoren.",
    "oblast": "svet",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "BBC News",
-   "napomena": "Nije posebno pregledano u vecernjem terminu (budzet poziva usmeren na glavne dogadjaje dana).",
+   "napomena": "Nije posebno pretrazivan u ovom terminu zbog budzeta poziva; nijedan clanak sa ovog sajta nije otvoren.",
    "oblast": "svet",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "Deutsche Welle",
-   "napomena": "Nije posebno pregledano u vecernjem terminu (budzet poziva usmeren na glavne dogadjaje dana).",
+   "napomena": "Nije posebno pretrazivan u ovom terminu zbog budzeta poziva; nijedan clanak sa ovog sajta nije otvoren.",
    "oblast": "svet",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "France 24",
-   "napomena": "Nije posebno pregledano u vecernjem terminu (budzet poziva usmeren na glavne dogadjaje dana).",
+   "napomena": "Nije posebno pretrazivan u ovom terminu zbog budzeta poziva; nijedan clanak sa ovog sajta nije otvoren.",
    "oblast": "svet",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "The Guardian",
-   "napomena": "Nije posebno pregledano u vecernjem terminu (budzet poziva usmeren na glavne dogadjaje dana).",
+   "napomena": "Nije posebno pretrazivan u ovom terminu zbog budzeta poziva; nijedan clanak sa ovog sajta nije otvoren.",
    "oblast": "svet",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "Wall Street Journal",
-   "napomena": "Nije posebno pregledano u vecernjem terminu (budzet poziva usmeren na glavne dogadjaje dana).",
+   "napomena": "Placeni sadrzaj; nije pretrazivan.",
    "oblast": "svet",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "Fox News",
-   "napomena": "Nije posebno pregledano u vecernjem terminu (budzet poziva usmeren na glavne dogadjaje dana).",
+   "napomena": "Pretraga vratila samo starije Fox tekstove (bez 7-8.12.); nije otvaran.",
    "oblast": "svet",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "Politico Europe",
-   "napomena": "Nije posebno pregledano u vecernjem terminu (budzet poziva usmeren na glavne dogadjaje dana).",
+   "napomena": "Nije posebno pretrazivan u ovom terminu zbog budzeta poziva; nijedan clanak sa ovog sajta nije otvoren.",
    "oblast": "svet",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "Euronews",
-   "napomena": "Nije posebno pregledano u vecernjem terminu (budzet poziva usmeren na glavne dogadjaje dana).",
+   "napomena": "Pretraga ogranicena na euronews.com odbijena od posrednika (HTTP 400); u ostalim rezultatima nije bilo svezeg teksta.",
    "oblast": "svet",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "Al Jazeera English",
-   "napomena": "Objasnjenje o vladi Ajzenkota.",
+   "napomena": "Liveblog 8.12. i clanak 7.12. otvoreni i uneti.",
    "oblast": "svet",
    "stanje": "procitan"
   },
   {
    "izvor": "Xinhua",
-   "napomena": "Nije posebno pregledano u vecernjem terminu (budzet poziva usmeren na glavne dogadjaje dana).",
+   "napomena": "Pretraga po Xinhua nije vratila tekst od 7-8.12. (samo starije kineske izjave u SB UN); nijedan clanak nije otvoren.",
    "oblast": "svet",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "TASS",
-   "napomena": "Nije posebno pregledano u vecernjem terminu (budzet poziva usmeren na glavne dogadjaje dana).",
+   "napomena": "Tri clanka od 7.12. (Kremlj, Vens, Arakci) otvorena i uneta; TASS ne navodi godinu ni vreme objave.",
    "oblast": "svet",
-   "stanje": "nije_procitan"
+   "stanje": "procitan"
   },
   {
    "izvor": "ISW",
-   "napomena": "Procena za 6.12 vec je u listi; procena za 7.12 jos nije objavljena u pretrazi.",
+   "napomena": "Procena za 7.12. procitana preko Kyiv Post; direktno otvaranje criticalthreats.org odbijeno (adresa nije bila u rezultatu pretrage, dozvola nije data).",
+   "oblast": "geopolitika",
+   "stanje": "procitan"
+  },
+  {
+   "izvor": "Chatham House",
+   "napomena": "Pretraga vratila samo starije tekstove (2025, februar-maj 2026); nista od 5.12. Nije otvarano.",
    "oblast": "geopolitika",
    "stanje": "prazan"
   },
   {
-   "izvor": "Chatham House",
-   "napomena": "Nije posebno pregledano u vecernjem terminu (budzet poziva usmeren na glavne dogadjaje dana).",
-   "oblast": "geopolitika",
-   "stanje": "nije_procitan"
-  },
-  {
    "izvor": "CSIS",
-   "napomena": "Nije posebno pregledano u vecernjem terminu (budzet poziva usmeren na glavne dogadjaje dana).",
+   "napomena": "Obuhvacen zajednickom pretragom think-tankova (Chatham House/CSIS/IISS, decembar 2026); nijedan svez rezultat. Sajt nije posebno otvaran.",
    "oblast": "geopolitika",
-   "stanje": "nije_procitan"
+   "stanje": "prazan"
   },
   {
    "izvor": "ECFR",
-   "napomena": "Nije posebno pregledano u vecernjem terminu (budzet poziva usmeren na glavne dogadjaje dana).",
+   "napomena": "Nije posebno pretrazivan u ovom terminu zbog budzeta poziva.",
    "oblast": "geopolitika",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "Carnegie Endowment",
-   "napomena": "Procitan tekst Dimitara Becheva o Zapadnom Balkanu, ali je od 1.12 (stariji od 3 dana) - nije unet.",
+   "napomena": "Pretraga vratila tekst o Zapadnom Balkanu (vec u listi, v205ef4d47d) i analizu iz novembra; nista novo od 5.12. Nije otvarano.",
    "oblast": "geopolitika",
    "stanje": "prazan"
   },
   {
    "izvor": "IISS",
-   "napomena": "Nije posebno pregledano u vecernjem terminu (budzet poziva usmeren na glavne dogadjaje dana).",
+   "napomena": "Obuhvacen zajednickom pretragom think-tankova (Chatham House/CSIS/IISS, decembar 2026); nijedan svez rezultat. Sajt nije posebno otvaran.",
    "oblast": "geopolitika",
-   "stanje": "nije_procitan"
+   "stanje": "prazan"
   },
   {
    "izvor": "Security Council Report",
-   "napomena": "Nije posebno pregledano u vecernjem terminu (budzet poziva usmeren na glavne dogadjaje dana).",
+   "napomena": "Pretraga o sednici SB UN o Iranu (7.12.) nije vratila SCR stranicu; nije pregledan.",
    "oblast": "geopolitika",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "Foreign Affairs",
-   "napomena": "Nije posebno pregledano u vecernjem terminu (budzet poziva usmeren na glavne dogadjaje dana).",
+   "napomena": "Placeni sadrzaj; nije pretrazivan.",
    "oblast": "geopolitika",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "Foreign Policy",
-   "napomena": "Nije posebno pregledano u vecernjem terminu (budzet poziva usmeren na glavne dogadjaje dana).",
+   "napomena": "Placeni sadrzaj; nije pretrazivan.",
    "oblast": "geopolitika",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "War on the Rocks",
-   "napomena": "Nije posebno pregledano u vecernjem terminu (budzet poziva usmeren na glavne dogadjaje dana).",
+   "napomena": "Nije posebno pretrazivan u ovom terminu zbog budzeta poziva.",
    "oblast": "geopolitika",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "Responsible Statecraft",
-   "napomena": "Nije posebno pregledano u vecernjem terminu (budzet poziva usmeren na glavne dogadjaje dana).",
+   "napomena": "Pretraga vratila samo starije tekstove (otvoren jedan iz februara 2026); nista novo od 5.12.",
    "oblast": "geopolitika",
-   "stanje": "nije_procitan"
+   "stanje": "prazan"
   },
   {
    "izvor": "The Diplomat",
-   "napomena": "Nije posebno pregledano u vecernjem terminu (budzet poziva usmeren na glavne dogadjaje dana).",
+   "napomena": "Nije posebno pretrazivan u ovom terminu zbog budzeta poziva.",
    "oblast": "geopolitika",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "European Western Balkans",
-   "napomena": "Pretraga nije dala nove tekstove posle 4.12.",
+   "napomena": "Rubrika 'latest' pregledana: jedan nov tekst od 7.12. (Kos u Pristini), unet.",
    "oblast": "geopolitika",
-   "stanje": "prazan"
+   "stanje": "procitan"
   },
   {
    "izvor": "Al Jazeera Balkans",
-   "napomena": "Nije posebno pregledano u vecernjem terminu (budzet poziva usmeren na glavne dogadjaje dana).",
+   "napomena": "Nije posebno pretrazivan u ovom terminu zbog budzeta poziva.",
    "oblast": "geopolitika",
    "stanje": "nije_procitan"
   },
   {
+   "izvor": "ABC News (van registra)",
+   "napomena": "Live blog o Iranu (7.12.) procitan za pokrivanje.",
+   "oblast": "svet",
+   "stanje": "procitan"
+  },
+  {
+   "izvor": "Kyiv Post (van registra)",
+   "napomena": "Clanak o napadima na energetiku 7.12. i ISW procena 7.12.",
+   "oblast": "svet",
+   "stanje": "procitan"
+  },
+  {
+   "izvor": "CNBC, Al Arabiya (van registra)",
+   "napomena": "Clanci od 7.12. o tankerima u Ormuzu nisu se otvorili (greska sajta).",
+   "oblast": "svet",
+   "stanje": "nije_procitan"
+  },
+  {
    "izvor": "NBS",
-   "napomena": "Nova kursna lista posle br. 232 nije procitana: pretraga nije dala stranu NBS, a Informer tekst ima nejasnu godinu. Kursevi preneti bez izmene.",
+   "napomena": "strana kursne liste na nbs.rs prazna bez skripte; kurs procitan preko RTV/Gledaj.rs i kamatica.com; sednica IO 10.12.",
    "oblast": "ekonomija",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "RZS",
-   "napomena": "Nije posebno pregledano u vecernjem terminu (budzet poziva usmeren na glavne dogadjaje dana).",
+   "napomena": "nije posebno pregledan u ovom terminu (budzet poziva usmeren na medije i kurs); novembarska inflacija izlazi 11.12.",
    "oblast": "ekonomija",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "Ministarstvo finansija",
-   "napomena": "Nije posebno pregledano u vecernjem terminu (budzet poziva usmeren na glavne dogadjaje dana).",
+   "napomena": "nije posebno pregledan u ovom terminu (budzet poziva usmeren na medije i kurs); vest o javnom dugu na Biznis.rs (5.12.) nije otvorena - zahtev za dozvolu nije odobren na vreme",
    "oblast": "ekonomija",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "Fiskalni savet",
-   "napomena": "Nije posebno pregledano u vecernjem terminu (budzet poziva usmeren na glavne dogadjaje dana).",
+   "napomena": "sajt nije otvaran; studija od 7.12. preneta preko Biznis.rs",
    "oblast": "ekonomija",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "ECB",
-   "napomena": "Pretraga vratila samo stare materijale; sednica ECB 17.12 vec pomenuta u listi.",
+   "napomena": "nije posebno pregledan u ovom terminu (budzet poziva usmeren na medije i kurs); pretraga vratila samo starije clanke (1.12. i ranije)",
    "oblast": "ekonomija",
-   "stanje": "prazan"
+   "stanje": "nije_procitan"
   },
   {
    "izvor": "Eurostat",
-   "napomena": "Nije posebno pregledano u vecernjem terminu (budzet poziva usmeren na glavne dogadjaje dana).",
+   "napomena": "nije posebno pregledan u ovom terminu (budzet poziva usmeren na medije i kurs)",
    "oblast": "ekonomija",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "Fed",
-   "napomena": "Nije posebno pregledano u vecernjem terminu (budzet poziva usmeren na glavne dogadjaje dana).",
+   "napomena": "nije posebno pregledan u ovom terminu (budzet poziva usmeren na medije i kurs); pretraga za najavu odluke 9.12. vratila samo tekstove iz 2025",
    "oblast": "ekonomija",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "BLS",
-   "napomena": "Nije posebno pregledano u vecernjem terminu (budzet poziva usmeren na glavne dogadjaje dana).",
+   "napomena": "nije posebno pregledan u ovom terminu (budzet poziva usmeren na medije i kurs)",
    "oblast": "ekonomija",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "BEA",
-   "napomena": "Nije posebno pregledano u vecernjem terminu (budzet poziva usmeren na glavne dogadjaje dana).",
+   "napomena": "nije posebno pregledan u ovom terminu (budzet poziva usmeren na medije i kurs)",
    "oblast": "ekonomija",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "MMF",
-   "napomena": "Nije posebno pregledano u vecernjem terminu (budzet poziva usmeren na glavne dogadjaje dana).",
+   "napomena": "nije posebno pregledan u ovom terminu (budzet poziva usmeren na medije i kurs)",
    "oblast": "ekonomija",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "Svetska banka",
-   "napomena": "Nije posebno pregledano u vecernjem terminu (budzet poziva usmeren na glavne dogadjaje dana).",
+   "napomena": "nije posebno pregledan u ovom terminu (budzet poziva usmeren na medije i kurs)",
    "oblast": "ekonomija",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "IEA",
-   "napomena": "Nije posebno pregledano u vecernjem terminu (budzet poziva usmeren na glavne dogadjaje dana).",
+   "napomena": "nije posebno pregledan u ovom terminu (budzet poziva usmeren na medije i kurs)",
    "oblast": "ekonomija",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "EIA",
-   "napomena": "Nije posebno pregledano u vecernjem terminu (budzet poziva usmeren na glavne dogadjaje dana).",
+   "napomena": "nije posebno pregledan u ovom terminu (budzet poziva usmeren na medije i kurs)",
    "oblast": "ekonomija",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "OPEC",
-   "napomena": "Nije posebno pregledano u vecernjem terminu (budzet poziva usmeren na glavne dogadjaje dana).",
+   "napomena": "nije posebno pregledan u ovom terminu (budzet poziva usmeren na medije i kurs); stav OPEC+ (Novak) preko Reutersa",
    "oblast": "ekonomija",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "Reuters Business",
-   "napomena": "CNBC (Reuters) clanak o nafti od 7.12 vratio gresku; Brent preuzet iz jutarnjeg pregleda, Discovery Alert (7.12) potvrdjuje 93,05 USD.",
+   "napomena": "preko 103.7 The KRRO (nafta, 8.12.)",
    "oblast": "ekonomija",
-   "stanje": "nije_procitan"
+   "stanje": "procitan"
   },
   {
    "izvor": "Financial Times",
-   "napomena": "Nije posebno pregledano u vecernjem terminu (budzet poziva usmeren na glavne dogadjaje dana).",
+   "napomena": "placeni sadrzaj, nije otvaran",
    "oblast": "ekonomija",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "Biznis.rs",
-   "napomena": "Nije posebno pregledano u vecernjem terminu (budzet poziva usmeren na glavne dogadjaje dana).",
+   "napomena": "rubrika Srbija pregledana do 7.12. 15:03; uneto 3 vesti",
+   "oblast": "ekonomija",
+   "stanje": "procitan"
+  },
+  {
+   "izvor": "Nova ekonomija",
+   "napomena": "pretraga nije vratila sveze clanke sa sajta; naslovna nije otvarana",
    "oblast": "ekonomija",
    "stanje": "nije_procitan"
   },
   {
-   "izvor": "Nova ekonomija",
-   "napomena": "Pretraga nije vratila tekstove od 7.12.",
-   "oblast": "ekonomija",
-   "stanje": "prazan"
-  },
-  {
    "izvor": "eKapija",
-   "napomena": "Nije posebno pregledano u vecernjem terminu (budzet poziva usmeren na glavne dogadjaje dana).",
+   "napomena": "pretraga nije vratila sveze clanke; nije otvarana",
    "oblast": "ekonomija",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "Bloomberg Adria",
-   "napomena": "Pretraga nije vratila tekstove od decembra 2026.",
+   "napomena": "pretraga nije vratila sveze clanke sa sajta; nije otvarana",
    "oblast": "ekonomija",
-   "stanje": "prazan"
+   "stanje": "nije_procitan"
   },
   {
    "izvor": "Fastmarkets (papir i celuloza)",
-   "napomena": "Pretraga vratila samo stare i opste strane, bez nove vesti o cenama.",
+   "napomena": "strana Pulp pregledana: poslednji tekst 02.12., nista novo posle 5.12.",
    "oblast": "ekonomija",
    "stanje": "prazan"
   },
   {
    "izvor": "EUWID Pulp and Paper",
-   "napomena": "Nije posebno pregledano u vecernjem terminu (budzet poziva usmeren na glavne dogadjaje dana).",
+   "napomena": "naslovna pregledana; uneto DS Smith (7.12.)",
    "oblast": "ekonomija",
-   "stanje": "nije_procitan"
+   "stanje": "procitan"
   },
   {
    "izvor": "PrintWeek",
-   "napomena": "Nije posebno pregledano u vecernjem terminu (budzet poziva usmeren na glavne dogadjaje dana).",
+   "napomena": "strana vesti printweek.com/content/news vratila naslove bez datuma (zastarela kopija), svezina nije mogla da se utvrdi",
    "oblast": "ekonomija",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "Lonely Planet",
-   "napomena": "Pretraga dala samo stare tekstove (februar 2026).",
+   "napomena": "Otvoren 'where to go in March' - verzija za 2026 (28.01.2026), stara; lista Best in Travel 2027 uneta preko Time Out-a.",
    "oblast": "putovanja",
-   "stanje": "prazan"
-  },
-  {
-   "izvor": "Conde Nast Traveler",
-   "napomena": "Nije posebno pregledano u vecernjem terminu (budzet poziva usmeren na glavne dogadjaje dana).",
-   "oblast": "putovanja",
-   "stanje": "nije_procitan"
+   "stanje": "procitan"
   },
   {
    "izvor": "National Geographic Travel",
-   "napomena": "Otvoren izbor mesta za 2027, ali je vec u listi.",
+   "napomena": "Otvoren 'Where to travel in February' - azuriran 31.01.2026, odnosi se na 2026; nista novo.",
    "oblast": "putovanja",
    "stanje": "prazan"
   },
   {
-   "izvor": "BBC Travel",
-   "napomena": "Izbor 20 destinacija za 2027 (preko Kurira) vec je u listi.",
+   "izvor": "The Points Guy",
+   "napomena": "Otvoren 'best places to visit in February' - verzija za 2026 (31.12.2025); januarski tekst za 2027 vec postoji u listi.",
    "oblast": "putovanja",
    "stanje": "prazan"
   },
   {
-   "izvor": "Guardian Travel",
-   "napomena": "Nije posebno pregledano u vecernjem terminu (budzet poziva usmeren na glavne dogadjaje dana).",
+   "izvor": "Travel + Leisure",
+   "napomena": "Lista 50 Best Places 2027 procitana samo preko luxurytravelmagazine.com (bez razloga po destinaciji); sajt T+L nije otvoren, pretraga po domenu odbijena od proxy-ja (HTTP 400).",
    "oblast": "putovanja",
    "stanje": "nije_procitan"
   },
   {
-   "izvor": "Travel + Leisure",
-   "napomena": "Nije posebno pregledano u vecernjem terminu (budzet poziva usmeren na glavne dogadjaje dana).",
+   "izvor": "Conde Nast Traveler",
+   "napomena": "Pretraga nije vratila svez CNT clanak; sajt nije otvaran.",
+   "oblast": "putovanja",
+   "stanje": "nije_procitan"
+  },
+  {
+   "izvor": "BBC Travel",
+   "napomena": "nije pregledan u ovom terminu zbog budzeta poziva",
+   "oblast": "putovanja",
+   "stanje": "nije_procitan"
+  },
+  {
+   "izvor": "Guardian Travel",
+   "napomena": "Pretraga nije vratila Guardian clanak; nije pregledan u ovom terminu zbog budzeta poziva",
    "oblast": "putovanja",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "Atlas Obscura",
-   "napomena": "Nije posebno pregledano u vecernjem terminu (budzet poziva usmeren na glavne dogadjaje dana).",
-   "oblast": "putovanja",
-   "stanje": "nije_procitan"
-  },
-  {
-   "izvor": "The Points Guy",
-   "napomena": "Nije posebno pregledano u vecernjem terminu (budzet poziva usmeren na glavne dogadjaje dana).",
+   "napomena": "nije pregledan u ovom terminu zbog budzeta poziva",
    "oblast": "putovanja",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "Travel Magazine",
-   "napomena": "Nije posebno pregledano u vecernjem terminu (budzet poziva usmeren na glavne dogadjaje dana).",
+   "napomena": "nije pregledan u ovom terminu zbog budzeta poziva",
    "oblast": "putovanja",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "B92 Putovanja",
-   "napomena": "Nije posebno pregledano u vecernjem terminu (budzet poziva usmeren na glavne dogadjaje dana).",
+   "napomena": "Pretraga vratila samo starije tekstove (2025); rubrika nije otvorena.",
    "oblast": "putovanja",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "EX-YU Aviation News",
-   "napomena": "Nije posebno pregledano u vecernjem terminu (budzet poziva usmeren na glavne dogadjaje dana).",
+   "napomena": "nije pregledan u ovom terminu zbog budzeta poziva",
    "oblast": "putovanja",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "Tango Six",
-   "napomena": "Nije posebno pregledano u vecernjem terminu (budzet poziva usmeren na glavne dogadjaje dana).",
+   "napomena": "nije pregledan u ovom terminu zbog budzeta poziva",
    "oblast": "putovanja",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "YUTA",
-   "napomena": "Nije posebno pregledano u vecernjem terminu (budzet poziva usmeren na glavne dogadjaje dana).",
+   "napomena": "nije pregledan u ovom terminu zbog budzeta poziva",
    "oblast": "putovanja",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "MSP Srbije - putna upozorenja",
-   "napomena": "Nije posebno pregledano u vecernjem terminu (budzet poziva usmeren na glavne dogadjaje dana).",
+   "napomena": "nije pregledan u ovom terminu zbog budzeta poziva (oblast se ne bavi pravilima putovanja).",
    "oblast": "putovanja",
    "stanje": "nije_procitan"
   },
   {
+   "izvor": "Hostelworld (van registra)",
+   "napomena": "Izvor van registra; 1 tekst unet.",
+   "oblast": "putovanja",
+   "stanje": "procitan"
+  },
+  {
+   "izvor": "Time Out (van registra)",
+   "napomena": "Izvor van registra; tekst o Lonely Planet Best in Travel 2027 unet.",
+   "oblast": "putovanja",
+   "stanje": "procitan"
+  },
+  {
    "izvor": "Jungle Tribe",
-   "napomena": "Nije posebno pregledano u vecernjem terminu (budzet poziva usmeren na glavne dogadjaje dana).",
+   "napomena": "Sejseli uneti; PDF MR5-301226 je Mauricijus Nova godina koji vec postoji.",
    "oblast": "ponude",
-   "stanje": "nije_procitan"
+   "stanje": "procitan"
   },
   {
    "izvor": "GlobeTracker",
-   "napomena": "Nije posebno pregledano u vecernjem terminu (budzet poziva usmeren na glavne dogadjaje dana).",
+   "napomena": "Kategorija Nova godina i Safari Kenija-Kilimandzaro-Zanzibar procitani; safari unet, ostale ponude vec postoje.",
    "oblast": "ponude",
-   "stanje": "nije_procitan"
+   "stanje": "procitan"
   },
   {
    "izvor": "Your Way",
-   "napomena": "Nije posebno pregledano u vecernjem terminu (budzet poziva usmeren na glavne dogadjaje dana).",
+   "napomena": "Kuba 17.03.2027 uneta.",
    "oblast": "ponude",
-   "stanje": "nije_procitan"
+   "stanje": "procitan"
   },
   {
    "izvor": "Kontiki",
-   "napomena": "Pretraga nije vratila stranu sa ponudom agencije (samo strani i stari rezultati), nije bilo linka za otvaranje.",
+   "napomena": "Strana daleka putovanja nije ucitana: robots.txt sajta nije mogao da se procita (ROBOTS_UNREACHABLE).",
    "oblast": "ponude",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "Filip Travel",
-   "napomena": "Nije posebno pregledano u vecernjem terminu (budzet poziva usmeren na glavne dogadjaje dana).",
+   "napomena": "Naslovna strana nije ucitana (greska sajta, client_error).",
    "oblast": "ponude",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "Odeon World Travel",
-   "napomena": "Pretraga nije vratila stranu sa ponudom agencije (samo strani i stari rezultati), nije bilo linka za otvaranje.",
+   "napomena": "Daleke destinacije procitane: sve kartice 'Program u pripremi' bez cena; Maroko 31.03.2027 vec postoji.",
    "oblast": "ponude",
-   "stanje": "nije_procitan"
+   "stanje": "prazan"
   },
   {
    "izvor": "Fantast",
-   "napomena": "Nije posebno pregledano u vecernjem terminu (budzet poziva usmeren na glavne dogadjaje dana).",
+   "napomena": "nije pregledan u ovom terminu zbog budzeta poziva",
    "oblast": "ponude",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "Travelland",
-   "napomena": "Pretraga nije vratila stranu sa ponudom agencije (samo strani i stari rezultati), nije bilo linka za otvaranje.",
+   "napomena": "Pretraga vratila samo staru reklamu (Kurir, 2021) i evropske ture; egzoticne ponude nisu pregledane.",
    "oblast": "ponude",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "Big Blue",
-   "napomena": "Nije posebno pregledano u vecernjem terminu (budzet poziva usmeren na glavne dogadjaje dana).",
+   "napomena": "Pretraga vratila samo PDF Moskva-Sankt Peterburg; nije pregledan u ovom terminu zbog budzeta poziva",
    "oblast": "ponude",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "Argus Tours",
-   "napomena": "Nije posebno pregledano u vecernjem terminu (budzet poziva usmeren na glavne dogadjaje dana).",
+   "napomena": "Naslovna procitana: nema Azije/Afrike/Amerike, samo Tenerife, Malta i Kipar (zima 2026-27).",
    "oblast": "ponude",
-   "stanje": "nije_procitan"
+   "stanje": "prazan"
   },
   {
    "izvor": "Ponte Travel",
-   "napomena": "Nije posebno pregledano u vecernjem terminu (budzet poziva usmeren na glavne dogadjaje dana).",
+   "napomena": "nije pregledan u ovom terminu zbog budzeta poziva",
    "oblast": "ponude",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "Robinson Adventure Team",
-   "napomena": "Nije posebno pregledano u vecernjem terminu (budzet poziva usmeren na glavne dogadjaje dana).",
+   "napomena": "nije pregledan u ovom terminu zbog budzeta poziva",
    "oblast": "ponude",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "1A Travel",
-   "napomena": "Nije posebno pregledano u vecernjem terminu (budzet poziva usmeren na glavne dogadjaje dana).",
+   "napomena": "nije pregledan u ovom terminu zbog budzeta poziva",
    "oblast": "ponude",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "Viva Travel",
-   "napomena": "Nije posebno pregledano u vecernjem terminu (budzet poziva usmeren na glavne dogadjaje dana).",
+   "napomena": "nije pregledan u ovom terminu zbog budzeta poziva",
    "oblast": "ponude",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "Dreamland",
-   "napomena": "Nije posebno pregledano u vecernjem terminu (budzet poziva usmeren na glavne dogadjaje dana).",
+   "napomena": "nije pregledan u ovom terminu zbog budzeta poziva",
    "oblast": "ponude",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "Manga Trip",
-   "napomena": "Nije posebno pregledano u vecernjem terminu (budzet poziva usmeren na glavne dogadjaje dana).",
+   "napomena": "Spisak 112 polazaka jan-apr 2027 procitan (bez cena); strane pojedinacnih ponuda (Filipini 07.02, Etiopija 07.02, Ekvador-Galapagos 17.03) nisu otvorene - zahtev za dozvolu nije odobren na vreme (PROVENANCE_REQUIRED).",
    "oblast": "ponude",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "Air Serbia",
-   "napomena": "Nije posebno pregledano u vecernjem terminu (budzet poziva usmeren na glavne dogadjaje dana).",
+   "napomena": "nije pregledan u ovom terminu zbog budzeta poziva",
    "oblast": "ponude",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "Turkish Airlines",
-   "napomena": "Nije posebno pregledano u vecernjem terminu (budzet poziva usmeren na glavne dogadjaje dana).",
+   "napomena": "nije pregledan u ovom terminu zbog budzeta poziva",
    "oblast": "ponude",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "Qatar Airways",
-   "napomena": "Nije posebno pregledano u vecernjem terminu (budzet poziva usmeren na glavne dogadjaje dana).",
+   "napomena": "nije pregledan u ovom terminu zbog budzeta poziva",
    "oblast": "ponude",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "Emirates",
-   "napomena": "Nije posebno pregledano u vecernjem terminu (budzet poziva usmeren na glavne dogadjaje dana).",
+   "napomena": "nije pregledan u ovom terminu zbog budzeta poziva",
    "oblast": "ponude",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "flydubai",
-   "napomena": "Nije posebno pregledano u vecernjem terminu (budzet poziva usmeren na glavne dogadjaje dana).",
+   "napomena": "nije pregledan u ovom terminu zbog budzeta poziva",
    "oblast": "ponude",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "Etihad",
-   "napomena": "Nije posebno pregledano u vecernjem terminu (budzet poziva usmeren na glavne dogadjaje dana).",
+   "napomena": "nije pregledan u ovom terminu zbog budzeta poziva",
    "oblast": "ponude",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "Wizz Air",
-   "napomena": "Nije posebno pregledano u vecernjem terminu (budzet poziva usmeren na glavne dogadjaje dana).",
+   "napomena": "nije pregledan u ovom terminu zbog budzeta poziva",
    "oblast": "ponude",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "Harvard Business Review",
-   "napomena": "Pretraga nije dala nove hbr.org clanke.",
-   "oblast": "razvoj",
-   "stanje": "prazan"
-  },
-  {
-   "izvor": "McKinsey Insights",
-   "napomena": "Nije posebno pregledano u vecernjem terminu (budzet poziva usmeren na glavne dogadjaje dana).",
-   "oblast": "razvoj",
-   "stanje": "nije_procitan"
-  },
-  {
-   "izvor": "MIT Sloan Management Review",
-   "napomena": "Nije posebno pregledano u vecernjem terminu (budzet poziva usmeren na glavne dogadjaje dana).",
-   "oblast": "razvoj",
-   "stanje": "nije_procitan"
-  },
-  {
-   "izvor": "Knowledge at Wharton",
-   "napomena": "Nije posebno pregledano u vecernjem terminu (budzet poziva usmeren na glavne dogadjaje dana).",
-   "oblast": "razvoj",
-   "stanje": "nije_procitan"
-  },
-  {
-   "izvor": "Stanford GSB Insights",
-   "napomena": "Nije posebno pregledano u vecernjem terminu (budzet poziva usmeren na glavne dogadjaje dana).",
-   "oblast": "razvoj",
-   "stanje": "nije_procitan"
-  },
-  {
-   "izvor": "Behavioral Scientist",
-   "napomena": "RSS: poslednji tekst od 15.10.2026, nista novo u 30 dana.",
-   "oblast": "razvoj",
-   "stanje": "prazan"
-  },
-  {
-   "izvor": "Greater Good",
-   "napomena": "Nije posebno pregledano u vecernjem terminu (budzet poziva usmeren na glavne dogadjaje dana).",
-   "oblast": "razvoj",
-   "stanje": "nije_procitan"
-  },
-  {
-   "izvor": "Farnam Street",
-   "napomena": "Nije posebno pregledano u vecernjem terminu (budzet poziva usmeren na glavne dogadjaje dana).",
-   "oblast": "razvoj",
-   "stanje": "nije_procitan"
-  },
-  {
-   "izvor": "James Clear",
-   "napomena": "Nije posebno pregledano u vecernjem terminu (budzet poziva usmeren na glavne dogadjaje dana).",
+   "napomena": "pretraga nije dala listu novih clanaka sa hbr.org; agregator (tagteam) preusmeren na drugu stranu",
    "oblast": "razvoj",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "Cal Newport",
-   "napomena": "Nije posebno pregledano u vecernjem terminu (budzet poziva usmeren na glavne dogadjaje dana).",
+   "napomena": "Pregledano; jedini nov tekst (o IPO-u Anthropica, 23.11) je tehnologija, ne licni razvoj - nije unet.",
+   "oblast": "razvoj",
+   "stanje": "prazan"
+  },
+  {
+   "izvor": "Farnam Street",
+   "napomena": "lista bloga bez datuma; otvorena 2 od 6 prvih tekstova (Ride the Wave 2025, Experts vs. Imitators 2024) - stari; ostala 4 nisu otvorena",
+   "oblast": "razvoj",
+   "stanje": "prazan"
+  },
+  {
+   "izvor": "Big Think",
+   "napomena": "strana rubrike leadership vracena bez datuma i linkova",
    "oblast": "razvoj",
    "stanje": "nije_procitan"
   },
   {
-   "izvor": "Big Think",
-   "napomena": "Nije posebno pregledano u vecernjem terminu (budzet poziva usmeren na glavne dogadjaje dana).",
+   "izvor": "Huberman Lab",
+   "napomena": "podkast: epizoda 07.12 uneta; Essentials 03.12 (fizicka kondicija) nije za ovu oblast",
+   "oblast": "razvoj",
+   "stanje": "procitan"
+  },
+  {
+   "izvor": "McKinsey Insights",
+   "napomena": "nije pregledan u ovom terminu (budzet od oko 20 poziva potrosen na izvore sa listama novih objava)",
+   "oblast": "razvoj",
+   "stanje": "nije_procitan"
+  },
+  {
+   "izvor": "MIT Sloan Management Review",
+   "napomena": "nije pregledan u ovom terminu (budzet od oko 20 poziva potrosen na izvore sa listama novih objava)",
+   "oblast": "razvoj",
+   "stanje": "nije_procitan"
+  },
+  {
+   "izvor": "Knowledge at Wharton",
+   "napomena": "nije pregledan u ovom terminu (budzet od oko 20 poziva potrosen na izvore sa listama novih objava)",
+   "oblast": "razvoj",
+   "stanje": "nije_procitan"
+  },
+  {
+   "izvor": "Stanford GSB Insights",
+   "napomena": "nije pregledan u ovom terminu (budzet od oko 20 poziva potrosen na izvore sa listama novih objava)",
+   "oblast": "razvoj",
+   "stanje": "nije_procitan"
+  },
+  {
+   "izvor": "Behavioral Scientist",
+   "napomena": "nije pregledan u ovom terminu (budzet od oko 20 poziva potrosen na izvore sa listama novih objava)",
+   "oblast": "razvoj",
+   "stanje": "nije_procitan"
+  },
+  {
+   "izvor": "Greater Good",
+   "napomena": "nije pregledan u ovom terminu (budzet od oko 20 poziva potrosen na izvore sa listama novih objava)",
+   "oblast": "razvoj",
+   "stanje": "nije_procitan"
+  },
+  {
+   "izvor": "James Clear",
+   "napomena": "nije pregledan u ovom terminu (budzet od oko 20 poziva potrosen na izvore sa listama novih objava)",
    "oblast": "razvoj",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "Psyche",
-   "napomena": "Nije posebno pregledano u vecernjem terminu (budzet poziva usmeren na glavne dogadjaje dana).",
+   "napomena": "nije pregledan u ovom terminu (budzet od oko 20 poziva potrosen na izvore sa listama novih objava)",
    "oblast": "razvoj",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "Harvard Program on Negotiation",
-   "napomena": "Pretraga vratila samo strane naloga i oznaka, bez novih tekstova.",
+   "napomena": "lista 'Posts from December 2026' (8 tekstova, bez dana); otvorena 2 - ponovne objave iz avg/sep 2026 (starije od 30 dana); ostalih 6 nije otvoreno",
    "oblast": "komunikacija",
    "stanje": "prazan"
   },
   {
    "izvor": "Black Swan Group",
-   "napomena": "Nije posebno pregledano u vecernjem terminu (budzet poziva usmeren na glavne dogadjaje dana).",
-   "oblast": "komunikacija",
-   "stanje": "nije_procitan"
-  },
-  {
-   "izvor": "Kellogg Insight",
-   "napomena": "Nije posebno pregledano u vecernjem terminu (budzet poziva usmeren na glavne dogadjaje dana).",
-   "oblast": "komunikacija",
-   "stanje": "nije_procitan"
-  },
-  {
-   "izvor": "Think Fast Talk Smart (Stanford)",
-   "napomena": "Strana podkasta na gsb.stanford.edu prikazuje epizode iz 2024; nova strana fastersmarter.io nije otvarana.",
+   "napomena": "svih 6 poslednjih tekstova na The Edge vec je u listi",
    "oblast": "komunikacija",
    "stanje": "prazan"
   },
   {
+   "izvor": "Kellogg Insight",
+   "napomena": "strana rubrike vracena kao stara kopija (najnovije iz jula 2025) bez linkova",
+   "oblast": "komunikacija",
+   "stanje": "nije_procitan"
+  },
+  {
+   "izvor": "Coaching for Leaders",
+   "napomena": "podkast (van registra): epizoda 812 od 07.12 uneta",
+   "oblast": "komunikacija",
+   "stanje": "procitan"
+  },
+  {
+   "izvor": "Think Fast Talk Smart (Stanford)",
+   "napomena": "nije pregledan u ovom terminu (budzet od oko 20 poziva potrosen na izvore sa listama novih objava)",
+   "oblast": "komunikacija",
+   "stanje": "nije_procitan"
+  },
+  {
    "izvor": "Center for Creative Leadership",
-   "napomena": "Nije posebno pregledano u vecernjem terminu (budzet poziva usmeren na glavne dogadjaje dana).",
+   "napomena": "nije pregledan u ovom terminu (budzet od oko 20 poziva potrosen na izvore sa listama novih objava)",
    "oblast": "komunikacija",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "Gallup Workplace",
-   "napomena": "Procitana dva teksta, ali su od jula i septembra 2026 (stariji od 30 dana) - nisu uneti.",
+   "napomena": "nije pregledan u ovom terminu (budzet od oko 20 poziva potrosen na izvore sa listama novih objava)",
    "oblast": "komunikacija",
-   "stanje": "prazan"
+   "stanje": "nije_procitan"
   },
   {
    "izvor": "First Round Review",
-   "napomena": "Nije posebno pregledano u vecernjem terminu (budzet poziva usmeren na glavne dogadjaje dana).",
+   "napomena": "nije pregledan u ovom terminu (budzet od oko 20 poziva potrosen na izvore sa listama novih objava)",
    "oblast": "komunikacija",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "Radical Candor",
-   "napomena": "Nije posebno pregledano u vecernjem terminu (budzet poziva usmeren na glavne dogadjaje dana).",
+   "napomena": "nije pregledan u ovom terminu (budzet od oko 20 poziva potrosen na izvore sa listama novih objava)",
    "oblast": "komunikacija",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "Admired Leadership",
-   "napomena": "Najnoviji tekst (7.12) vec je u listi.",
+   "napomena": "nije pregledan u ovom terminu (budzet od oko 20 poziva potrosen na izvore sa listama novih objava)",
    "oblast": "komunikacija",
-   "stanje": "prazan"
+   "stanje": "nije_procitan"
   },
   {
    "izvor": "Duarte",
-   "napomena": "Nije posebno pregledano u vecernjem terminu (budzet poziva usmeren na glavne dogadjaje dana).",
+   "napomena": "nije pregledan u ovom terminu (budzet od oko 20 poziva potrosen na izvore sa listama novih objava)",
    "oblast": "komunikacija",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "Six Minutes",
-   "napomena": "Nije posebno pregledano u vecernjem terminu (budzet poziva usmeren na glavne dogadjaje dana).",
+   "napomena": "nije pregledan u ovom terminu (budzet od oko 20 poziva potrosen na izvore sa listama novih objava)",
    "oblast": "komunikacija",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "Toastmasters Magazine",
-   "napomena": "Nije posebno pregledano u vecernjem terminu (budzet poziva usmeren na glavne dogadjaje dana).",
+   "napomena": "nije pregledan u ovom terminu (budzet od oko 20 poziva potrosen na izvore sa listama novih objava)",
    "oblast": "komunikacija",
    "stanje": "nije_procitan"
   }
  ],
  "rezime": "",
  "tumacenja": [],
- "ukupno": 573
+ "ukupno": 598
 }
