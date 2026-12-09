@@ -19,25 +19,25 @@
   ]
  },
  "nove_po_oblasti": {
-  "ekonomija": 3,
-  "geopolitika": 3,
-  "komunikacija": 4,
-  "ponude": 1,
-  "putovanja": 4,
-  "razvoj": 3,
-  "srbija": 2,
+  "ekonomija": 5,
+  "geopolitika": 1,
+  "komunikacija": 1,
+  "ponude": 2,
+  "putovanja": 0,
+  "razvoj": 1,
+  "srbija": 3,
   "svet": 3
  },
- "osvezeno": "2026-12-09T08:30:00+01:00",
+ "osvezeno": "2026-12-09T18:00:00+01:00",
  "po_oblasti": {
-  "ekonomija": 113,
-  "geopolitika": 68,
-  "komunikacija": 61,
-  "ponude": 43,
+  "ekonomija": 118,
+  "geopolitika": 69,
+  "komunikacija": 62,
+  "ponude": 45,
   "putovanja": 44,
-  "razvoj": 64,
-  "srbija": 125,
-  "svet": 116
+  "razvoj": 65,
+  "srbija": 128,
+  "svet": 119
  },
  "pocetak": "2026-11-27T15:00:00+01:00",
  "pokazatelji": [
@@ -61,9 +61,9 @@
   },
   {
    "datum": "09.12.2026.",
-   "izvor": "Trading Economics, strana Brent (9.12.2026; tacno vreme kotacije nije navedeno; +0,19% u odnosu na prethodni dan).",
+   "izvor": "Trading Economics, strana Crude Oil (kopija strane od 09.12.2026. oko 11:37 po nasem vremenu; -0,43% u odnosu na prethodni dan). Kasnija kotacija nije procitana.",
    "naziv": "Nafta Brent",
-   "vrednost": "90,92 USD/bbl"
+   "vrednost": "90,36 USD/bbl"
   },
   {
    "datum": "08.12.2026.",
@@ -80,691 +80,349 @@
  ],
  "pokrivenost": [
   {
-   "izvor": "NBS",
-   "napomena": "Strana kursne liste na nbs.rs vraca samo okvir bez podataka; kurs i stopa procitani preko medija i kamatica.com.",
-   "oblast": "ekonomija",
-   "stanje": "nije_procitan"
-  },
-  {
-   "izvor": "RZS",
-   "napomena": "Nije stigao (iscrpljen budzet pretraga); novembarska inflacija izlazi 11.12.",
-   "oblast": "ekonomija",
-   "stanje": "nije_procitan"
-  },
-  {
-   "izvor": "Ministarstvo finansija",
-   "napomena": "Sajt nije pregledan; izjava ministra Malog procitana preko Bloomberg Adria (UAE kredit, vec u portalu).",
-   "oblast": "ekonomija",
-   "stanje": "nije_procitan"
-  },
-  {
-   "izvor": "Fiskalni savet",
-   "napomena": "Sajt nije pregledan; stavovi FS procitani preko Bloomberg Adria (07.12. i 08.12.) - vec pokriveni postojecim zapisima (va930490f85, UAE kredit).",
-   "oblast": "ekonomija",
-   "stanje": "nije_procitan"
-  },
-  {
-   "izvor": "ECB, Eurostat, Fed, BLS, BEA, MMF, Svetska banka, IEA, EIA, OPEC",
-   "napomena": "Zvanicni sajtovi nisu pregledani: pretrage nisu dale svezih rezultata, a budzet pretraga zajednicki svim agentima je iscrpljen. ECB i Fed odluke vec u portalu; EIA/OPEC/IEA pomenuti samo posredno u Trading Economics pregledu nafte.",
-   "oblast": "ekonomija",
-   "stanje": "nije_procitan"
-  },
-  {
-   "izvor": "Reuters Business, Financial Times",
-   "napomena": "Pretrage nisu vratile svezih clanaka sa ovih sajtova; nije stigao pre iscrpljivanja budzeta pretraga.",
-   "oblast": "ekonomija",
-   "stanje": "nije_procitan"
-  },
-  {
-   "izvor": "Biznis.rs",
-   "napomena": "Pregledana lista vesti (08-09.12); unet intervju Fabris. Clanci 'Srbija ulazi u 2027. sa rastom od cetiri odsto, ali i skupljim novcem', 'Nemacka privreda 2027. docekuje bez euforije' i 'Srbija se 1. februara 2027. ukljucuje u sistem digitalnih ATA karneta' nisu otvoreni - fetch odbijen (dozvola nije odobrena na vreme), pa nisu uneti.",
-   "oblast": "ekonomija",
-   "stanje": "procitan"
-  },
-  {
-   "izvor": "Nova ekonomija",
-   "napomena": "Unet clanak o Odboru za finansije (08.12.); ostali novi naslovi vec pokriveni (UAE kredit, EPS).",
-   "oblast": "ekonomija",
-   "stanje": "procitan"
-  },
-  {
-   "izvor": "eKapija",
-   "napomena": "Naslovna eKapija odbijena dva puta (client_error).",
-   "oblast": "ekonomija",
-   "stanje": "nije_procitan"
-  },
-  {
-   "izvor": "Bloomberg Adria",
-   "napomena": "Procitana 3 clanka (07-08.12: EPS trazi 26,27 mlrd din odstete, Fiskalni savet o budzetskoj rezervi i privremenom finansiranju, odustajanje od otplate kredita Abu Dabiju) - teme vec u portalu (EPS, Fiskalni savet, UAE kredit), pa nista nije uneto kao novo.",
-   "oblast": "ekonomija",
-   "stanje": "prazan"
-  },
-  {
-   "izvor": "Fastmarkets (papir i celuloza)",
-   "napomena": "Pretraga je vratila samo rasporede objava cena (PDF), bez svezih vesti; cene iza pretplate.",
-   "oblast": "ekonomija",
-   "stanje": "nije_procitan"
-  },
-  {
-   "izvor": "EUWID Pulp and Paper",
-   "napomena": "Pregledana lista vesti; od 07.12. samo DS Smith (vec u portalu) i La Rochette (unet, iza pretplate - procitan uvod). Nema vesti od 09.12.",
-   "oblast": "ekonomija",
-   "stanje": "procitan"
-  },
-  {
-   "izvor": "PrintWeek",
-   "napomena": "Pregledana rubrika Paper; naslovi bez datuma (Sappi fine paper, UPM pregovori o otpustanjima, International Paper zatvaranja) - nisu otvoreni jer se ne moze potvrditi da su iz poslednja 3 dana.",
-   "oblast": "ekonomija",
-   "stanje": "prazan"
-  },
-  {
-   "izvor": "B92 Putovanja",
-   "napomena": "Pregledana lista Zanimljivosti/Aktuelno (5-9.12); uneta 3 zapisa. Strajkovi na aerodromima (7.12) preskoceni po zadatku.",
-   "oblast": "putovanja",
-   "stanje": "procitan"
-  },
-  {
-   "izvor": "The Traveler (thetraveler.org)",
-   "napomena": "Uneto: februar 2027 bez skijanja (van registra, nadjeno pretragom).",
-   "oblast": "putovanja",
-   "stanje": "procitan"
-  },
-  {
-   "izvor": "National Geographic Travel",
-   "napomena": "'Where to travel in February' otvoren - verzija je za februar 2026 (azurirano 31.1.2026), ne unosi se. Best of the World 2027 vec postoji.",
-   "oblast": "putovanja",
-   "stanje": "prazan"
-  },
-  {
-   "izvor": "The Points Guy",
-   "napomena": "'Best places to visit in February' otvoren - verzija za februar 2026 (31.12.2025). Januar 2027 vec postoji.",
-   "oblast": "putovanja",
-   "stanje": "prazan"
-  },
-  {
-   "izvor": "Lonely Planet",
-   "napomena": "Clanak 'where-to-go-in-march-for-adventure' - fetch odbijen (client_error); januar i februar vec postoje u portalu.",
-   "oblast": "putovanja",
-   "stanje": "nije_procitan"
-  },
-  {
-   "izvor": "Travel + Leisure",
-   "napomena": "Procitan samo izvestaj o listi 50 Best Places 2027 (Luxury Travel Magazine, 17.11.2026) - bez sezonskih razloga i datuma, nije uneto. Sam sajt T+L nije otvaran.",
-   "oblast": "putovanja",
-   "stanje": "prazan"
-  },
-  {
-   "izvor": "EX-YU Aviation News / Air Serbia",
-   "napomena": "Nove linije Air Serbije za 2027 (Jerevan 28.3, Helsinki 1.4, Majami 20.5...) procitane na airserbia.com (20.10.2026) - ista vest vec postoji (EX-YU, 20.10). Novih decembarskih tekstova EX-YU pretraga nije dala.",
-   "oblast": "putovanja",
-   "stanje": "prazan"
-  },
-  {
-   "izvor": "Conde Nast Traveler, BBC Travel, Guardian Travel, Atlas Obscura",
-   "napomena": "Pretrage nisu dale njihove nove tekstove za jan-mar 2027 (izlazili su drugi sajtovi); nista nije otvoreno.",
-   "oblast": "putovanja",
-   "stanje": "nije_procitan"
-  },
-  {
-   "izvor": "Tango Six",
-   "napomena": "Pretraga nije vratila nijedan Tango Six clanak.",
-   "oblast": "putovanja",
-   "stanje": "nije_procitan"
-  },
-  {
-   "izvor": "Travel Magazine, YUTA",
-   "napomena": "Nisu posebno pretrazeni - potrosen budzet pretraga.",
-   "oblast": "putovanja",
-   "stanje": "nije_procitan"
-  },
-  {
-   "izvor": "MSP Srbije - putna upozorenja",
-   "napomena": "Pretraga je vratila samo starije tekstove o 'semaforu' (mart 2026); novih upozorenja u decembru 2026 nije nadjeno. Stranica MSP nije otvarana.",
-   "oblast": "putovanja",
-   "stanje": "prazan"
-  },
-  {
-   "izvor": "Big Blue",
-   "napomena": "Lista daleka putovanja: Krstarenje Nilom 28.12.2026, Bangkok i Puket 12.2.2027 (vec postoji), Sri Lanka i Maldivi 22.4.2027 (uneto). Nijedna cena nije prikazana na stranicama. Stranica Krstarenja Nilom odbijena (dozvola za URL nije odobrena na vreme).",
-   "oblast": "ponude",
-   "stanje": "procitan"
-  },
-  {
-   "izvor": "Kontiki",
-   "napomena": "Pronadjena tura Vijetnam i Kambodza 24.02.2027, ali fetch odbijen dva puta (robots.txt nedostupan) - isto i za listu daleka putovanja.",
-   "oblast": "ponude",
-   "stanje": "nije_procitan"
-  },
-  {
-   "izvor": "Filip Travel",
-   "napomena": "Stranica Daleke destinacije i naslovna - fetch odbijen (client_error), dva pokusaja.",
-   "oblast": "ponude",
-   "stanje": "nije_procitan"
-  },
-  {
-   "izvor": "Viva Travel",
-   "napomena": "Daleke destinacije i Tajland pregledani - nema konkretnih termina ni cena; tura Tajland Bangkok-Krabi-Puket ima termin i cenu 'na upit'. Stranica Bangkok/Puket odbijena (dozvola nije odobrena na vreme).",
-   "oblast": "ponude",
-   "stanje": "prazan"
-  },
-  {
-   "izvor": "Ponte Travel",
-   "napomena": "Stranica Puket otvorena - samo hotel, bez cena i termina za zimu 2026/27.",
-   "oblast": "ponude",
-   "stanje": "prazan"
-  },
-  {
-   "izvor": "1A Travel",
-   "napomena": "Stranica Maldivi otvorena - opsti vodic bez konkretnih ponuda.",
-   "oblast": "ponude",
-   "stanje": "prazan"
-  },
-  {
-   "izvor": "Fantast",
-   "napomena": "Stranica Maldivi vratila samo metapodatke (sadrzaj se nije ucitao).",
-   "oblast": "ponude",
-   "stanje": "nije_procitan"
-  },
-  {
-   "izvor": "Air Serbia",
-   "napomena": "Procitana promo akcija (5-11.10.2026) - istekla, bez cena. Nova decembarska akcija nije nadjena.",
-   "oblast": "ponude",
-   "stanje": "prazan"
-  },
-  {
-   "izvor": "Odeon World Travel, Travelland, Argus Tours, Robinson Adventure Team",
-   "napomena": "Pretrage nisu vratile njihove egzoticne ponude (Argus: samo Evropa/Nova godina u rezultatima); nista nije otvoreno, a budzet pretraga je potom potrosen.",
-   "oblast": "ponude",
-   "stanje": "nije_procitan"
-  },
-  {
-   "izvor": "Turkish Airlines, Qatar Airways, Emirates, flydubai, Etihad, Wizz Air",
-   "napomena": "Jedna zajednicka pretraga za akcije iz Beograda - bez aktuelnih akcija u rezultatima; posebno nisu pretrazivani (budzet pretraga potrosen).",
-   "oblast": "ponude",
-   "stanje": "nije_procitan"
-  },
-  {
-   "izvor": "Jungle Tribe, GlobeTracker, Your Way, Manga Trip, Dreamland",
-   "napomena": "Namerno preskoceni - nedavno uneti (po zadatku trazene druge agencije).",
-   "oblast": "ponude",
-   "stanje": "nije_procitan"
-  },
-  {
-   "izvor": "Harvard Business Review",
-   "napomena": "Fetch hbr.org/the-latest odbijen (dozvola nije odobrena na vreme); pretraga nije dala nove clanke sa datumom.",
-   "oblast": "razvoj",
-   "stanje": "nije_procitan"
-  },
-  {
-   "izvor": "McKinsey Insights",
-   "napomena": "Pregledan Weekend Read spisak (poslednji 04.12.2026, opsti teme lanca snabdevanja i mode); nista novo za razvoj.",
-   "oblast": "razvoj",
-   "stanje": "prazan"
-  },
-  {
-   "izvor": "MIT Sloan Management Review",
-   "napomena": "Strana teme Leadership otvorena, ali bez datuma - nije moguce utvrditi sta je novo; nista uneto.",
-   "oblast": "razvoj",
-   "stanje": "nije_procitan"
-  },
-  {
-   "izvor": "Knowledge at Wharton",
-   "napomena": "Pretraga dala samo stare stranice arhive (2025); aktuelni spisak nije dohvacen.",
-   "oblast": "razvoj",
-   "stanje": "nije_procitan"
-  },
-  {
-   "izvor": "Stanford GSB Insights",
-   "napomena": "Dohvacena strana prikazuje samo clanke iz maja 2026 (zastarela kopija); aktuelni spisak nije dostupan.",
-   "oblast": "razvoj",
-   "stanje": "nije_procitan"
-  },
-  {
-   "izvor": "Behavioral Scientist",
-   "napomena": "RSS pregledan; poslednji tekst 15.10.2026, nema novog u 30 dana.",
-   "oblast": "razvoj",
-   "stanje": "prazan"
-  },
-  {
-   "izvor": "Greater Good",
-   "napomena": "Uneto: There's More to Resilience... (04.12). Ostali novi tekstovi (skole, privrzenost, ulicna umetnost) van teme.",
-   "oblast": "razvoj",
-   "stanje": "procitan"
-  },
-  {
-   "izvor": "Farnam Street",
-   "napomena": "Blog strana pregledana, bez datuma uz clanke; nijedan prepoznatljivo nov tekst iz poslednjih 30 dana koji vec nije u portalu.",
-   "oblast": "razvoj",
-   "stanje": "prazan"
-  },
-  {
-   "izvor": "James Clear",
-   "napomena": "Poslednji 3-2-1 (03.12) vec u portalu; sledeci izlazi u cetvrtak. Posebno nije dohvatan.",
-   "oblast": "razvoj",
-   "stanje": "prazan"
-  },
-  {
-   "izvor": "Cal Newport",
-   "napomena": "Blog pregledan: poslednji tekst 23.11 (The Anthropic IPO Concerns Me) - van teme licnog razvoja; In Search of the Deep Life vec u portalu.",
-   "oblast": "razvoj",
-   "stanje": "prazan"
-  },
-  {
-   "izvor": "Big Think",
-   "napomena": "Smart Skills strana pregledana; otvoreni tekstovi su iz januara 2026, novih u 30 dana nije bilo moguce utvrditi.",
-   "oblast": "razvoj",
-   "stanje": "prazan"
-  },
-  {
-   "izvor": "Psyche",
-   "napomena": "Naslovna pregledana (bez datuma); nijedan vodic/esej o navikama, fokusu ili odlucivanju.",
-   "oblast": "razvoj",
-   "stanje": "prazan"
-  },
-  {
-   "izvor": "Harvard Program on Negotiation",
-   "napomena": "Blog pregledan (kopija od 29.11): najnoviji tekstovi 23-26.11 su uglavnom preobjavljeni stari clanci (arbitraza, medijacija); nista nije uneto. Novije od 29.11 nije videno.",
-   "oblast": "komunikacija",
-   "stanje": "prazan"
-  },
-  {
-   "izvor": "Black Swan Group",
-   "napomena": "Uneto: Why Assumptions Kill Deals in Negotiation (08.12).",
-   "oblast": "komunikacija",
-   "stanje": "procitan"
-  },
-  {
-   "izvor": "Kellogg Insight",
-   "napomena": "RSS pregledan: novo A Voice You Can Trust? (07.12, AI klonovi glasa) i Building Credit at Your Doorstep - van teme; ostalo vec u portalu.",
-   "oblast": "komunikacija",
-   "stanje": "prazan"
-  },
-  {
-   "izvor": "Think Fast Talk Smart (Stanford)",
-   "napomena": "Uneta epizoda 347 (07.12).",
-   "oblast": "komunikacija",
-   "stanje": "procitan"
-  },
-  {
-   "izvor": "Center for Creative Leadership",
-   "napomena": "Newsroom pregledan, bez datuma i bez strucnih tekstova (nagrade, imenovanja); nista uneto.",
-   "oblast": "komunikacija",
-   "stanje": "prazan"
-  },
-  {
-   "izvor": "Gallup Workplace",
-   "napomena": "Fetch gallup.com/workplace odbijen (dozvola nije odobrena na vreme).",
-   "oblast": "komunikacija",
-   "stanje": "nije_procitan"
-  },
-  {
-   "izvor": "First Round Review",
-   "napomena": "Pretraga nije vratila nijedan rezultat sa review.firstround.com; strana nije dohvacena.",
-   "oblast": "komunikacija",
-   "stanje": "nije_procitan"
-  },
-  {
-   "izvor": "Radical Candor",
-   "napomena": "Uneta epizoda Unscripted Leadership (08.12).",
-   "oblast": "komunikacija",
-   "stanje": "procitan"
-  },
-  {
-   "izvor": "Admired Leadership",
-   "napomena": "Uneta dva Field Notes: 08.12 (komunikacija) i 09.12 (razvoj); 04-07.12 vec u portalu.",
-   "oblast": "komunikacija",
-   "stanje": "procitan"
-  },
-  {
-   "izvor": "Duarte",
-   "napomena": "Pretraga vratila samo nepovezane rezultate (LinkedIn profili); sajt nije dohvacen.",
-   "oblast": "komunikacija",
-   "stanje": "nije_procitan"
-  },
-  {
-   "izvor": "Six Minutes",
-   "napomena": "Nije stignuto - nije pretrazivano u ovom terminu.",
-   "oblast": "komunikacija",
-   "stanje": "nije_procitan"
-  },
-  {
-   "izvor": "Toastmasters Magazine",
-   "napomena": "Nije stignuto - nije pretrazivano u ovom terminu.",
-   "oblast": "komunikacija",
-   "stanje": "nije_procitan"
-  },
-  {
-   "izvor": "RTS",
-   "napomena": "Procitan tekst o izboru Gasica za kandidata za mandatara (pokrivanje zapisa Danas 01:03).",
-   "oblast": "srbija",
-   "stanje": "procitan"
-  },
-  {
    "izvor": "N1",
-   "napomena": "Procitan tekst o izboru Gasica za kandidata za mandatara (pokrivanje zapisa Danas 01:03).",
-   "oblast": "srbija",
-   "stanje": "procitan"
-  },
-  {
-   "izvor": "Danas",
-   "napomena": "Procitan tekst o izboru Gasica za kandidata za mandatara (pokrivanje zapisa Danas 01:03).",
-   "oblast": "srbija",
-   "stanje": "procitan"
-  },
-  {
-   "izvor": "Kurir",
-   "napomena": "Procitan tekst o izboru Gasica za kandidata za mandatara (pokrivanje zapisa Danas 01:03).",
-   "oblast": "srbija",
-   "stanje": "procitan"
-  },
-  {
-   "izvor": "Vecernje novosti",
-   "napomena": "Procitan tekst o izboru Gasica za kandidata za mandatara (pokrivanje zapisa Danas 01:03).",
-   "oblast": "srbija",
-   "stanje": "procitan"
-  },
-  {
-   "izvor": "Informer",
-   "napomena": "Procitan tekst o izboru Gasica za kandidata za mandatara (pokrivanje zapisa Danas 01:03).",
-   "oblast": "srbija",
-   "stanje": "procitan"
-  },
-  {
-   "izvor": "TV Pink",
-   "napomena": "Procitan tekst o izboru Gasica za kandidata za mandatara (pokrivanje zapisa Danas 01:03).",
-   "oblast": "srbija",
-   "stanje": "procitan"
-  },
-  {
-   "izvor": "Alo",
-   "napomena": "Procitan tekst o izboru Gasica za kandidata za mandatara (pokrivanje zapisa Danas 01:03).",
-   "oblast": "srbija",
-   "stanje": "procitan"
-  },
-  {
-   "izvor": "Telegraf",
-   "napomena": "Procitan tekst o izboru Gasica za kandidata za mandatara (pokrivanje zapisa Danas 01:03).",
-   "oblast": "srbija",
-   "stanje": "procitan"
-  },
-  {
-   "izvor": "B92",
-   "napomena": "Procitan tekst o izboru Gasica za kandidata za mandatara (pokrivanje zapisa Danas 01:03).",
-   "oblast": "srbija",
-   "stanje": "procitan"
-  },
-  {
-   "izvor": "021.rs",
-   "napomena": "Procitan tekst o izboru Gasica za kandidata za mandatara (pokrivanje zapisa Danas 01:03).",
+   "napomena": "Rubrika Najnovije i 2 clanka; tekstovi o Dacicu (plenumi), krivicnoj prijavi protiv gradonacelnika Novog Sada i sednici Odbora za obrazovanje nisu mogli da se otvore (fetch odbijen).",
    "oblast": "srbija",
    "stanje": "procitan"
   },
   {
    "izvor": "Nova",
-   "napomena": "Procitan tekst o Gasicu (pokrivanje).",
-   "oblast": "srbija",
-   "stanje": "procitan"
-  },
-  {
-   "izvor": "Vreme",
-   "napomena": "Procitana dva teksta: Gasic i proglasenje Mihajlovic (pokrivanje oba zapisa).",
+   "napomena": "2 clanka o mandataru.",
    "oblast": "srbija",
    "stanje": "procitan"
   },
   {
    "izvor": "Beta",
-   "napomena": "Glavni izvor zapisa o odlukama RIK 8.12. uvece.",
+   "napomena": "4 clanka; naslovna je bila kesirana kopija od nocas.",
    "oblast": "srbija",
    "stanje": "procitan"
   },
   {
-   "izvor": "Radio Slobodna Evropa",
-   "napomena": "Pregledani live blog 'Srbija posle izbora' i tekst o kandidatima (7.12): poslednji unos 6.12, nista novo posle onoga sto je u portalu.",
+   "izvor": "RTS",
+   "napomena": "Radio Beograd 1 o mandataru; RTS tekst o Srdanovicu viden u pretrazi, isti sadrzaj kao Beta.",
+   "oblast": "srbija",
+   "stanje": "procitan"
+  },
+  {
+   "izvor": "Informer",
+   "napomena": "2 clanka o mandataru (raskol, Djukanovic).",
+   "oblast": "srbija",
+   "stanje": "procitan"
+  },
+  {
+   "izvor": "Danas",
+   "napomena": "Pregledan kroz pretragu: danasnji tekstovi o mandataru (Bubnjevic, sastanak) ponavljaju vec procitano; rubrika Politika nije mogla da se otvori (fetch odbijen).",
    "oblast": "srbija",
    "stanje": "prazan"
   },
   {
-   "izvor": "Blic",
-   "napomena": "Fetch clanka o Gasicu odbijen (dozvola nije odobrena na vreme); vidjeni samo naslov i isecak preko Naslovi.net; Blic citiran posredno kroz Alo i B92.",
+   "izvor": "Vreme",
+   "napomena": "Pretraga dala samo analizu od 7.12. (procitana, starija od danasnjih); nista novo od danas.",
    "oblast": "srbija",
-   "stanje": "nije_procitan"
+   "stanje": "prazan"
   },
   {
-   "izvor": "Euronews Srbija",
-   "napomena": "Fetch teksta o RIK/Nestorovicu odbijen (dozvola nije odobrena na vreme); vidjen samo isecak preko Naslovi.net.",
-   "oblast": "srbija",
-   "stanje": "nije_procitan"
-  },
-  {
-   "izvor": "Insajder",
-   "napomena": "Fetch teksta o proglasenju Mihajlovic odbijen (dozvola nije odobrena na vreme); vidjen samo isecak preko Naslovi.net.",
+   "izvor": "Vecernje novosti",
+   "napomena": "Rubrika Politika nije mogla da se otvori (fetch odbijen), pretraga nije vratila danasnji tekst.",
    "oblast": "srbija",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "Tanjug",
-   "napomena": "Pretrage nisu dale njihov tekst o Gasicu ili RIK za 8-9.12, a zajednicki budzet pretraga (200 po turi) istrosen je pre ciljane pretrage; nije pregledano.",
-   "oblast": "srbija",
-   "stanje": "nije_procitan"
-  },
-  {
-   "izvor": "Politika",
-   "napomena": "Pretrage nisu dale njihov tekst o Gasicu ili RIK za 8-9.12, a zajednicki budzet pretraga (200 po turi) istrosen je pre ciljane pretrage; nije pregledano.",
-   "oblast": "srbija",
-   "stanje": "nije_procitan"
-  },
-  {
-   "izvor": "Prva",
-   "napomena": "Pretrage nisu dale njihov tekst o Gasicu ili RIK za 8-9.12, a zajednicki budzet pretraga (200 po turi) istrosen je pre ciljane pretrage; nije pregledano.",
-   "oblast": "srbija",
-   "stanje": "nije_procitan"
-  },
-  {
-   "izvor": "Happy",
-   "napomena": "Pretrage nisu dale njihov tekst o Gasicu ili RIK za 8-9.12, a zajednicki budzet pretraga (200 po turi) istrosen je pre ciljane pretrage; nije pregledano.",
+   "napomena": "Pretraga nije vratila danasnji tekst Tanjuga o mandataru; nije otvaran.",
    "oblast": "srbija",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "FoNet",
-   "napomena": "Nisu se pojavili u rezultatima 8 pokrenutih pretraga; budzet pretraga istrosen pre ciljane pretrage; nije pregledano.",
+   "napomena": "Preko N1 (izjava Saicica).",
    "oblast": "srbija",
-   "stanje": "nije_procitan"
-  },
-  {
-   "izvor": "Radar",
-   "napomena": "Nisu se pojavili u rezultatima 8 pokrenutih pretraga; budzet pretraga istrosen pre ciljane pretrage; nije pregledano.",
-   "oblast": "srbija",
-   "stanje": "nije_procitan"
-  },
-  {
-   "izvor": "NIN",
-   "napomena": "Nisu se pojavili u rezultatima 8 pokrenutih pretraga; budzet pretraga istrosen pre ciljane pretrage; nije pregledano.",
-   "oblast": "srbija",
-   "stanje": "nije_procitan"
-  },
-  {
-   "izvor": "BIRN / Balkan Insight",
-   "napomena": "Nisu se pojavili u rezultatima 8 pokrenutih pretraga; budzet pretraga istrosen pre ciljane pretrage; nije pregledano.",
-   "oblast": "srbija",
-   "stanje": "nije_procitan"
-  },
-  {
-   "izvor": "KRIK",
-   "napomena": "Nisu se pojavili u rezultatima 8 pokrenutih pretraga; budzet pretraga istrosen pre ciljane pretrage; nije pregledano.",
-   "oblast": "srbija",
-   "stanje": "nije_procitan"
-  },
-  {
-   "izvor": "CINS",
-   "napomena": "Nisu se pojavili u rezultatima 8 pokrenutih pretraga; budzet pretraga istrosen pre ciljane pretrage; nije pregledano.",
-   "oblast": "srbija",
-   "stanje": "nije_procitan"
-  },
-  {
-   "izvor": "BBC na srpskom",
-   "napomena": "Nisu se pojavili u rezultatima 8 pokrenutih pretraga; budzet pretraga istrosen pre ciljane pretrage; nije pregledano.",
-   "oblast": "srbija",
-   "stanje": "nije_procitan"
-  },
-  {
-   "izvor": "Istinomer",
-   "napomena": "Nisu se pojavili u rezultatima 8 pokrenutih pretraga; budzet pretraga istrosen pre ciljane pretrage; nije pregledano.",
-   "oblast": "srbija",
-   "stanje": "nije_procitan"
-  },
-  {
-   "izvor": "Vlada Srbije",
-   "napomena": "Zvanicni sajt nije otvaran (nije se pojavio u rezultatima pretrage, a fetch prima samo URL iz pretrage); odluke RIK prepisane iz medija.",
-   "oblast": "srbija",
-   "stanje": "nije_procitan"
-  },
-  {
-   "izvor": "Predsednik Republike",
-   "napomena": "Zvanicni sajt nije otvaran (nije se pojavio u rezultatima pretrage, a fetch prima samo URL iz pretrage); odluke RIK prepisane iz medija.",
-   "oblast": "srbija",
-   "stanje": "nije_procitan"
-  },
-  {
-   "izvor": "Narodna skupstina",
-   "napomena": "Zvanicni sajt nije otvaran (nije se pojavio u rezultatima pretrage, a fetch prima samo URL iz pretrage); odluke RIK prepisane iz medija.",
-   "oblast": "srbija",
-   "stanje": "nije_procitan"
-  },
-  {
-   "izvor": "RIK",
-   "napomena": "Zvanicni sajt nije otvaran (nije se pojavio u rezultatima pretrage, a fetch prima samo URL iz pretrage); odluke RIK prepisane iz medija.",
-   "oblast": "srbija",
-   "stanje": "nije_procitan"
-  },
-  {
-   "izvor": "Reuters",
-   "napomena": "Procitan preko WNCY (Kina-Rusija); direktni reuters.com linkovi odbijeni (dozvola nije data na vreme).",
-   "oblast": "svet",
    "stanje": "procitan"
   },
   {
-   "izvor": "AP",
-   "napomena": "Procitan preko KSAT (avion Ministarstva pravde) i Times of Israel (Iran).",
+   "izvor": "Radar, Politika, NIN, Blic, B92, Kurir, Euronews Srbija, TV Pink, Prva, Happy, Alo, Telegraf",
+   "napomena": "Nisu pregledani u vecernjem terminu: budzet pretraga i fokus na glavnu temu (uzorak od 6 struja za mandatara vec postoji iz jutra u v067e7166d1).",
+   "oblast": "srbija",
+   "stanje": "nije_procitan"
+  },
+  {
+   "izvor": "BIRN / Balkan Insight, KRIK, CINS, Insajder, Istinomer",
+   "napomena": "Istrazivacki izvori nisu pregledani u vecernjem terminu (budzet).",
+   "oblast": "srbija",
+   "stanje": "nije_procitan"
+  },
+  {
+   "izvor": "BBC na srpskom, Radio Slobodna Evropa, 021.rs",
+   "napomena": "Nisu pregledani u vecernjem terminu (budzet).",
+   "oblast": "srbija",
+   "stanje": "nije_procitan"
+  },
+  {
+   "izvor": "Vlada Srbije, Predsednik Republike, Narodna skupstina, RIK",
+   "napomena": "Zvanicni sajtovi nisu otvarani; adrese nisu dobijene kroz pretragu, a direktno otvaranje rubrika odbija se bez prethodnog rezultata pretrage.",
+   "oblast": "srbija",
+   "stanje": "nije_procitan"
+  },
+  {
+   "izvor": "TASS",
+   "napomena": "Otvoreno 6 clanaka; 3 nove vesti i dopuna (AfD).",
    "oblast": "svet",
    "stanje": "procitan"
   },
   {
    "izvor": "Al Jazeera English",
-   "napomena": "Uneto: Iranske nuklearne crvene linije (8.12).",
+   "napomena": "Clanak o Libanu (6.12.) uzet u pokrivanje; danasnji (9.12.) clanci i liveblog nisu se pojavili u pretrazi.",
    "oblast": "svet",
    "stanje": "procitan"
   },
   {
-   "izvor": "Euronews",
-   "napomena": "Uneta analiza o budzetu EU; newsletter o AfD u dopuni.",
+   "izvor": "Reuters, AP, AFP",
+   "napomena": "Pretraga (oko 15 upita o Iranu, Ukrajini, Izraelu, Libanu) nije vratila nijedan clanak od 9.12; otvoreni Reuters tekstovi preko geo.tv (7.12) i Jerusalem Posta (4.12) su stari ili vec pokriveni. Naslovne strane nisu otvarane jer WebFetch prima samo adrese iz pretrage.",
    "oblast": "svet",
-   "stanje": "procitan"
+   "stanje": "nije_procitan"
+  },
+  {
+   "izvor": "BBC News, Deutsche Welle, France 24, The Guardian, Wall Street Journal, Fox News, Politico Europe, Euronews",
+   "napomena": "Pretraga nije vratila njihove clanke od 9.12 (indeks pretrage kasni za danasnjim vestima); naslovne strane nisu mogle da se otvore bez adrese iz pretrage. Budzet pretraga (40) potrosen.",
+   "oblast": "svet",
+   "stanje": "nije_procitan"
   },
   {
    "izvor": "Xinhua",
-   "napomena": "Koriscen u pokrivanju vesti o zatvaranju ureda u Iranu.",
-   "oblast": "svet",
-   "stanje": "procitan"
-  },
-  {
-   "izvor": "TASS",
-   "napomena": "Koriscen u pokrivanju Sojguove posete Pekingu.",
-   "oblast": "svet",
-   "stanje": "procitan"
-  },
-  {
-   "izvor": "AFP",
-   "napomena": "Nijedan clanak AFP iz 08-09.12 nije se pojavio u rezultatima pretrage; budzet pretraga iscrpljen pre ciljane pretrage.",
-   "oblast": "svet",
-   "stanje": "nije_procitan"
-  },
-  {
-   "izvor": "BBC News, Deutsche Welle, France 24, The Guardian, Wall Street Journal, Fox News",
-   "napomena": "Nisu pregledani: opste pretrage nisu dale njihove clanke za 08-09.12, a ciljane pretrage nisu mogle da se pokrenu jer je zajednicki budzet pretraga iscrpljen.",
-   "oblast": "svet",
-   "stanje": "nije_procitan"
-  },
-  {
-   "izvor": "Politico Europe",
-   "napomena": "Politico tekst o Hegsethu (budzet, trupe u Evropi) vidjen samo u pregledu Just Security, nije otvoren; ciljana pretraga nije mogla da se pokrene (budzet pretraga iscrpljen).",
+   "napomena": "Pretraga vratila samo konferencije MSP Kine do 7.12, ne Xinhua clanke od danas.",
    "oblast": "svet",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "ISW",
-   "napomena": "Uneta procena za 8.12.2026.",
-   "oblast": "geopolitika",
-   "stanje": "procitan"
-  },
-  {
-   "izvor": "ECFR",
-   "napomena": "Analiza o AfD u Saksoniji-Anhalt upisana kao dopuna postojecem zapisu.",
-   "oblast": "geopolitika",
-   "stanje": "procitan"
-  },
-  {
-   "izvor": "Responsible Statecraft",
-   "napomena": "Pregledana naslovna; unet komentar o sirenju rata (8.12).",
-   "oblast": "geopolitika",
-   "stanje": "procitan"
-  },
-  {
-   "izvor": "Foreign Policy",
-   "napomena": "Naslovna pregledana (8-9.12: Hormuz 'Frozen Water War', Izrael-Katar, AfD), ali clanci nisu mogli da se otvore (robots_disallowed / dozvola nije data na vreme).",
-   "oblast": "geopolitika",
-   "stanje": "nije_procitan"
-  },
-  {
-   "izvor": "CSIS",
-   "napomena": "Pregledana stranica analiza o ratu sa Iranom; najnovije od 19.11, nista u roku od 3 dana.",
+   "napomena": "Pregledani rezultati pretrage: najnoviji indeksirani Iran Update i procena ruske ofanzive (do 8.12) vec su u portalu; otvorena procena od 1.12 koriscena samo kao kontekst.",
    "oblast": "geopolitika",
    "stanje": "prazan"
   },
   {
-   "izvor": "Carnegie",
-   "napomena": "Procitan 'A Bumpy Road Ahead for the Western Balkans' (Bechev), ali objavljen 1.12 - stariji od 3 dana.",
-   "oblast": "geopolitika",
-   "stanje": "prazan"
-  },
-  {
-   "izvor": "War on the Rocks",
-   "napomena": "Naslovna pregledana; tekstovi od 7-8.12 o finansiranju odbrambene industrije i podvodnoj autonomiji, nista relevantno za dnevni pregled.",
+   "izvor": "Carnegie Endowment",
+   "napomena": "Pretraga vratila samo 'A Bumpy Road Ahead for the Western Balkans' (1.12), vec u portalu.",
    "oblast": "geopolitika",
    "stanje": "prazan"
   },
   {
    "izvor": "European Western Balkans",
-   "napomena": "Naslovna pregledana; najnoviji tekst (EPP suspendovala SNS, 8.12) pripada oblasti srbija i vec je u portalu (N1); Kosovo vec pokriveno.",
+   "napomena": "Pretraga za 9.12 nije vratila clanke sa ovog sajta (samo EUobserver i Keystone-SDA od 26.11, stari).",
    "oblast": "geopolitika",
+   "stanje": "nije_procitan"
+  },
+  {
+   "izvor": "ECFR",
+   "napomena": "Pretraga vratila samo stranice sa spiskovima bez datuma; nijedan nov tekst nije otvoren.",
+   "oblast": "geopolitika",
+   "stanje": "nije_procitan"
+  },
+  {
+   "izvor": "Chatham House, CSIS, IISS, Security Council Report, Foreign Affairs, Foreign Policy, War on the Rocks, Responsible Statecraft, The Diplomat, Al Jazeera Balkans",
+   "napomena": "Nisu pojedinacno pretrazivani zbog budzeta pretraga; pretraga Al Jazeera Balkans za 9.12 nije vratila njihove clanke, a stranica arhive naslovi.net odbijena (nema odobrenja za adresu).",
+   "oblast": "geopolitika",
+   "stanje": "nije_procitan"
+  },
+  {
+   "izvor": "Kyiv Post (van registra)",
+   "napomena": "Spisak svih vesti (kyivpost.com/all-news) odbijen - nema odobrenja za adresu; otvoren samo stariji clanak (17.10.) kao kontekst.",
+   "oblast": "svet",
+   "stanje": "nije_procitan"
+  },
+  {
+   "izvor": "L'Orient-Le Jour, Jerusalem Post, Geo TV, UNN, Asharq Al-Awsat, EUobserver (van registra)",
+   "napomena": "Otvoreni clanci su od 4.12 ili stariji, ili su vec pokriveni u portalu (Ajzenkot, Peskov o pregovorima).",
+   "oblast": "svet",
    "stanje": "prazan"
   },
   {
-   "izvor": "Chatham House",
-   "napomena": "Tekst o Zelenskom (12/2026) nadjen u pretrazi, ali fetch odbijen (client_error).",
-   "oblast": "geopolitika",
+   "izvor": "Biznis.rs",
+   "napomena": "Pregledana lista vesti 09.12; uneta 4 clanka (EPS, MAT/NIS, pravilnici BZR, naplatne rampe). Naslov o pausalcima (rok 15.12) nije unet - tema vec u portalu (N1/Poreska uprava 08.12).",
+   "oblast": "ekonomija",
+   "stanje": "procitan"
+  },
+  {
+   "izvor": "Bloomberg Adria",
+   "napomena": "Unet clanak o Trampovom pismu guvernerima Fed-a (09.12). Ostali naslovi iz rezultata (budzetska rezerva, EPS 7 mlrd) vec pokriveni.",
+   "oblast": "ekonomija",
+   "stanje": "procitan"
+  },
+  {
+   "izvor": "Nova ekonomija",
+   "napomena": "U rezultatima pretrage samo stariji tekstovi (Forbes o uvozu struje, Mali o EPS) - teme vec u portalu; nista novo od 09.12.",
+   "oblast": "ekonomija",
+   "stanje": "prazan"
+  },
+  {
+   "izvor": "EUWID Pulp and Paper",
+   "napomena": "Pregledana lista vesti: novo 09.12 'Hardwood pulp prices rise again on European market in November' i 'Eren's Shotton containerboard machine nearing start-up'. Nisu uneti: clanci nisu mogli da se otvore (adresa se nije pojavila u rezultatu pretrage, direktno otvaranje odbijeno), a cene su iza pretplate.",
+   "oblast": "ekonomija",
+   "stanje": "procitan"
+  },
+  {
+   "izvor": "Fastmarkets (papir i celuloza)",
+   "napomena": "Pretraga vraca samo stare analize i rasporede objava cena; sadrzaj iza pretplate.",
+   "oblast": "ekonomija",
    "stanje": "nije_procitan"
   },
   {
-   "izvor": "Security Council Report",
-   "napomena": "Stranica What's in Blue vratila zastarelu kopiju (oktobar); decembarske stavke vidjene u pretrazi nisu otvorene zbog vremena/budzeta.",
-   "oblast": "geopolitika",
+   "izvor": "PrintWeek",
+   "napomena": "Pretraga nije vratila sveze clanke PrintWeek-a; rubrika nije otvarana u ovom terminu.",
+   "oblast": "ekonomija",
    "stanje": "nije_procitan"
   },
   {
-   "izvor": "Foreign Affairs",
-   "napomena": "Pretraga dala samo stranicu broja nov/dec 2026, bez novih tekstova za 08-09.12.",
-   "oblast": "geopolitika",
+   "izvor": "Reuters Business",
+   "napomena": "Procitan Reuters o dolaru pred odluku Fed-a (07.12, preko Euronext) - iskoriscen samo u napomeni uz vest o Fed-u, nije poseban zapis (stariji pregled).",
+   "oblast": "ekonomija",
+   "stanje": "procitan"
+  },
+  {
+   "izvor": "Financial Times",
+   "napomena": "Iza pretplate; pretrage nisu vratile FT clanke.",
+   "oblast": "ekonomija",
    "stanje": "nije_procitan"
   },
   {
-   "izvor": "IISS, The Diplomat, Al Jazeera Balkans",
-   "napomena": "Pretrage nisu mogle da se pokrenu - zajednicki budzet pretraga (200 po potezu) iscrpljen.",
-   "oblast": "geopolitika",
+   "izvor": "NBS",
+   "napomena": "Sajt NBS nije otvaran; sednica IO o referentnoj stopi je 10.12. Kursna lista za 09.12. vec je upisana jutros (kamatica.com) i prenesena bez izmene.",
+   "oblast": "ekonomija",
+   "stanje": "nije_procitan"
+  },
+  {
+   "izvor": "Ministarstvo finansija, Fiskalni savet",
+   "napomena": "Sajtovi nisu otvarani; stav Fiskalnog saveta o EPS procitan posredno (Biznis.rs). Tekstovi o privremenom finansiranju (Kurir 26.11, Novosti 07.12 - izjava ministra Malog da ce uredba biti doneta do 31.12) procitani, ali tema je vec u portalu (02.12), pa nisu uneti.",
+   "oblast": "ekonomija",
+   "stanje": "nije_procitan"
+  },
+  {
+   "izvor": "RZS",
+   "napomena": "Nije otvaran; novembarska inflacija izlazi 11.12.",
+   "oblast": "ekonomija",
+   "stanje": "nije_procitan"
+  },
+  {
+   "izvor": "Fed",
+   "napomena": "Odluka Fed-a objavljuje se 09.12. oko 20h po nasem vremenu, posle ovog termina; sajt nije otvaran. Unet Bloomberg Adria o Trampovom pismu guvernerima.",
+   "oblast": "ekonomija",
+   "stanje": "nije_procitan"
+  },
+  {
+   "izvor": "ECB, Eurostat, BLS, BEA, MMF, Svetska banka, IEA, EIA, OPEC",
+   "napomena": "Zvanicni sajtovi nisu pregledani u vecernjem terminu (ogranicen budzet pretraga); cena Brenta procitana na Trading Economics.",
+   "oblast": "ekonomija",
+   "stanje": "nije_procitan"
+  },
+  {
+   "izvor": "eKapija",
+   "napomena": "Nije pretrazivan u ovom terminu (ogranicen budzet pretraga).",
+   "oblast": "ekonomija",
+   "stanje": "nije_procitan"
+  },
+  {
+   "izvor": "Lonely Planet, The Points Guy, National Geographic Travel, Travel + Leisure (preko Luxury Travel Magazine), Frommer's",
+   "napomena": "Vecernji termin, 4 pretrage (februar/mart 2027, zima Evropa, festivali). Otvoreni tekstovi su stari: TPG februar (31.12.2025, o februaru 2026), TPG 8 evropskih zimskih destinacija (21.12.2025), NatGeo januar (azuriran 12.2025), Frommer's Evropa zimi (09.2024), T+L 50 najboljih za 2027 preko Luxury Travel Magazine (17.11.2026, bez razloga po destinaciji). LP februar i januar vec u listi. Originalni T+L clanak odbijen (dozvola za URL nije odobrena na vreme).",
+   "oblast": "putovanja",
+   "stanje": "prazan"
+  },
+  {
+   "izvor": "B92 Putovanja",
+   "napomena": "Pretraga ne daje nista novo posle jutarnjeg termina; skijalista Slovenije (09.12) vec u listi.",
+   "oblast": "putovanja",
+   "stanje": "prazan"
+  },
+  {
+   "izvor": "Conde Nast Traveler, BBC Travel, Guardian Travel, Atlas Obscura, Travel Magazine, EX-YU Aviation News, Tango Six, YUTA, MSP Srbije - putna upozorenja",
+   "napomena": "Vecernji termin - nije pregledano zbog budzeta pretraga (pretraga za Conde Nast nije dala njihov clanak).",
+   "oblast": "putovanja",
+   "stanje": "nije_procitan"
+  },
+  {
+   "izvor": "Your Way",
+   "napomena": "Japan prolece 2027 uneto.",
+   "oblast": "ponude",
+   "stanje": "procitan"
+  },
+  {
+   "izvor": "GlobeTracker",
+   "napomena": "Indija 2027 uneto.",
+   "oblast": "ponude",
+   "stanje": "procitan"
+  },
+  {
+   "izvor": "Odeon World Travel",
+   "napomena": "Strana Daleke destinacije: sve destinacije 'Program u pripremi', bez cena; samo Maroko 31.03.2027 i Kina 08.05.2027 sa datumom, bez cene. Strana Kina ture odbijena (dozvola za URL nije odobrena na vreme). Nista uneto.",
+   "oblast": "ponude",
+   "stanje": "procitan"
+  },
+  {
+   "izvor": "Big Blue",
+   "napomena": "Lista daleka putovanja ista kao ujutru (Nil 28.12.2026, Bangkok i Puket, Sri Lanka i Maldivi), bez cena. Strana Krstarenje Nilom odbijena (dozvola za URL nije odobrena na vreme).",
+   "oblast": "ponude",
+   "stanje": "prazan"
+  },
+  {
+   "izvor": "Viva Travel, Travelland, Argus Tours",
+   "napomena": "Pretraga daje samo evropske gradske ture i docek Nove godine, nema egzoticnih ponuda.",
+   "oblast": "ponude",
+   "stanje": "prazan"
+  },
+  {
+   "izvor": "Filip Travel",
+   "napomena": "Strana Martinik - fetch odbijen (client_error).",
+   "oblast": "ponude",
+   "stanje": "nije_procitan"
+  },
+  {
+   "izvor": "Kontiki",
+   "napomena": "Pretraga ne vraca sajt kontiki.rs (samo Contiki); vecernji termin, bez daljeg pokusaja.",
+   "oblast": "ponude",
+   "stanje": "nije_procitan"
+  },
+  {
+   "izvor": "Jungle Tribe, Fantast, Ponte Travel, Robinson Adventure Team, 1A Travel, Dreamland, Manga Trip, Air Serbia, Turkish Airlines, Qatar Airways, Emirates, flydubai, Etihad, Wizz Air",
+   "napomena": "Vecernji termin - nije pregledano zbog budzeta pretraga (Jungle Tribe, Manga Trip i Dreamland pregledani u ranijim terminima).",
+   "oblast": "ponude",
+   "stanje": "nije_procitan"
+  },
+  {
+   "izvor": "Greater Good",
+   "napomena": "RSS feed pregledan; intervju sa Marisom Franco (07.12) uneto; tekst o nadi u skolama (08.12) nije za ovu oblast.",
+   "oblast": "razvoj",
+   "stanje": "procitan"
+  },
+  {
+   "izvor": "Harvard Business Review",
+   "napomena": "Pretrage nisu dale nijedan novi hbr.org clanak (samo harvardbusiness.org i stariji tekstovi).",
+   "oblast": "razvoj",
+   "stanje": "prazan"
+  },
+  {
+   "izvor": "McKinsey Insights, MIT Sloan Management Review, Knowledge at Wharton, Stanford GSB Insights, Behavioral Scientist, Farnam Street, James Clear, Cal Newport, Big Think, Psyche",
+   "napomena": "Vecernji termin - nije pregledano zbog budzeta pretraga. Big Think '8 rules for difficult conversations' otvoren, ali je od 21.10.2026 (stariji od 30 dana).",
+   "oblast": "razvoj",
+   "stanje": "nije_procitan"
+  },
+  {
+   "izvor": "Kellogg Insight",
+   "napomena": "Lista clanaka pregledana; 'A Voice You Can Trust?' (07.12) uneto, ostali novi su o politici, kreditu i TV.",
+   "oblast": "komunikacija",
+   "stanje": "procitan"
+  },
+  {
+   "izvor": "Harvard Program on Negotiation",
+   "napomena": "Lista decembar 2026 pregledana: tekstovi su ponovne objave starih clanaka (npr. MESO, objavljen 08.04.2026, prvobitno 2010), nista novo za unos.",
+   "oblast": "komunikacija",
+   "stanje": "prazan"
+  },
+  {
+   "izvor": "Black Swan Group, Think Fast Talk Smart (Stanford), Center for Creative Leadership, Gallup Workplace, First Round Review, Radical Candor, Admired Leadership, Duarte, Six Minutes, Toastmasters Magazine",
+   "napomena": "Vecernji termin - nije pregledano zbog budzeta pretraga (Admired Leadership, Think Fast Talk Smart i Black Swan imaju zapise od 07-09.12 iz ranijih termina). IMD tekst o neuspelim pregovorima otvoren, ali je od 25.05.2026.",
+   "oblast": "komunikacija",
    "stanje": "nije_procitan"
   }
  ],
  "rezime": "",
  "tumacenja": [],
- "ukupno": 634
+ "ukupno": 650
 }
