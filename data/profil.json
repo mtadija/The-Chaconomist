@@ -1,5 +1,5 @@
 {
- "izracunato": "2026-12-11T08:30:00+01:00",
+ "izracunato": "2026-12-11T18:00:00+01:00",
  "prag_izvora": 30,
  "izvori_merenje": {
   "021.rs": {
@@ -104,6 +104,26 @@
    "naslov_jaci": 0,
    "oblasti": {
     "ekonomija": 1
+   }
+  },
+  "24sedam (Tanjug)": {
+   "citira": {
+    "srbija:institucije": 1
+   },
+   "komentar": 0,
+   "n": 1,
+   "naslov_jaci": 0,
+   "oblasti": {
+    "srbija": 1
+   },
+   "osnov": {
+    "imenovan": 1
+   },
+   "ton_SL": {
+    "ne_odnosi_se": 1
+   },
+   "ton_SNS": {
+    "ne_odnosi_se": 1
    }
   },
   "8am Media (Hasht-e Subh)": {
@@ -822,18 +842,18 @@
   },
   "Al Jazeera English (AFP, Reuters)": {
    "citira": {
-    "svet:Rusija": 1,
-    "svet:Ukrajina": 1,
+    "svet:Rusija": 2,
+    "svet:Ukrajina": 2,
     "svet:zapadne_vlade": 1
    },
    "komentar": 0,
-   "n": 1,
+   "n": 2,
    "naslov_jaci": 0,
    "oblasti": {
-    "svet": 1
+    "svet": 2
    },
    "osnov": {
-    "imenovan": 1
+    "imenovan": 2
    }
   },
   "Al Jazeera English (Reuters)": {
@@ -2724,20 +2744,20 @@
     "geopolitika:zapadne_vlade": 1,
     "svet:EU_institucije": 1,
     "svet:Rusija": 1,
-    "svet:Ukrajina": 5,
+    "svet:Ukrajina": 7,
     "svet:anonimni": 1,
     "svet:strucnjaci": 1,
     "svet:zapadne_vlade": 2
    },
    "komentar": 0,
-   "n": 7,
+   "n": 9,
    "naslov_jaci": 0,
    "oblasti": {
     "geopolitika": 1,
-    "svet": 6
+    "svet": 8
    },
    "osnov": {
-    "imenovan": 3
+    "imenovan": 5
    }
   },
   "Kyiv Independent (preko Yahoo News)": {
@@ -2847,9 +2867,31 @@
   },
   "Masina": {
    "citira": {
-    "srbija:institucije": 1,
+    "srbija:institucije": 2,
     "srbija:ostale_stranke": 1,
     "srbija:strucnjaci": 1
+   },
+   "komentar": 0,
+   "n": 2,
+   "naslov_jaci": 0,
+   "oblasti": {
+    "srbija": 2
+   },
+   "osnov": {
+    "imenovan": 2
+   },
+   "ton_SL": {
+    "ne_odnosi_se": 1,
+    "neutralan": 1
+   },
+   "ton_SNS": {
+    "ne_odnosi_se": 2
+   }
+  },
+  "Masina (Tanjug)": {
+   "citira": {
+    "srbija:SNS": 1,
+    "srbija:ostale_stranke": 1
    },
    "komentar": 0,
    "n": 1,
@@ -2861,10 +2903,10 @@
     "imenovan": 1
    },
    "ton_SL": {
-    "neutralan": 1
+    "ne_odnosi_se": 1
    },
    "ton_SNS": {
-    "ne_odnosi_se": 1
+    "neutralan": 1
    }
   },
   "Meduza": {
@@ -4276,6 +4318,7 @@
   },
   "TASS": {
    "citira": {
+    "geopolitika:EU_institucije": 1,
     "geopolitika:Kina": 1,
     "geopolitika:Rusija": 5,
     "geopolitika:Ukrajina": 1,
@@ -4293,14 +4336,14 @@
     "svet:zapadne_vlade": 13
    },
    "komentar": 2,
-   "n": 53,
+   "n": 54,
    "naslov_jaci": 1,
    "oblasti": {
-    "geopolitika": 9,
+    "geopolitika": 10,
     "svet": 44
    },
    "osnov": {
-    "dokument": 3,
+    "dokument": 4,
     "imenovan": 37
    }
   },
@@ -4629,6 +4672,20 @@
     "imenovan": 1
    }
   },
+  "The European": {
+   "citira": {
+    "geopolitika:EU_institucije": 1
+   },
+   "komentar": 0,
+   "n": 1,
+   "naslov_jaci": 0,
+   "oblasti": {
+    "geopolitika": 1
+   },
+   "osnov": {
+    "dokument": 1
+   }
+  },
   "The Guardian (preko AOL)": {
    "citira": {
     "svet:Izrael": 1,
@@ -4870,6 +4927,26 @@
    },
    "osnov": {
     "imenovan": 1
+   }
+  },
+  "UNA TV": {
+   "citira": {
+    "srbija:institucije": 1
+   },
+   "komentar": 0,
+   "n": 1,
+   "naslov_jaci": 0,
+   "oblasti": {
+    "srbija": 1
+   },
+   "osnov": {
+    "imenovan": 1
+   },
+   "ton_SL": {
+    "ne_odnosi_se": 1
+   },
+   "ton_SNS": {
+    "ne_odnosi_se": 1
    }
   },
   "UNN (Ukrajina)": {
@@ -5278,17 +5355,17 @@
   "h.ua": {
    "citira": {
     "svet:Rusija": 1,
-    "svet:Ukrajina": 1,
+    "svet:Ukrajina": 2,
     "svet:zapadne_vlade": 1
    },
    "komentar": 0,
-   "n": 1,
+   "n": 2,
    "naslov_jaci": 0,
    "oblasti": {
-    "svet": 1
+    "svet": 2
    },
    "osnov": {
-    "imenovan": 1
+    "imenovan": 2
    }
   },
   "i24NEWS": {
@@ -9202,6 +9279,22 @@
     "ton_SL": {},
     "ton_SNS": {}
    },
+   "24sedam (Tanjug)": {
+    "komentar": 0,
+    "n": 1,
+    "n_srbija": 1,
+    "naslov_jaci": 0,
+    "obe_strane": 0,
+    "osnov": {
+     "imenovan": 1
+    },
+    "ton_SL": {
+     "ne_odnosi_se": 1
+    },
+    "ton_SNS": {
+     "ne_odnosi_se": 1
+    }
+   },
    "8am Media (Hasht-e Subh)": {
     "komentar": 0,
     "n": 1,
@@ -9732,12 +9825,12 @@
    },
    "Al Jazeera English (AFP, Reuters)": {
     "komentar": 0,
-    "n": 1,
+    "n": 2,
     "n_srbija": 0,
     "naslov_jaci": 0,
     "obe_strane": 0,
     "osnov": {
-     "imenovan": 1
+     "imenovan": 2
     },
     "ton_SL": {},
     "ton_SNS": {}
@@ -11159,12 +11252,12 @@
    },
    "Kyiv Independent": {
     "komentar": 0,
-    "n": 7,
+    "n": 9,
     "n_srbija": 0,
     "naslov_jaci": 0,
     "obe_strane": 0,
     "osnov": {
-     "imenovan": 3
+     "imenovan": 5
     },
     "ton_SL": {},
     "ton_SNS": {}
@@ -11245,6 +11338,23 @@
    },
    "Masina": {
     "komentar": 0,
+    "n": 2,
+    "n_srbija": 2,
+    "naslov_jaci": 0,
+    "obe_strane": 0,
+    "osnov": {
+     "imenovan": 2
+    },
+    "ton_SL": {
+     "ne_odnosi_se": 1,
+     "neutralan": 1
+    },
+    "ton_SNS": {
+     "ne_odnosi_se": 2
+    }
+   },
+   "Masina (Tanjug)": {
+    "komentar": 0,
     "n": 1,
     "n_srbija": 1,
     "naslov_jaci": 0,
@@ -11253,10 +11363,10 @@
      "imenovan": 1
     },
     "ton_SL": {
-     "neutralan": 1
+     "ne_odnosi_se": 1
     },
     "ton_SNS": {
-     "ne_odnosi_se": 1
+     "neutralan": 1
     }
    },
    "Meduza": {
@@ -12326,12 +12436,12 @@
    },
    "TASS": {
     "komentar": 2,
-    "n": 53,
+    "n": 54,
     "n_srbija": 0,
     "naslov_jaci": 1,
     "obe_strane": 0,
     "osnov": {
-     "dokument": 3,
+     "dokument": 4,
      "imenovan": 37
     },
     "ton_SL": {},
@@ -12588,6 +12698,18 @@
     "ton_SL": {},
     "ton_SNS": {}
    },
+   "The European": {
+    "komentar": 0,
+    "n": 1,
+    "n_srbija": 0,
+    "naslov_jaci": 0,
+    "obe_strane": 0,
+    "osnov": {
+     "dokument": 1
+    },
+    "ton_SL": {},
+    "ton_SNS": {}
+   },
    "The Guardian (preko AOL)": {
     "komentar": 0,
     "n": 1,
@@ -12779,6 +12901,22 @@
     },
     "ton_SL": {},
     "ton_SNS": {}
+   },
+   "UNA TV": {
+    "komentar": 0,
+    "n": 1,
+    "n_srbija": 1,
+    "naslov_jaci": 0,
+    "obe_strane": 0,
+    "osnov": {
+     "imenovan": 1
+    },
+    "ton_SL": {
+     "ne_odnosi_se": 1
+    },
+    "ton_SNS": {
+     "ne_odnosi_se": 1
+    }
    },
    "UNN (Ukrajina)": {
     "komentar": 0,
@@ -13083,12 +13221,12 @@
    },
    "h.ua": {
     "komentar": 0,
-    "n": 1,
+    "n": 2,
     "n_srbija": 0,
     "naslov_jaci": 0,
     "obe_strane": 0,
     "osnov": {
-     "imenovan": 1
+     "imenovan": 2
     },
     "ton_SL": {},
     "ton_SNS": {}
