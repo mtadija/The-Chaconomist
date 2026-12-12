@@ -1,5 +1,5 @@
 {
- "izracunato": "2026-12-11T18:00:00+01:00",
+ "izracunato": "2026-12-12T08:30:00+01:00",
  "prag_izvora": 30,
  "izvori_merenje": {
   "021.rs": {
@@ -770,37 +770,39 @@
    "citira": {
     "geopolitika:EU_institucije": 1,
     "geopolitika:Iran": 5,
+    "geopolitika:Izrael": 1,
     "geopolitika:Kina": 1,
-    "geopolitika:Rusija": 2,
+    "geopolitika:Rusija": 3,
+    "geopolitika:Ukrajina": 1,
     "geopolitika:anonimni": 1,
     "geopolitika:medjunarodne_org": 5,
-    "geopolitika:strucnjaci": 7,
+    "geopolitika:strucnjaci": 8,
     "geopolitika:zalivske_drzave": 1,
-    "geopolitika:zapadne_vlade": 8,
-    "svet:EU_institucije": 2,
-    "svet:Iran": 11,
-    "svet:Izrael": 13,
-    "svet:Kina": 4,
-    "svet:Rusija": 5,
-    "svet:Ukrajina": 7,
-    "svet:anonimni": 3,
-    "svet:medjunarodne_org": 8,
-    "svet:niko": 6,
-    "svet:strucnjaci": 14,
-    "svet:zalivske_drzave": 4,
-    "svet:zapadne_vlade": 17
+    "geopolitika:zapadne_vlade": 9,
+    "svet:EU_institucije": 3,
+    "svet:Iran": 12,
+    "svet:Izrael": 14,
+    "svet:Kina": 5,
+    "svet:Rusija": 8,
+    "svet:Ukrajina": 10,
+    "svet:anonimni": 4,
+    "svet:medjunarodne_org": 9,
+    "svet:niko": 7,
+    "svet:strucnjaci": 16,
+    "svet:zalivske_drzave": 6,
+    "svet:zapadne_vlade": 20
    },
-   "komentar": 16,
-   "n": 60,
+   "komentar": 17,
+   "n": 69,
    "naslov_jaci": 0,
    "oblasti": {
-    "geopolitika": 10,
-    "svet": 50
+    "geopolitika": 12,
+    "svet": 57
    },
    "osnov": {
     "anoniman": 2,
-    "dokument": 1,
-    "imenovan": 38
+    "dokument": 2,
+    "imenovan": 46
    }
   },
   "Al Jazeera English (AFP)": {
@@ -955,29 +957,29 @@
    "citira": {
     "srbija:EU_strani": 1,
     "srbija:SL": 3,
-    "srbija:SNS": 4,
-    "srbija:institucije": 1,
+    "srbija:SNS": 5,
+    "srbija:institucije": 2,
     "srbija:strucnjaci": 1
    },
    "komentar": 0,
-   "n": 8,
-   "naslov_jaci": 1,
+   "n": 10,
+   "naslov_jaci": 2,
    "oblasti": {
-    "srbija": 8
+    "srbija": 10
    },
    "osnov": {
     "anoniman": 1,
-    "imenovan": 7
+    "imenovan": 9
    },
    "ton_SL": {
     "kritican": 4,
-    "ne_odnosi_se": 1,
-    "neutralan": 3
+    "ne_odnosi_se": 2,
+    "neutralan": 4
    },
    "ton_SNS": {
     "naklonjen": 2,
-    "ne_odnosi_se": 4,
-    "neutralan": 2
+    "ne_odnosi_se": 5,
+    "neutralan": 3
    }
   },
   "Alo (Tanjug)": {
@@ -1249,26 +1251,26 @@
    "citira": {
     "srbija:SL": 2,
     "srbija:SNS": 4,
-    "srbija:institucije": 3,
+    "srbija:institucije": 5,
     "srbija:ostale_stranke": 3
    },
    "komentar": 0,
-   "n": 10,
+   "n": 12,
    "naslov_jaci": 1,
    "oblasti": {
-    "srbija": 10
+    "srbija": 12
    },
    "osnov": {
     "dokument": 2,
-    "imenovan": 8
+    "imenovan": 10
    },
    "ton_SL": {
     "kritican": 2,
-    "ne_odnosi_se": 4,
-    "neutralan": 4
+    "ne_odnosi_se": 5,
+    "neutralan": 5
    },
    "ton_SNS": {
-    "ne_odnosi_se": 4,
+    "ne_odnosi_se": 6,
     "neutralan": 6
    }
   },
@@ -1535,6 +1537,24 @@
     "imenovan": 1
    }
   },
+  "Critical Threats (ISW/AEI)": {
+   "citira": {
+    "geopolitika:Iran": 1,
+    "geopolitika:anonimni": 1,
+    "geopolitika:strucnjaci": 2,
+    "svet:strucnjaci": 1
+   },
+   "komentar": 3,
+   "n": 3,
+   "naslov_jaci": 0,
+   "oblasti": {
+    "geopolitika": 2,
+    "svet": 1
+   },
+   "osnov": {
+    "dokument": 3
+   }
+  },
   "DPA (preko Yahoo News)": {
    "citira": {
     "geopolitika:medjunarodne_org": 1,
@@ -1650,25 +1670,26 @@
   },
   "Danas (FoNet)": {
    "citira": {
-    "srbija:SNS": 1,
+    "srbija:EU_strani": 1,
+    "srbija:SNS": 2,
     "srbija:institucije": 1,
     "srbija:ostale_stranke": 1
    },
    "komentar": 0,
-   "n": 2,
+   "n": 3,
    "naslov_jaci": 0,
    "oblasti": {
-    "srbija": 2
+    "srbija": 3
    },
    "osnov": {
-    "imenovan": 2
+    "imenovan": 3
    },
    "ton_SL": {
-    "ne_odnosi_se": 2
+    "ne_odnosi_se": 3
    },
    "ton_SNS": {
     "ne_odnosi_se": 1,
-    "neutralan": 1
+    "neutralan": 2
    }
   },
   "Danas (preko Naslovi.net)": {
@@ -1689,6 +1710,26 @@
    },
    "ton_SNS": {
     "neutralan": 1
+   }
+  },
+  "Danas (prenosi RTS)": {
+   "citira": {
+    "srbija:institucije": 1
+   },
+   "komentar": 0,
+   "n": 1,
+   "naslov_jaci": 0,
+   "oblasti": {
+    "srbija": 1
+   },
+   "osnov": {
+    "imenovan": 1
+   },
+   "ton_SL": {
+    "neutralan": 1
+   },
+   "ton_SNS": {
+    "ne_odnosi_se": 1
    }
   },
   "Direktno": {
@@ -2313,33 +2354,33 @@
   "Informer": {
    "citira": {
     "srbija:SL": 4,
-    "srbija:SNS": 9,
+    "srbija:SNS": 11,
     "srbija:institucije": 1,
     "srbija:niko": 9,
     "srbija:ostale_stranke": 3,
     "srbija:strucnjaci": 3
    },
    "komentar": 1,
-   "n": 25,
+   "n": 27,
    "naslov_jaci": 20,
    "obe_strane": 1,
    "oblasti": {
-    "srbija": 25
+    "srbija": 27
    },
    "osnov": {
     "anoniman": 4,
     "bez_izvora": 1,
     "dokument": 1,
-    "imenovan": 16
+    "imenovan": 18
    },
    "ton_SL": {
     "kritican": 17,
-    "ne_odnosi_se": 5
+    "ne_odnosi_se": 7
    },
    "ton_SNS": {
-    "naklonjen": 9,
+    "naklonjen": 10,
     "ne_odnosi_se": 12,
-    "neutralan": 1
+    "neutralan": 2
    }
   },
   "Insajder": {
@@ -2385,20 +2426,40 @@
     "dokument": 1
    }
   },
+  "International Business Times UK": {
+   "citira": {
+    "svet:Rusija": 1,
+    "svet:Ukrajina": 1,
+    "svet:zapadne_vlade": 1
+   },
+   "komentar": 0,
+   "n": 1,
+   "naslov_jaci": 1,
+   "oblasti": {
+    "svet": 1
+   },
+   "osnov": {
+    "imenovan": 1
+   }
+  },
   "Iran International": {
    "citira": {
+    "geopolitika:Izrael": 1,
     "svet:Iran": 1,
+    "svet:Izrael": 1,
     "svet:anonimni": 2,
     "svet:zapadne_vlade": 1
    },
    "komentar": 0,
-   "n": 2,
+   "n": 4,
    "naslov_jaci": 0,
    "oblasti": {
-    "svet": 2
+    "geopolitika": 1,
+    "svet": 3
    },
    "osnov": {
-    "anoniman": 2
+    "anoniman": 2,
+    "imenovan": 2
    }
   },
   "JAMnews": {
@@ -2673,27 +2734,27 @@
   },
   "Kurir (Tanjug)": {
    "citira": {
-    "srbija:SNS": 1,
+    "srbija:SNS": 2,
     "srbija:institucije": 1,
     "srbija:ostale_stranke": 1
    },
    "komentar": 0,
-   "n": 3,
+   "n": 4,
    "naslov_jaci": 0,
    "oblasti": {
-    "srbija": 3
+    "srbija": 4
    },
    "osnov": {
     "dokument": 1,
-    "imenovan": 2
+    "imenovan": 3
    },
    "ton_SL": {
     "kritican": 2,
-    "ne_odnosi_se": 1
+    "ne_odnosi_se": 2
    },
    "ton_SNS": {
     "ne_odnosi_se": 1,
-    "neutralan": 2
+    "neutralan": 3
    }
   },
   "Kurir (emisija Usijanje)": {
@@ -2740,24 +2801,27 @@
   },
   "Kyiv Independent": {
    "citira": {
-    "geopolitika:Ukrajina": 1,
+    "geopolitika:Ukrajina": 2,
     "geopolitika:zapadne_vlade": 1,
-    "svet:EU_institucije": 1,
-    "svet:Rusija": 1,
-    "svet:Ukrajina": 7,
-    "svet:anonimni": 1,
+    "svet:EU_institucije": 2,
+    "svet:Rusija": 2,
+    "svet:Ukrajina": 13,
+    "svet:anonimni": 4,
+    "svet:niko": 1,
     "svet:strucnjaci": 1,
-    "svet:zapadne_vlade": 2
+    "svet:zapadne_vlade": 5
    },
    "komentar": 0,
-   "n": 9,
+   "n": 17,
    "naslov_jaci": 0,
    "oblasti": {
-    "geopolitika": 1,
-    "svet": 8
+    "geopolitika": 2,
+    "svet": 15
    },
    "osnov": {
-    "imenovan": 5
+    "anoniman": 3,
+    "dokument": 1,
+    "imenovan": 9
    }
   },
   "Kyiv Independent (preko Yahoo News)": {
@@ -3082,30 +3146,30 @@
     "srbija:EU_strani": 5,
     "srbija:SL": 8,
     "srbija:SNS": 13,
-    "srbija:institucije": 12,
+    "srbija:institucije": 15,
     "srbija:niko": 1,
-    "srbija:ostale_stranke": 14,
+    "srbija:ostale_stranke": 15,
     "srbija:strucnjaci": 7
    },
    "komentar": 3,
-   "n": 40,
+   "n": 43,
    "naslov_jaci": 1,
    "obe_strane": 2,
    "oblasti": {
-    "srbija": 40
+    "srbija": 43
    },
    "osnov": {
     "anoniman": 1,
     "dokument": 4,
-    "imenovan": 17
+    "imenovan": 20
    },
    "ton_SL": {
-    "ne_odnosi_se": 16,
-    "neutralan": 6
+    "ne_odnosi_se": 18,
+    "neutralan": 7
    },
    "ton_SNS": {
-    "kritican": 3,
-    "ne_odnosi_se": 13,
+    "kritican": 4,
+    "ne_odnosi_se": 15,
     "neutralan": 6
    }
   },
@@ -3298,27 +3362,28 @@
    "citira": {
     "srbija:SL": 3,
     "srbija:SNS": 4,
-    "srbija:institucije": 1
+    "srbija:institucije": 3,
+    "srbija:strucnjaci": 1
    },
    "komentar": 0,
-   "n": 7,
+   "n": 9,
    "naslov_jaci": 0,
    "obe_strane": 1,
    "oblasti": {
-    "srbija": 7
+    "srbija": 9
    },
    "osnov": {
     "dokument": 1,
-    "imenovan": 6
+    "imenovan": 8
    },
    "ton_SL": {
     "kritican": 1,
     "ne_odnosi_se": 3,
-    "neutralan": 3
+    "neutralan": 5
    },
    "ton_SNS": {
-    "ne_odnosi_se": 3,
-    "neutralan": 4
+    "ne_odnosi_se": 4,
+    "neutralan": 5
    }
   },
   "Nova (FoNet)": {
@@ -3634,32 +3699,32 @@
     "srbija:EU_strani": 1,
     "srbija:SL": 4,
     "srbija:SNS": 3,
-    "srbija:institucije": 10,
+    "srbija:institucije": 12,
     "srbija:niko": 1,
     "srbija:ostale_stranke": 4,
-    "srbija:strucnjaci": 2,
+    "srbija:strucnjaci": 3,
     "svet:Rusija": 1,
     "svet:Ukrajina": 1,
     "svet:zapadne_vlade": 1
    },
    "komentar": 1,
-   "n": 23,
+   "n": 25,
    "naslov_jaci": 0,
    "oblasti": {
-    "srbija": 22,
+    "srbija": 24,
     "svet": 1
    },
    "osnov": {
     "anoniman": 1,
-    "dokument": 1,
-    "imenovan": 8
+    "dokument": 2,
+    "imenovan": 9
    },
    "ton_SL": {
-    "ne_odnosi_se": 5,
-    "neutralan": 5
+    "ne_odnosi_se": 6,
+    "neutralan": 6
    },
    "ton_SNS": {
-    "ne_odnosi_se": 7,
+    "ne_odnosi_se": 9,
     "neutralan": 3
    }
   },
@@ -3835,6 +3900,20 @@
   "Reuters (preko Al-Monitor)": {
    "citira": {
     "svet:Izrael": 1
+   },
+   "komentar": 0,
+   "n": 1,
+   "naslov_jaci": 0,
+   "oblasti": {
+    "svet": 1
+   },
+   "osnov": {
+    "imenovan": 1
+   }
+  },
+  "Reuters (preko Deccan Herald)": {
+   "citira": {
+    "svet:Rusija": 1
    },
    "komentar": 0,
    "n": 1,
@@ -4049,6 +4128,21 @@
    "citira": {
     "svet:Iran": 1,
     "svet:medjunarodne_org": 1
+   },
+   "komentar": 0,
+   "n": 1,
+   "naslov_jaci": 0,
+   "oblasti": {
+    "svet": 1
+   },
+   "osnov": {
+    "imenovan": 1
+   }
+  },
+  "Reuters (preko Yahoo News UK)": {
+   "citira": {
+    "svet:Ukrajina": 1,
+    "svet:zapadne_vlade": 1
    },
    "komentar": 0,
    "n": 1,
@@ -4323,28 +4417,29 @@
     "geopolitika:Rusija": 5,
     "geopolitika:Ukrajina": 1,
     "geopolitika:strucnjaci": 1,
-    "geopolitika:zapadne_vlade": 3,
-    "svet:EU_institucije": 3,
+    "geopolitika:zapadne_vlade": 4,
+    "svet:EU_institucije": 4,
     "svet:Iran": 5,
     "svet:Kina": 2,
     "svet:Rusija": 23,
     "svet:Ukrajina": 1,
-    "svet:anonimni": 2,
+    "svet:anonimni": 3,
     "svet:niko": 2,
     "svet:strucnjaci": 1,
     "svet:zalivske_drzave": 1,
     "svet:zapadne_vlade": 13
    },
    "komentar": 2,
-   "n": 54,
+   "n": 56,
    "naslov_jaci": 1,
    "oblasti": {
-    "geopolitika": 10,
-    "svet": 44
+    "geopolitika": 11,
+    "svet": 45
    },
    "osnov": {
+    "anoniman": 1,
     "dokument": 4,
-    "imenovan": 37
+    "imenovan": 38
    }
   },
   "TIME": {
@@ -4551,29 +4646,29 @@
   },
   "Telegraf": {
    "citira": {
-    "srbija:SL": 3,
-    "srbija:institucije": 1,
+    "srbija:SL": 4,
+    "srbija:institucije": 3,
     "srbija:niko": 1
    },
    "komentar": 0,
-   "n": 5,
+   "n": 7,
    "naslov_jaci": 0,
    "oblasti": {
-    "srbija": 5
+    "srbija": 7
    },
    "osnov": {
     "bez_izvora": 1,
     "dokument": 1,
-    "imenovan": 3
+    "imenovan": 5
    },
    "ton_SL": {
     "naklonjen": 1,
-    "ne_odnosi_se": 1,
-    "neutralan": 3
+    "ne_odnosi_se": 2,
+    "neutralan": 4
    },
    "ton_SNS": {
     "kritican": 1,
-    "ne_odnosi_se": 4
+    "ne_odnosi_se": 6
    }
   },
   "Telegraf (Beta)": {
@@ -4621,24 +4716,24 @@
    "citira": {
     "srbija:SL": 1,
     "srbija:SNS": 2,
-    "srbija:institucije": 1,
+    "srbija:institucije": 2,
     "srbija:ostale_stranke": 1
    },
    "komentar": 0,
-   "n": 3,
+   "n": 4,
    "naslov_jaci": 1,
    "oblasti": {
-    "srbija": 3
+    "srbija": 4
    },
    "osnov": {
-    "imenovan": 3
+    "imenovan": 4
    },
    "ton_SL": {
     "ne_odnosi_se": 2,
-    "neutralan": 1
+    "neutralan": 2
    },
    "ton_SNS": {
-    "ne_odnosi_se": 1,
+    "ne_odnosi_se": 2,
     "neutralan": 2
    }
   },
@@ -4947,6 +5042,20 @@
    },
    "ton_SNS": {
     "ne_odnosi_se": 1
+   }
+  },
+  "UNN": {
+   "citira": {
+    "svet:Rusija": 1
+   },
+   "komentar": 0,
+   "n": 1,
+   "naslov_jaci": 0,
+   "oblasti": {
+    "svet": 1
+   },
+   "osnov": {
+    "imenovan": 1
    }
   },
   "UNN (Ukrajina)": {
@@ -5371,19 +5480,19 @@
   "i24NEWS": {
    "citira": {
     "svet:Iran": 1,
-    "svet:Izrael": 1,
+    "svet:Izrael": 2,
     "svet:anonimni": 2,
-    "svet:zapadne_vlade": 1
+    "svet:zapadne_vlade": 2
    },
    "komentar": 0,
-   "n": 2,
+   "n": 3,
    "naslov_jaci": 0,
    "oblasti": {
-    "svet": 2
+    "svet": 3
    },
    "osnov": {
     "anoniman": 1,
-    "imenovan": 1
+    "imenovan": 2
    }
   },
   "tportal.hr": {
@@ -9786,15 +9895,15 @@
     "ton_SNS": {}
    },
    "Al Jazeera English": {
-    "komentar": 16,
-    "n": 60,
+    "komentar": 17,
+    "n": 69,
     "n_srbija": 0,
     "naslov_jaci": 0,
     "obe_strane": 0,
     "osnov": {
      "anoniman": 2,
-     "dokument": 1,
-     "imenovan": 38
+     "dokument": 2,
+     "imenovan": 46
     },
     "ton_SL": {},
     "ton_SNS": {}
@@ -9909,23 +10018,23 @@
    },
    "Alo": {
     "komentar": 0,
-    "n": 8,
-    "n_srbija": 8,
-    "naslov_jaci": 1,
+    "n": 10,
+    "n_srbija": 10,
+    "naslov_jaci": 2,
     "obe_strane": 0,
     "osnov": {
      "anoniman": 1,
-     "imenovan": 7
+     "imenovan": 9
     },
     "ton_SL": {
      "kritican": 4,
-     "ne_odnosi_se": 1,
-     "neutralan": 3
+     "ne_odnosi_se": 2,
+     "neutralan": 4
     },
     "ton_SNS": {
      "naklonjen": 2,
-     "ne_odnosi_se": 4,
-     "neutralan": 2
+     "ne_odnosi_se": 5,
+     "neutralan": 3
     }
    },
    "Alo (Tanjug)": {
@@ -10129,21 +10238,21 @@
    },
    "B92 (Tanjug)": {
     "komentar": 0,
-    "n": 10,
-    "n_srbija": 10,
+    "n": 12,
+    "n_srbija": 12,
     "naslov_jaci": 1,
     "obe_strane": 0,
     "osnov": {
      "dokument": 2,
-     "imenovan": 8
+     "imenovan": 10
     },
     "ton_SL": {
      "kritican": 2,
-     "ne_odnosi_se": 4,
-     "neutralan": 4
+     "ne_odnosi_se": 5,
+     "neutralan": 5
     },
     "ton_SNS": {
-     "ne_odnosi_se": 4,
+     "ne_odnosi_se": 6,
      "neutralan": 6
     }
    },
@@ -10346,6 +10455,18 @@
     "ton_SL": {},
     "ton_SNS": {}
    },
+   "Critical Threats (ISW/AEI)": {
+    "komentar": 3,
+    "n": 3,
+    "n_srbija": 0,
+    "naslov_jaci": 0,
+    "obe_strane": 0,
+    "osnov": {
+     "dokument": 3
+    },
+    "ton_SL": {},
+    "ton_SNS": {}
+   },
    "DPA (preko Yahoo News)": {
     "komentar": 0,
     "n": 3,
@@ -10426,19 +10547,19 @@
    },
    "Danas (FoNet)": {
     "komentar": 0,
-    "n": 2,
-    "n_srbija": 2,
+    "n": 3,
+    "n_srbija": 3,
     "naslov_jaci": 0,
     "obe_strane": 0,
     "osnov": {
-     "imenovan": 2
+     "imenovan": 3
     },
     "ton_SL": {
-     "ne_odnosi_se": 2
+     "ne_odnosi_se": 3
     },
     "ton_SNS": {
      "ne_odnosi_se": 1,
-     "neutralan": 1
+     "neutralan": 2
     }
    },
    "Danas (preko Naslovi.net)": {
@@ -10455,6 +10576,22 @@
     },
     "ton_SNS": {
      "neutralan": 1
+    }
+   },
+   "Danas (prenosi RTS)": {
+    "komentar": 0,
+    "n": 1,
+    "n_srbija": 1,
+    "naslov_jaci": 0,
+    "obe_strane": 0,
+    "osnov": {
+     "imenovan": 1
+    },
+    "ton_SL": {
+     "neutralan": 1
+    },
+    "ton_SNS": {
+     "ne_odnosi_se": 1
     }
    },
    "Direktno": {
@@ -10915,24 +11052,24 @@
    },
    "Informer": {
     "komentar": 1,
-    "n": 25,
-    "n_srbija": 25,
+    "n": 27,
+    "n_srbija": 27,
     "naslov_jaci": 20,
     "obe_strane": 1,
     "osnov": {
      "anoniman": 4,
      "bez_izvora": 1,
      "dokument": 1,
-     "imenovan": 16
+     "imenovan": 18
     },
     "ton_SL": {
      "kritican": 17,
-     "ne_odnosi_se": 5
+     "ne_odnosi_se": 7
     },
     "ton_SNS": {
-     "naklonjen": 9,
+     "naklonjen": 10,
      "ne_odnosi_se": 12,
-     "neutralan": 1
+     "neutralan": 2
     }
    },
    "Insajder": {
@@ -10969,14 +11106,27 @@
     "ton_SL": {},
     "ton_SNS": {}
    },
+   "International Business Times UK": {
+    "komentar": 0,
+    "n": 1,
+    "n_srbija": 0,
+    "naslov_jaci": 1,
+    "obe_strane": 0,
+    "osnov": {
+     "imenovan": 1
+    },
+    "ton_SL": {},
+    "ton_SNS": {}
+   },
    "Iran International": {
     "komentar": 0,
-    "n": 2,
+    "n": 4,
     "n_srbija": 0,
     "naslov_jaci": 0,
     "obe_strane": 0,
     "osnov": {
-     "anoniman": 2
+     "anoniman": 2,
+     "imenovan": 2
     },
     "ton_SL": {},
     "ton_SNS": {}
@@ -11201,21 +11351,21 @@
    },
    "Kurir (Tanjug)": {
     "komentar": 0,
-    "n": 3,
-    "n_srbija": 3,
+    "n": 4,
+    "n_srbija": 4,
     "naslov_jaci": 0,
     "obe_strane": 0,
     "osnov": {
      "dokument": 1,
-     "imenovan": 2
+     "imenovan": 3
     },
     "ton_SL": {
      "kritican": 2,
-     "ne_odnosi_se": 1
+     "ne_odnosi_se": 2
     },
     "ton_SNS": {
      "ne_odnosi_se": 1,
-     "neutralan": 2
+     "neutralan": 3
     }
    },
    "Kurir (emisija Usijanje)": {
@@ -11252,12 +11402,14 @@
    },
    "Kyiv Independent": {
     "komentar": 0,
-    "n": 9,
+    "n": 17,
     "n_srbija": 0,
     "naslov_jaci": 0,
     "obe_strane": 0,
     "osnov": {
-     "imenovan": 5
+     "anoniman": 3,
+     "dokument": 1,
+     "imenovan": 9
     },
     "ton_SL": {},
     "ton_SNS": {}
@@ -11498,22 +11650,22 @@
    },
    "N1": {
     "komentar": 3,
-    "n": 40,
-    "n_srbija": 40,
+    "n": 43,
+    "n_srbija": 43,
     "naslov_jaci": 1,
     "obe_strane": 2,
     "osnov": {
      "anoniman": 1,
      "dokument": 4,
-     "imenovan": 17
+     "imenovan": 20
     },
     "ton_SL": {
-     "ne_odnosi_se": 16,
-     "neutralan": 6
+     "ne_odnosi_se": 18,
+     "neutralan": 7
     },
     "ton_SNS": {
-     "kritican": 3,
-     "ne_odnosi_se": 13,
+     "kritican": 4,
+     "ne_odnosi_se": 15,
      "neutralan": 6
     }
    },
@@ -11654,22 +11806,22 @@
    },
    "Nova (Beta)": {
     "komentar": 0,
-    "n": 7,
-    "n_srbija": 7,
+    "n": 9,
+    "n_srbija": 9,
     "naslov_jaci": 0,
     "obe_strane": 1,
     "osnov": {
      "dokument": 1,
-     "imenovan": 6
+     "imenovan": 8
     },
     "ton_SL": {
      "kritican": 1,
      "ne_odnosi_se": 3,
-     "neutralan": 3
+     "neutralan": 5
     },
     "ton_SNS": {
-     "ne_odnosi_se": 3,
-     "neutralan": 4
+     "ne_odnosi_se": 4,
+     "neutralan": 5
     }
    },
    "Nova (FoNet)": {
@@ -11914,21 +12066,21 @@
    },
    "RTS": {
     "komentar": 1,
-    "n": 23,
-    "n_srbija": 22,
+    "n": 25,
+    "n_srbija": 24,
     "naslov_jaci": 0,
     "obe_strane": 0,
     "osnov": {
      "anoniman": 1,
-     "dokument": 1,
-     "imenovan": 8
+     "dokument": 2,
+     "imenovan": 9
     },
     "ton_SL": {
-     "ne_odnosi_se": 5,
-     "neutralan": 5
+     "ne_odnosi_se": 6,
+     "neutralan": 6
     },
     "ton_SNS": {
-     "ne_odnosi_se": 7,
+     "ne_odnosi_se": 9,
      "neutralan": 3
     }
    },
@@ -12059,6 +12211,18 @@
     "ton_SNS": {}
    },
    "Reuters (preko Al-Monitor)": {
+    "komentar": 0,
+    "n": 1,
+    "n_srbija": 0,
+    "naslov_jaci": 0,
+    "obe_strane": 0,
+    "osnov": {
+     "imenovan": 1
+    },
+    "ton_SL": {},
+    "ton_SNS": {}
+   },
+   "Reuters (preko Deccan Herald)": {
     "komentar": 0,
     "n": 1,
     "n_srbija": 0,
@@ -12235,6 +12399,18 @@
     "ton_SNS": {}
    },
    "Reuters (preko WTVB)": {
+    "komentar": 0,
+    "n": 1,
+    "n_srbija": 0,
+    "naslov_jaci": 0,
+    "obe_strane": 0,
+    "osnov": {
+     "imenovan": 1
+    },
+    "ton_SL": {},
+    "ton_SNS": {}
+   },
+   "Reuters (preko Yahoo News UK)": {
     "komentar": 0,
     "n": 1,
     "n_srbija": 0,
@@ -12436,13 +12612,14 @@
    },
    "TASS": {
     "komentar": 2,
-    "n": 54,
+    "n": 56,
     "n_srbija": 0,
     "naslov_jaci": 1,
     "obe_strane": 0,
     "osnov": {
+     "anoniman": 1,
      "dokument": 4,
-     "imenovan": 37
+     "imenovan": 38
     },
     "ton_SL": {},
     "ton_SNS": {}
@@ -12605,23 +12782,23 @@
    },
    "Telegraf": {
     "komentar": 0,
-    "n": 5,
-    "n_srbija": 5,
+    "n": 7,
+    "n_srbija": 7,
     "naslov_jaci": 0,
     "obe_strane": 0,
     "osnov": {
      "bez_izvora": 1,
      "dokument": 1,
-     "imenovan": 3
+     "imenovan": 5
     },
     "ton_SL": {
      "naklonjen": 1,
-     "ne_odnosi_se": 1,
-     "neutralan": 3
+     "ne_odnosi_se": 2,
+     "neutralan": 4
     },
     "ton_SNS": {
      "kritican": 1,
-     "ne_odnosi_se": 4
+     "ne_odnosi_se": 6
     }
    },
    "Telegraf (Beta)": {
@@ -12658,19 +12835,19 @@
    },
    "Telegraf (Tanjug)": {
     "komentar": 0,
-    "n": 3,
-    "n_srbija": 3,
+    "n": 4,
+    "n_srbija": 4,
     "naslov_jaci": 1,
     "obe_strane": 0,
     "osnov": {
-     "imenovan": 3
+     "imenovan": 4
     },
     "ton_SL": {
      "ne_odnosi_se": 2,
-     "neutralan": 1
+     "neutralan": 2
     },
     "ton_SNS": {
-     "ne_odnosi_se": 1,
+     "ne_odnosi_se": 2,
      "neutralan": 2
     }
    },
@@ -12917,6 +13094,18 @@
     "ton_SNS": {
      "ne_odnosi_se": 1
     }
+   },
+   "UNN": {
+    "komentar": 0,
+    "n": 1,
+    "n_srbija": 0,
+    "naslov_jaci": 0,
+    "obe_strane": 0,
+    "osnov": {
+     "imenovan": 1
+    },
+    "ton_SL": {},
+    "ton_SNS": {}
    },
    "UNN (Ukrajina)": {
     "komentar": 0,
@@ -13233,13 +13422,13 @@
    },
    "i24NEWS": {
     "komentar": 0,
-    "n": 2,
+    "n": 3,
     "n_srbija": 0,
     "naslov_jaci": 0,
     "obe_strane": 0,
     "osnov": {
      "anoniman": 1,
-     "imenovan": 1
+     "imenovan": 2
     },
     "ton_SL": {},
     "ton_SNS": {}
