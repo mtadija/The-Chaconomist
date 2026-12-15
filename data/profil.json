@@ -1,5 +1,5 @@
 {
- "izracunato": "2026-12-15T08:30:00+01:00",
+ "izracunato": "2026-12-15T18:00:00+01:00",
  "prag_izvora": 30,
  "izvori_merenje": {
   "021.rs": {
@@ -2608,18 +2608,19 @@
   },
   "ISW / Critical Threats": {
    "citira": {
-    "geopolitika:Rusija": 1,
-    "geopolitika:Ukrajina": 1,
-    "geopolitika:strucnjaci": 2,
+    "geopolitika:Rusija": 2,
+    "geopolitika:Ukrajina": 2,
+    "geopolitika:strucnjaci": 3,
     "geopolitika:zalivske_drzave": 1
    },
-   "komentar": 2,
-   "n": 2,
+   "komentar": 3,
+   "n": 3,
    "naslov_jaci": 0,
    "oblasti": {
-    "geopolitika": 2
+    "geopolitika": 3
    },
    "osnov": {
+    "dokument": 1,
     "imenovan": 2
    }
   },
@@ -2917,16 +2918,17 @@
   },
   "Just The News": {
    "citira": {
-    "svet:Iran": 1
+    "svet:Iran": 1,
+    "svet:zapadne_vlade": 1
    },
    "komentar": 0,
-   "n": 1,
+   "n": 2,
    "naslov_jaci": 0,
    "oblasti": {
-    "svet": 1
+    "svet": 2
    },
    "osnov": {
-    "imenovan": 1
+    "imenovan": 2
    }
   },
   "K1": {
@@ -3548,32 +3550,32 @@
    "citira": {
     "srbija:EU_strani": 6,
     "srbija:SL": 8,
-    "srbija:SNS": 14,
-    "srbija:institucije": 18,
+    "srbija:SNS": 15,
+    "srbija:institucije": 19,
     "srbija:niko": 1,
     "srbija:ostale_stranke": 15,
-    "srbija:strucnjaci": 11
+    "srbija:strucnjaci": 12
    },
    "komentar": 5,
-   "n": 49,
+   "n": 50,
    "naslov_jaci": 1,
    "obe_strane": 2,
    "oblasti": {
-    "srbija": 49
+    "srbija": 50
    },
    "osnov": {
     "anoniman": 1,
-    "dokument": 4,
+    "dokument": 5,
     "imenovan": 26
    },
    "ton_SL": {
-    "ne_odnosi_se": 24,
+    "ne_odnosi_se": 25,
     "neutralan": 7
    },
    "ton_SNS": {
     "kritican": 6,
     "ne_odnosi_se": 18,
-    "neutralan": 7
+    "neutralan": 8
    }
   },
   "N1 (BIRN)": {
@@ -3951,6 +3953,22 @@
     "bez_izvora": 1
    }
   },
+  "Political.org": {
+   "citira": {
+    "svet:Rusija": 1,
+    "svet:Ukrajina": 1,
+    "svet:zapadne_vlade": 1
+   },
+   "komentar": 0,
+   "n": 1,
+   "naslov_jaci": 0,
+   "oblasti": {
+    "svet": 1
+   },
+   "osnov": {
+    "imenovan": 1
+   }
+  },
   "Politika": {
    "citira": {
     "srbija:SNS": 1,
@@ -4075,6 +4093,23 @@
    "naslov_jaci": 0,
    "oblasti": {
     "ekonomija": 2
+   }
+  },
+  "Quartz (prema Reuters, CNN, AP)": {
+   "citira": {
+    "svet:Rusija": 1,
+    "svet:Ukrajina": 1,
+    "svet:medjunarodne_org": 1,
+    "svet:zapadne_vlade": 1
+   },
+   "komentar": 0,
+   "n": 1,
+   "naslov_jaci": 0,
+   "oblasti": {
+    "svet": 1
+   },
+   "osnov": {
+    "imenovan": 1
    }
   },
   "RFE/RL": {
@@ -4327,6 +4362,27 @@
    "ton_SNS": {
     "ne_odnosi_se": 8,
     "neutralan": 2
+   }
+  },
+  "Republika (van registra)": {
+   "citira": {
+    "srbija:SNS": 1,
+    "srbija:institucije": 1
+   },
+   "komentar": 0,
+   "n": 1,
+   "naslov_jaci": 0,
+   "oblasti": {
+    "srbija": 1
+   },
+   "osnov": {
+    "imenovan": 1
+   },
+   "ton_SL": {
+    "ne_odnosi_se": 1
+   },
+   "ton_SNS": {
+    "neutralan": 1
    }
   },
   "Responsible Statecraft": {
@@ -4790,17 +4846,19 @@
   "South China Morning Post": {
    "citira": {
     "geopolitika:niko": 1,
-    "svet:niko": 1
+    "svet:Kina": 1,
+    "svet:niko": 1,
+    "svet:zapadne_vlade": 1
    },
    "komentar": 1,
-   "n": 2,
+   "n": 3,
    "naslov_jaci": 0,
    "oblasti": {
     "geopolitika": 1,
-    "svet": 1
+    "svet": 2
    },
    "osnov": {
-    "bez_izvora": 2
+    "bez_izvora": 3
    }
   },
   "Srbija Danas": {
@@ -5556,6 +5614,23 @@
     "bez_izvora": 1
    }
   },
+  "ThePage (Ukrajina)": {
+   "citira": {
+    "svet:Rusija": 1,
+    "svet:Ukrajina": 1,
+    "svet:medjunarodne_org": 1,
+    "svet:zapadne_vlade": 1
+   },
+   "komentar": 0,
+   "n": 1,
+   "naslov_jaci": 0,
+   "oblasti": {
+    "svet": 1
+   },
+   "osnov": {
+    "imenovan": 1
+   }
+  },
   "Times of Israel": {
    "citira": {
     "svet:Izrael": 9,
@@ -5669,6 +5744,23 @@
    },
    "osnov": {
     "imenovan": 1
+   }
+  },
+  "USA Today (preko Yahoo News)": {
+   "citira": {
+    "svet:EU_institucije": 1,
+    "svet:Rusija": 1,
+    "svet:anonimni": 1,
+    "svet:zapadne_vlade": 1
+   },
+   "komentar": 0,
+   "n": 1,
+   "naslov_jaci": 0,
+   "oblasti": {
+    "svet": 1
+   },
+   "osnov": {
+    "anoniman": 1
    }
   },
   "Ukrayinska Pravda (preko Yahoo News)": {
@@ -16335,12 +16427,13 @@
     "ton_SNS": {}
    },
    "ISW / Critical Threats": {
-    "komentar": 2,
-    "n": 2,
+    "komentar": 3,
+    "n": 3,
     "n_srbija": 0,
     "naslov_jaci": 0,
     "obe_strane": 0,
     "osnov": {
+     "dokument": 1,
      "imenovan": 2
     },
     "ton_SL": {},
@@ -16572,12 +16665,12 @@
    },
    "Just The News": {
     "komentar": 0,
-    "n": 1,
+    "n": 2,
     "n_srbija": 0,
     "naslov_jaci": 0,
     "obe_strane": 0,
     "osnov": {
-     "imenovan": 1
+     "imenovan": 2
     },
     "ton_SL": {},
     "ton_SNS": {}
@@ -17041,23 +17134,23 @@
    },
    "N1": {
     "komentar": 5,
-    "n": 49,
-    "n_srbija": 49,
+    "n": 50,
+    "n_srbija": 50,
     "naslov_jaci": 1,
     "obe_strane": 2,
     "osnov": {
      "anoniman": 1,
-     "dokument": 4,
+     "dokument": 5,
      "imenovan": 26
     },
     "ton_SL": {
-     "ne_odnosi_se": 24,
+     "ne_odnosi_se": 25,
      "neutralan": 7
     },
     "ton_SNS": {
      "kritican": 6,
      "ne_odnosi_se": 18,
-     "neutralan": 7
+     "neutralan": 8
     }
    },
    "N1 (BIRN)": {
@@ -17344,6 +17437,18 @@
     "ton_SL": {},
     "ton_SNS": {}
    },
+   "Political.org": {
+    "komentar": 0,
+    "n": 1,
+    "n_srbija": 0,
+    "naslov_jaci": 0,
+    "obe_strane": 0,
+    "osnov": {
+     "imenovan": 1
+    },
+    "ton_SL": {},
+    "ton_SNS": {}
+   },
    "Politika": {
     "komentar": 0,
     "n": 1,
@@ -17440,6 +17545,18 @@
     "naslov_jaci": 0,
     "obe_strane": 0,
     "osnov": {},
+    "ton_SL": {},
+    "ton_SNS": {}
+   },
+   "Quartz (prema Reuters, CNN, AP)": {
+    "komentar": 0,
+    "n": 1,
+    "n_srbija": 0,
+    "naslov_jaci": 0,
+    "obe_strane": 0,
+    "osnov": {
+     "imenovan": 1
+    },
     "ton_SL": {},
     "ton_SNS": {}
    },
@@ -17627,6 +17744,22 @@
     "ton_SNS": {
      "ne_odnosi_se": 8,
      "neutralan": 2
+    }
+   },
+   "Republika (van registra)": {
+    "komentar": 0,
+    "n": 1,
+    "n_srbija": 1,
+    "naslov_jaci": 0,
+    "obe_strane": 0,
+    "osnov": {
+     "imenovan": 1
+    },
+    "ton_SL": {
+     "ne_odnosi_se": 1
+    },
+    "ton_SNS": {
+     "neutralan": 1
     }
    },
    "Responsible Statecraft": {
@@ -17986,12 +18119,12 @@
    },
    "South China Morning Post": {
     "komentar": 1,
-    "n": 2,
+    "n": 3,
     "n_srbija": 0,
     "naslov_jaci": 0,
     "obe_strane": 0,
     "osnov": {
-     "bez_izvora": 2
+     "bez_izvora": 3
     },
     "ton_SL": {},
     "ton_SNS": {}
@@ -18571,6 +18704,18 @@
     "ton_SL": {},
     "ton_SNS": {}
    },
+   "ThePage (Ukrajina)": {
+    "komentar": 0,
+    "n": 1,
+    "n_srbija": 0,
+    "naslov_jaci": 0,
+    "obe_strane": 0,
+    "osnov": {
+     "imenovan": 1
+    },
+    "ton_SL": {},
+    "ton_SNS": {}
+   },
    "Times of Israel": {
     "komentar": 0,
     "n": 9,
@@ -18656,6 +18801,18 @@
     "obe_strane": 0,
     "osnov": {
      "imenovan": 1
+    },
+    "ton_SL": {},
+    "ton_SNS": {}
+   },
+   "USA Today (preko Yahoo News)": {
+    "komentar": 0,
+    "n": 1,
+    "n_srbija": 0,
+    "naslov_jaci": 0,
+    "obe_strane": 0,
+    "osnov": {
+     "anoniman": 1
     },
     "ton_SL": {},
     "ton_SNS": {}
