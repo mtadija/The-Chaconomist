@@ -1,51 +1,63 @@
 {
  "kursevi": {
-  "datum": "14.12.2026.",
-  "izvor": "Preneto iz pokazatelji_prosli.json (kupovni, prodajni i broj liste: NBS devize; srednji: kamatica.com). Lista za 15.12. nije procitana: NBS strana nije otvorena, kupovni/prodajni za 15.12. nisu nadjeni. Srednji EUR za 15.12. prema Mondu: 117,7693.",
-  "lista": "Kursna lista NBS br. 238 na dan 14.12.2026.",
+  "datum": "16.12.2026.",
+  "izvor": "Kupovni i prodajni za devize i broj liste: webappcenter.nbs.rs (Kursna lista NBS - devize, formirana 16.12.2026). Srednji: kamatica.com (kursna lista NBS na dan 16.12.2026); srednji EUR 117,7860 potvrdjen i u Mondo i Espreso. Strana 'Zvanicni srednji kurs dinara' nije otvorena (pretraga je nije vratila). Srednji = tacna sredina kupovnog i prodajnog za obe valute, poklapa se.",
+  "lista": "Kursna lista NBS br. 240",
   "valute": [
    {
-    "kupovni": "117,3943",
-    "prodajni": "118,1007",
-    "srednji": "117,7475",
+    "kupovni": "117,4326",
+    "prodajni": "118,1394",
+    "srednji": "117,7860",
     "valuta": "EUR"
    },
    {
-    "kupovni": "108,8899",
-    "prodajni": "109,5453",
-    "srednji": "109,2176",
+    "kupovni": "109,3109",
+    "prodajni": "109,9687",
+    "srednji": "109,6398",
     "valuta": "USD"
+   },
+   {
+    "kupovni": "125,6233",
+    "prodajni": "126,3793",
+    "srednji": "126,0013",
+    "valuta": "CHF"
+   },
+   {
+    "kupovni": "140,0843",
+    "prodajni": "140,9273",
+    "srednji": "140,5058",
+    "valuta": "GBP"
    }
   ]
  },
  "nove_po_oblasti": {
-  "ekonomija": 0,
-  "geopolitika": 1,
-  "komunikacija": 0,
-  "ponude": 0,
-  "putovanja": 0,
-  "razvoj": 0,
-  "srbija": 0,
-  "svet": 2
+  "ekonomija": 6,
+  "geopolitika": 5,
+  "komunikacija": 3,
+  "ponude": 4,
+  "putovanja": 4,
+  "razvoj": 4,
+  "srbija": 6,
+  "svet": 7
  },
- "osvezeno": "2026-12-15T18:00:00+01:00",
+ "osvezeno": "2026-12-16T08:30:00+01:00",
  "po_oblasti": {
-  "ekonomija": 160,
-  "geopolitika": 99,
-  "komunikacija": 82,
-  "ponude": 63,
-  "putovanja": 62,
-  "razvoj": 92,
-  "srbija": 163,
-  "svet": 167
+  "ekonomija": 166,
+  "geopolitika": 104,
+  "komunikacija": 85,
+  "ponude": 66,
+  "putovanja": 66,
+  "razvoj": 96,
+  "srbija": 169,
+  "svet": 174
  },
  "pocetak": "2026-11-27T15:00:00+01:00",
  "pokazatelji": [
   {
    "datum": "10.12.2026.",
-   "izvor": "N1, odluka IO NBS 10.12.2026 (procitano 12.12.); sledeca sednica 12.01.2027. - preneto, nije ponovo procitano",
+   "izvor": "Biznis.rs 14.12.2026. (navodi da je referentna stopa i dalje 6%)",
    "naziv": "Referentna kamatna stopa NBS",
-   "vrednost": "6,00% (zadrzana; depozitne olaksice 4,75%, kreditne 7,25%)"
+   "vrednost": "6,00%"
   },
   {
    "datum": "novembar 2026 (objavljeno 11.12.2026.)",
@@ -54,933 +66,411 @@
    "vrednost": "4,6% (novembar; mesecna 0,4%; iznad gornje granice cilja NBS)"
   },
   {
-   "datum": "15.12.2026.",
-   "izvor": "Mondo preko Naslovi.net (NBS strana nije otvorena); 14.12: 117,7475",
+   "datum": "16.12.2026.",
+   "izvor": "kamatica.com (kursna lista NBS na dan 16.12.2026), Mondo i Espreso 16.12.",
    "naziv": "Srednji kurs EUR (NBS)",
-   "vrednost": "117,7693"
+   "vrednost": "117,7860"
   },
   {
-   "datum": "15.12.2026. (tacno vreme nije navedeno)",
-   "izvor": "Trading Economics",
+   "datum": "16.12.2026. (jutro, oko 05:15)",
+   "izvor": "HDFC Sky",
    "naziv": "Nafta Brent",
-   "vrednost": "82,87 USD/bbl (-2,25%; najnize od pocetka avgusta; WTI 75,80)"
+   "vrednost": "83,9 USD/bbl"
   },
   {
-   "datum": "9.12. i 13.12.2026.",
-   "izvor": "Reuters anketa (Global Banking & Finance); AFP (Khaleej Times)",
-   "naziv": "ECB - odluka 17.12.2026. (ocekivanje)",
-   "vrednost": "ocekuje se +25 bp, depozitna stopa na 2,75% (73/73 ekonomista u Reuters anketi); inflacija evrozone 3,7% u novembru"
+   "datum": "9.12.2026.",
+   "izvor": "federalreserve.gov, saopstenje FOMC 9.12.2026.",
+   "naziv": "Kamatna stopa Fed (raspon)",
+   "vrednost": "4,00-4,25%"
   },
   {
-   "datum": "kraj novembra 2026 (objavljeno 11.12.2026.)",
-   "izvor": "NBS preko Biznis.rs i Nova ekonomija - preneto",
-   "naziv": "Devizne rezerve NBS (bruto)",
-   "vrednost": "27,37 mlrd EUR (-1,79 mlrd u novembru; NBS prodala rekordnih 1,2 mlrd EUR)"
+   "datum": "16.12.2026.",
+   "izvor": "Morningstar, Biznis.rs (anketa Reuters)",
+   "naziv": "Depozitna stopa ECB",
+   "vrednost": "2,50% (ocekuje se 2,75% 17.12.)"
   }
  ],
  "pokrivenost": [
   {
-   "izvor": "RTS",
-   "napomena": "vecernji termin: nije pregledan, pretrage usmerene na nove dogadjaje dana (Baric, razmena zarobljenika, G20) i kupce",
-   "oblast": "srbija",
-   "stanje": "nije_procitan"
-  },
-  {
-   "izvor": "Tanjug",
-   "napomena": "vecernji termin: nije pregledan, pretrage usmerene na nove dogadjaje dana (Baric, razmena zarobljenika, G20) i kupce",
-   "oblast": "srbija",
-   "stanje": "nije_procitan"
-  },
-  {
-   "izvor": "Beta",
-   "napomena": "vecernji termin: nije pregledan, pretrage usmerene na nove dogadjaje dana (Baric, razmena zarobljenika, G20) i kupce",
-   "oblast": "srbija",
-   "stanje": "nije_procitan"
-  },
-  {
-   "izvor": "FoNet",
-   "napomena": "vecernji termin: nije pregledan, pretrage usmerene na nove dogadjaje dana (Baric, razmena zarobljenika, G20) i kupce",
-   "oblast": "srbija",
-   "stanje": "nije_procitan"
-  },
-  {
-   "izvor": "N1",
-   "napomena": "snimak eksplozija 14.12. 20:25 (dopuna zapisa o istrazi); blog 12.12. nije azuriran posle 12.12.",
+   "izvor": "Kurir, B92, Vecernje novosti, Informer, N1, Politika, Vreme, 021.rs, BIRN / Balkan Insight, Nova",
+   "napomena": "Otvoreni i procitani clanci, uneti u zapise.",
    "oblast": "srbija",
    "stanje": "procitan"
   },
   {
-   "izvor": "Nova",
-   "napomena": "vecernji termin: nije pregledan, pretrage usmerene na nove dogadjaje dana (Baric, razmena zarobljenika, G20) i kupce",
+   "izvor": "Beta, FoNet",
+   "napomena": "Procitani preko prenosa (021.rs/Mondo prenose Beta intervju, B92 prenosi FoNet); beta.rs original blokiran.",
+   "oblast": "srbija",
+   "stanje": "procitan"
+  },
+  {
+   "izvor": "RTS, Blic, Danas, Euronews Srbija",
+   "napomena": "Direktni linkovi nisu mogli da se otvore u ovom terminu (odobrenje nije stiglo); vidjeni su samo izvodi na agregatoru naslovi.net, koji se ne racunaju kao procitan clanak i nisu uneti.",
    "oblast": "srbija",
    "stanje": "nije_procitan"
   },
   {
-   "izvor": "Danas",
-   "napomena": "tekst o istrazi 14.12. 17:00 vec u listi; noviji nije nadjen",
-   "oblast": "srbija",
-   "stanje": "prazan"
-  },
-  {
-   "izvor": "Radar",
-   "napomena": "vecernji termin: nije pregledan, pretrage usmerene na nove dogadjaje dana (Baric, razmena zarobljenika, G20) i kupce",
-   "oblast": "srbija",
-   "stanje": "nije_procitan"
-  },
-  {
-   "izvor": "Vreme",
-   "napomena": "vecernji termin: nije pregledan, pretrage usmerene na nove dogadjaje dana (Baric, razmena zarobljenika, G20) i kupce",
-   "oblast": "srbija",
-   "stanje": "nije_procitan"
-  },
-  {
-   "izvor": "Politika",
-   "napomena": "vecernji termin: nije pregledan, pretrage usmerene na nove dogadjaje dana (Baric, razmena zarobljenika, G20) i kupce",
-   "oblast": "srbija",
-   "stanje": "nije_procitan"
-  },
-  {
-   "izvor": "Vecernje novosti",
-   "napomena": "pretrage dale samo starije tekstove (RIK, kurs, Baric 12.12)",
-   "oblast": "srbija",
-   "stanje": "prazan"
-  },
-  {
-   "izvor": "NIN",
-   "napomena": "vecernji termin: nije pregledan, pretrage usmerene na nove dogadjaje dana (Baric, razmena zarobljenika, G20) i kupce",
-   "oblast": "srbija",
-   "stanje": "nije_procitan"
-  },
-  {
-   "izvor": "Blic",
-   "napomena": "vecernji termin: nije pregledan, pretrage usmerene na nove dogadjaje dana (Baric, razmena zarobljenika, G20) i kupce",
-   "oblast": "srbija",
-   "stanje": "nije_procitan"
-  },
-  {
-   "izvor": "B92",
-   "napomena": "vecernji termin: nije pregledan, pretrage usmerene na nove dogadjaje dana (Baric, razmena zarobljenika, G20) i kupce",
-   "oblast": "srbija",
-   "stanje": "nije_procitan"
-  },
-  {
-   "izvor": "Kurir",
-   "napomena": "Mrdja (SL) 12.12. vec u listi",
-   "oblast": "srbija",
-   "stanje": "prazan"
-  },
-  {
-   "izvor": "Informer",
-   "napomena": "vecernji termin: nije pregledan, pretrage usmerene na nove dogadjaje dana (Baric, razmena zarobljenika, G20) i kupce",
-   "oblast": "srbija",
-   "stanje": "nije_procitan"
-  },
-  {
-   "izvor": "Euronews Srbija",
-   "napomena": "vecernji termin: nije pregledan, pretrage usmerene na nove dogadjaje dana (Baric, razmena zarobljenika, G20) i kupce",
-   "oblast": "srbija",
-   "stanje": "nije_procitan"
-  },
-  {
-   "izvor": "BIRN / Balkan Insight",
-   "napomena": "vecernji termin: nije pregledan, pretrage usmerene na nove dogadjaje dana (Baric, razmena zarobljenika, G20) i kupce",
-   "oblast": "srbija",
-   "stanje": "nije_procitan"
-  },
-  {
-   "izvor": "KRIK",
-   "napomena": "vecernji termin: nije pregledan, pretrage usmerene na nove dogadjaje dana (Baric, razmena zarobljenika, G20) i kupce",
-   "oblast": "srbija",
-   "stanje": "nije_procitan"
-  },
-  {
-   "izvor": "CINS",
-   "napomena": "vecernji termin: nije pregledan, pretrage usmerene na nove dogadjaje dana (Baric, razmena zarobljenika, G20) i kupce",
-   "oblast": "srbija",
-   "stanje": "nije_procitan"
-  },
-  {
-   "izvor": "Insajder",
-   "napomena": "vecernji termin: nije pregledan, pretrage usmerene na nove dogadjaje dana (Baric, razmena zarobljenika, G20) i kupce",
-   "oblast": "srbija",
-   "stanje": "nije_procitan"
-  },
-  {
-   "izvor": "BBC na srpskom",
-   "napomena": "vecernji termin: nije pregledan, pretrage usmerene na nove dogadjaje dana (Baric, razmena zarobljenika, G20) i kupce",
-   "oblast": "srbija",
-   "stanje": "nije_procitan"
-  },
-  {
-   "izvor": "Radio Slobodna Evropa",
-   "napomena": "pretraga dala samo tekst o kandidatima (stariji)",
-   "oblast": "srbija",
-   "stanje": "prazan"
-  },
-  {
-   "izvor": "021.rs",
-   "napomena": "vecernji termin: nije pregledan, pretrage usmerene na nove dogadjaje dana (Baric, razmena zarobljenika, G20) i kupce",
-   "oblast": "srbija",
-   "stanje": "nije_procitan"
-  },
-  {
-   "izvor": "Istinomer",
-   "napomena": "vecernji termin: nije pregledan, pretrage usmerene na nove dogadjaje dana (Baric, razmena zarobljenika, G20) i kupce",
-   "oblast": "srbija",
-   "stanje": "nije_procitan"
-  },
-  {
-   "izvor": "TV Pink",
-   "napomena": "vecernji termin: nije pregledan, pretrage usmerene na nove dogadjaje dana (Baric, razmena zarobljenika, G20) i kupce",
-   "oblast": "srbija",
-   "stanje": "nije_procitan"
-  },
-  {
-   "izvor": "Prva",
-   "napomena": "vecernji termin: nije pregledan, pretrage usmerene na nove dogadjaje dana (Baric, razmena zarobljenika, G20) i kupce",
-   "oblast": "srbija",
-   "stanje": "nije_procitan"
-  },
-  {
-   "izvor": "Happy",
-   "napomena": "vecernji termin: nije pregledan, pretrage usmerene na nove dogadjaje dana (Baric, razmena zarobljenika, G20) i kupce",
-   "oblast": "srbija",
-   "stanje": "nije_procitan"
-  },
-  {
-   "izvor": "Alo",
-   "napomena": "vecernji termin: nije pregledan, pretrage usmerene na nove dogadjaje dana (Baric, razmena zarobljenika, G20) i kupce",
-   "oblast": "srbija",
-   "stanje": "nije_procitan"
-  },
-  {
-   "izvor": "Telegraf",
-   "napomena": "vecernji termin: nije pregledan, pretrage usmerene na nove dogadjaje dana (Baric, razmena zarobljenika, G20) i kupce",
-   "oblast": "srbija",
-   "stanje": "nije_procitan"
-  },
-  {
-   "izvor": "Vlada Srbije",
-   "napomena": "vecernji termin: nije pregledan, pretrage usmerene na nove dogadjaje dana (Baric, razmena zarobljenika, G20) i kupce",
-   "oblast": "srbija",
-   "stanje": "nije_procitan"
-  },
-  {
-   "izvor": "Predsednik Republike",
-   "napomena": "vecernji termin: nije pregledan, pretrage usmerene na nove dogadjaje dana (Baric, razmena zarobljenika, G20) i kupce",
-   "oblast": "srbija",
-   "stanje": "nije_procitan"
-  },
-  {
-   "izvor": "Narodna skupstina",
-   "napomena": "vecernji termin: nije pregledan, pretrage usmerene na nove dogadjaje dana (Baric, razmena zarobljenika, G20) i kupce",
-   "oblast": "srbija",
-   "stanje": "nije_procitan"
-  },
-  {
-   "izvor": "RIK",
-   "napomena": "vecernji termin: nije pregledan, pretrage usmerene na nove dogadjaje dana (Baric, razmena zarobljenika, G20) i kupce",
+   "izvor": "Tanjug, Radar, NIN, KRIK, CINS, Insajder, BBC na srpskom, Radio Slobodna Evropa, Istinomer, TV Pink, Prva, Happy, Alo, Telegraf, Vlada Srbije, Predsednik Republike, Narodna skupstina, RIK",
+   "napomena": "nije pregledan u ovom terminu (ograniceno vreme); budzet pretraga iscrpljen.",
    "oblast": "srbija",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "Reuters",
-   "napomena": "preko Quartz i ThePage (razmena zarobljenika)",
-   "oblast": "svet",
-   "stanje": "procitan"
-  },
-  {
-   "izvor": "AP",
-   "napomena": "preko Quartz i USA Today (razmena zarobljenika, G20)",
+   "napomena": "Procitan preko The Korea Times (Xi, Trump split on tariffs). Reuters.com direktno nije otvaran.",
    "oblast": "svet",
    "stanje": "procitan"
   },
   {
    "izvor": "AFP",
-   "napomena": "vecernji termin: nije pregledan, pretrage usmerene na nove dogadjaje dana (Baric, razmena zarobljenika, G20) i kupce",
+   "napomena": "Procitan preko Yahoo News Singapore i Arab News (udar na Kijev i razmena zarobljenika).",
    "oblast": "svet",
-   "stanje": "nije_procitan"
-  },
-  {
-   "izvor": "BBC News",
-   "napomena": "vecernji termin: nije pregledan, pretrage usmerene na nove dogadjaje dana (Baric, razmena zarobljenika, G20) i kupce",
-   "oblast": "svet",
-   "stanje": "nije_procitan"
-  },
-  {
-   "izvor": "Deutsche Welle",
-   "napomena": "vecernji termin: nije pregledan, pretrage usmerene na nove dogadjaje dana (Baric, razmena zarobljenika, G20) i kupce",
-   "oblast": "svet",
-   "stanje": "nije_procitan"
-  },
-  {
-   "izvor": "France 24",
-   "napomena": "vecernji termin: nije pregledan, pretrage usmerene na nove dogadjaje dana (Baric, razmena zarobljenika, G20) i kupce",
-   "oblast": "svet",
-   "stanje": "nije_procitan"
-  },
-  {
-   "izvor": "The Guardian",
-   "napomena": "vecernji termin: nije pregledan, pretrage usmerene na nove dogadjaje dana (Baric, razmena zarobljenika, G20) i kupce",
-   "oblast": "svet",
-   "stanje": "nije_procitan"
-  },
-  {
-   "izvor": "Wall Street Journal",
-   "napomena": "vecernji termin: nije pregledan, pretrage usmerene na nove dogadjaje dana (Baric, razmena zarobljenika, G20) i kupce",
-   "oblast": "svet",
-   "stanje": "nije_procitan"
-  },
-  {
-   "izvor": "Fox News",
-   "napomena": "vecernji termin: nije pregledan, pretrage usmerene na nove dogadjaje dana (Baric, razmena zarobljenika, G20) i kupce",
-   "oblast": "svet",
-   "stanje": "nije_procitan"
-  },
-  {
-   "izvor": "Politico Europe",
-   "napomena": "vecernji termin: nije pregledan, pretrage usmerene na nove dogadjaje dana (Baric, razmena zarobljenika, G20) i kupce",
-   "oblast": "svet",
-   "stanje": "nije_procitan"
-  },
-  {
-   "izvor": "Euronews",
-   "napomena": "vecernji termin: nije pregledan, pretrage usmerene na nove dogadjaje dana (Baric, razmena zarobljenika, G20) i kupce",
-   "oblast": "svet",
-   "stanje": "nije_procitan"
+   "stanje": "procitan"
   },
   {
    "izvor": "Al Jazeera English",
-   "napomena": "vecernji termin: nije pregledan, pretrage usmerene na nove dogadjaje dana (Baric, razmena zarobljenika, G20) i kupce",
+   "napomena": "Analiza Tramp-Si (15.12) i live blog o Iranu od 14.12. procitani; live blog za 16.12. nije se pojavio u pretrazi.",
+   "oblast": "svet",
+   "stanje": "procitan"
+  },
+  {
+   "izvor": "TASS",
+   "napomena": "Procitani clanci o deklaraciji G20, Lavrovu, Brazilu, razmeni zarobljenika i letu Vitkofa i Kusnera.",
+   "oblast": "svet",
+   "stanje": "procitan"
+  },
+  {
+   "izvor": "Fox News",
+   "napomena": "Live blog G20 od 14-15.12. procitan, upisan kao dopuna.",
+   "oblast": "svet",
+   "stanje": "procitan"
+  },
+  {
+   "izvor": "AP",
+   "napomena": "Pretrage nisu vratile AP clanak o zatvaranju G20 ni o veceri Tramp-Si; AP materijal samo posredno preko AAP.",
    "oblast": "svet",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "Xinhua",
-   "napomena": "vecernji termin: nije pregledan, pretrage usmerene na nove dogadjaje dana (Baric, razmena zarobljenika, G20) i kupce",
+   "napomena": "Originalni Sinhua tekst o veceri Tramp-Si nije se pojavio u pretrazi; kinesko saopstenje preneto preko SBS i ANI.",
    "oblast": "svet",
    "stanje": "nije_procitan"
   },
   {
-   "izvor": "TASS",
-   "napomena": "vecernji termin: nije pregledan, pretrage usmerene na nove dogadjaje dana (Baric, razmena zarobljenika, G20) i kupce",
+   "izvor": "BBC News, Deutsche Welle, France 24, The Guardian, Wall Street Journal, Politico Europe, Euronews",
+   "napomena": "Nijedan clanak ovih izvora posle 15.12. popodne nije se pojavio u 4-6 pretraga; ciljana pretraga po domenima odbijena od proxy-ja (HTTP 400).",
    "oblast": "svet",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "ISW",
-   "napomena": "procena od 12.12. uneta; za 13-15.12. pretraga nije vratila nove procene",
+   "napomena": "Procitana procena za 13.12.; procena za 14.12. nije otvorena (URL nije bio u pretrazi, zahtev blokiran), za 15.12. nije nadjena.",
    "oblast": "geopolitika",
    "stanje": "procitan"
   },
   {
-   "izvor": "Chatham House",
-   "napomena": "vecernji termin: nije pregledan, pretrage usmerene na nove dogadjaje dana (Baric, razmena zarobljenika, G20) i kupce",
-   "oblast": "geopolitika",
-   "stanje": "nije_procitan"
-  },
-  {
-   "izvor": "CSIS",
-   "napomena": "vecernji termin: nije pregledan, pretrage usmerene na nove dogadjaje dana (Baric, razmena zarobljenika, G20) i kupce",
-   "oblast": "geopolitika",
-   "stanje": "nije_procitan"
-  },
-  {
-   "izvor": "ECFR",
-   "napomena": "vecernji termin: nije pregledan, pretrage usmerene na nove dogadjaje dana (Baric, razmena zarobljenika, G20) i kupce",
-   "oblast": "geopolitika",
-   "stanje": "nije_procitan"
-  },
-  {
    "izvor": "Carnegie Endowment",
-   "napomena": "vecernji termin: nije pregledan, pretrage usmerene na nove dogadjaje dana (Baric, razmena zarobljenika, G20) i kupce",
+   "napomena": "Bechev 1.12. procitan, starije od granice; koriscen samo u pokrivanju.",
    "oblast": "geopolitika",
-   "stanje": "nije_procitan"
+   "stanje": "procitan"
   },
   {
-   "izvor": "IISS",
-   "napomena": "vecernji termin: nije pregledan, pretrage usmerene na nove dogadjaje dana (Baric, razmena zarobljenika, G20) i kupce",
+   "izvor": "European Western Balkans",
+   "napomena": "Pregledana lista najnovijih; unet policy brief 15.12., zakljucci Saveta u pokrivanju.",
    "oblast": "geopolitika",
-   "stanje": "nije_procitan"
-  },
-  {
-   "izvor": "Security Council Report",
-   "napomena": "vecernji termin: nije pregledan, pretrage usmerene na nove dogadjaje dana (Baric, razmena zarobljenika, G20) i kupce",
-   "oblast": "geopolitika",
-   "stanje": "nije_procitan"
-  },
-  {
-   "izvor": "Foreign Affairs",
-   "napomena": "vecernji termin: nije pregledan, pretrage usmerene na nove dogadjaje dana (Baric, razmena zarobljenika, G20) i kupce",
-   "oblast": "geopolitika",
-   "stanje": "nije_procitan"
+   "stanje": "procitan"
   },
   {
    "izvor": "Foreign Policy",
-   "napomena": "vecernji termin: nije pregledan, pretrage usmerene na nove dogadjaje dana (Baric, razmena zarobljenika, G20) i kupce",
-   "oblast": "geopolitika",
-   "stanje": "nije_procitan"
-  },
-  {
-   "izvor": "War on the Rocks",
-   "napomena": "vecernji termin: nije pregledan, pretrage usmerene na nove dogadjaje dana (Baric, razmena zarobljenika, G20) i kupce",
-   "oblast": "geopolitika",
-   "stanje": "nije_procitan"
-  },
-  {
-   "izvor": "Responsible Statecraft",
-   "napomena": "vecernji termin: nije pregledan, pretrage usmerene na nove dogadjaje dana (Baric, razmena zarobljenika, G20) i kupce",
+   "napomena": "Nadjeni clanci 14. i 15.12. o G20/Tramp-Si, sajt odbio citanje (client_error) i pri ponovnom pokusaju.",
    "oblast": "geopolitika",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "The Diplomat",
-   "napomena": "vecernji termin: nije pregledan, pretrage usmerene na nove dogadjaje dana (Baric, razmena zarobljenika, G20) i kupce",
+   "napomena": "Clanak o Kazahstanu/Uzbekistanu na G20 nadjen, sajt odbio citanje dvaput.",
    "oblast": "geopolitika",
    "stanje": "nije_procitan"
   },
   {
-   "izvor": "European Western Balkans",
-   "napomena": "vecernji termin: nije pregledan, pretrage usmerene na nove dogadjaje dana (Baric, razmena zarobljenika, G20) i kupce",
+   "izvor": "Chatham House, CSIS",
+   "napomena": "Ciljana pretraga o G20/Tramp-Si dala samo starije tekstove (2025), nista posle 13.12.",
+   "oblast": "geopolitika",
+   "stanje": "prazan"
+  },
+  {
+   "izvor": "ECFR, IISS, Security Council Report, Foreign Affairs, War on the Rocks, Responsible Statecraft",
+   "napomena": "Nije stignuto do ciljanog pregleda u okviru 3-5 pretraga; u opstim pretragama se nisu pojavili sa novim tekstovima.",
    "oblast": "geopolitika",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "Al Jazeera Balkans",
-   "napomena": "vecernji termin: nije pregledan, pretrage usmerene na nove dogadjaje dana (Baric, razmena zarobljenika, G20) i kupce",
+   "napomena": "Pretraga nije vratila nove tekstove sa balkans.aljazeera.net (samo Al Jazeera Centre for Studies od 19.11.); sajt nije direktno pregledan.",
    "oblast": "geopolitika",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "NBS",
-   "napomena": "strana kursne liste nbs.rs vraca samo naslov bez tabele; lista za 15.12. i 16.12. nije procitana",
+   "napomena": "Kursna lista br. 240 za 16.12. procitana na webappcenter.nbs.rs.",
    "oblast": "ekonomija",
-   "stanje": "nije_procitan"
+   "stanje": "procitan"
   },
   {
    "izvor": "RZS",
-   "napomena": "vecernji termin: nije pregledan, pretrage usmerene na nove dogadjaje dana (Baric, razmena zarobljenika, G20) i kupce",
+   "napomena": "Preko Tanjuga i Nove ekonomije: promet u industriji i gradjevinske dozvole za oktobar (15.12.).",
    "oblast": "ekonomija",
-   "stanje": "nije_procitan"
-  },
-  {
-   "izvor": "Ministarstvo finansija",
-   "napomena": "vecernji termin: nije pregledan, pretrage usmerene na nove dogadjaje dana (Baric, razmena zarobljenika, G20) i kupce",
-   "oblast": "ekonomija",
-   "stanje": "nije_procitan"
-  },
-  {
-   "izvor": "Fiskalni savet",
-   "napomena": "vecernji termin: nije pregledan, pretrage usmerene na nove dogadjaje dana (Baric, razmena zarobljenika, G20) i kupce",
-   "oblast": "ekonomija",
-   "stanje": "nije_procitan"
-  },
-  {
-   "izvor": "ECB",
-   "napomena": "vecernji termin: nije pregledan, pretrage usmerene na nove dogadjaje dana (Baric, razmena zarobljenika, G20) i kupce",
-   "oblast": "ekonomija",
-   "stanje": "nije_procitan"
-  },
-  {
-   "izvor": "Eurostat",
-   "napomena": "vecernji termin: nije pregledan, pretrage usmerene na nove dogadjaje dana (Baric, razmena zarobljenika, G20) i kupce",
-   "oblast": "ekonomija",
-   "stanje": "nije_procitan"
+   "stanje": "procitan"
   },
   {
    "izvor": "Fed",
-   "napomena": "vecernji termin: nije pregledan, pretrage usmerene na nove dogadjaje dana (Baric, razmena zarobljenika, G20) i kupce",
+   "napomena": "Saopstenje FOMC 9.12. (povecanje na 4-4,25%) procitano, ali je starije od 13.12. Ove nedelje nema sednicu.",
+   "oblast": "ekonomija",
+   "stanje": "procitan"
+  },
+  {
+   "izvor": "ECB",
+   "napomena": "Preko Biznis.rs i Morningstara: najava odluke 17.12. Sajt ECB nije otvaran.",
+   "oblast": "ekonomija",
+   "stanje": "procitan"
+  },
+  {
+   "izvor": "OPEC, IEA",
+   "napomena": "Preko clanaka o nafti: OPEC navodi pad saudijske proizvodnje od preko 10% u novembru; izvestaj IEA o manjem visku u 2027. je od 11.12, dakle star.",
+   "oblast": "ekonomija",
+   "stanje": "procitan"
+  },
+  {
+   "izvor": "Biznis.rs, Nova ekonomija",
+   "napomena": "Po jedan novi zapis.",
+   "oblast": "ekonomija",
+   "stanje": "procitan"
+  },
+  {
+   "izvor": "Ministarstvo finansija, Fiskalni savet, Eurostat, BLS, BEA, MMF, Svetska banka, EIA",
+   "napomena": "Pretrage nisu vratile nove objave posle 13.12, a sajtovi nisu direktno otvarani.",
    "oblast": "ekonomija",
    "stanje": "nije_procitan"
   },
   {
-   "izvor": "BLS",
-   "napomena": "vecernji termin: nije pregledan, pretrage usmerene na nove dogadjaje dana (Baric, razmena zarobljenika, G20) i kupce",
+   "izvor": "Reuters Business, Financial Times, Bloomberg Adria, eKapija",
+   "napomena": "Pretrage nisu vratile nove clanke ovih izvora, a naslovne strane nisu otvarane. Reuters je posredno procitan kroz anketu prenetu na Global Banking & Finance (9.12., stara).",
    "oblast": "ekonomija",
    "stanje": "nije_procitan"
   },
   {
-   "izvor": "BEA",
-   "napomena": "vecernji termin: nije pregledan, pretrage usmerene na nove dogadjaje dana (Baric, razmena zarobljenika, G20) i kupce",
-   "oblast": "ekonomija",
-   "stanje": "nije_procitan"
-  },
-  {
-   "izvor": "MMF",
-   "napomena": "vecernji termin: nije pregledan, pretrage usmerene na nove dogadjaje dana (Baric, razmena zarobljenika, G20) i kupce",
-   "oblast": "ekonomija",
-   "stanje": "nije_procitan"
-  },
-  {
-   "izvor": "Svetska banka",
-   "napomena": "vecernji termin: nije pregledan, pretrage usmerene na nove dogadjaje dana (Baric, razmena zarobljenika, G20) i kupce",
-   "oblast": "ekonomija",
-   "stanje": "nije_procitan"
-  },
-  {
-   "izvor": "IEA",
-   "napomena": "vecernji termin: nije pregledan, pretrage usmerene na nove dogadjaje dana (Baric, razmena zarobljenika, G20) i kupce",
-   "oblast": "ekonomija",
-   "stanje": "nije_procitan"
-  },
-  {
-   "izvor": "EIA",
-   "napomena": "vecernji termin: nije pregledan, pretrage usmerene na nove dogadjaje dana (Baric, razmena zarobljenika, G20) i kupce",
-   "oblast": "ekonomija",
-   "stanje": "nije_procitan"
-  },
-  {
-   "izvor": "OPEC",
-   "napomena": "vecernji termin: nije pregledan, pretrage usmerene na nove dogadjaje dana (Baric, razmena zarobljenika, G20) i kupce",
-   "oblast": "ekonomija",
-   "stanje": "nije_procitan"
-  },
-  {
-   "izvor": "Reuters Business",
-   "napomena": "vecernji termin: nije pregledan, pretrage usmerene na nove dogadjaje dana (Baric, razmena zarobljenika, G20) i kupce",
-   "oblast": "ekonomija",
-   "stanje": "nije_procitan"
-  },
-  {
-   "izvor": "Financial Times",
-   "napomena": "vecernji termin: nije pregledan, pretrage usmerene na nove dogadjaje dana (Baric, razmena zarobljenika, G20) i kupce",
-   "oblast": "ekonomija",
-   "stanje": "nije_procitan"
-  },
-  {
-   "izvor": "Biznis.rs",
-   "napomena": "clanak o rizicima 2027 je od 21.11, OFAC/NIS od 11.12 - stari",
-   "oblast": "ekonomija",
-   "stanje": "prazan"
-  },
-  {
-   "izvor": "Nova ekonomija",
-   "napomena": "vecernji termin: nije pregledan, pretrage usmerene na nove dogadjaje dana (Baric, razmena zarobljenika, G20) i kupce",
-   "oblast": "ekonomija",
-   "stanje": "nije_procitan"
-  },
-  {
-   "izvor": "eKapija",
-   "napomena": "vecernji termin: nije pregledan, pretrage usmerene na nove dogadjaje dana (Baric, razmena zarobljenika, G20) i kupce",
-   "oblast": "ekonomija",
-   "stanje": "nije_procitan"
-  },
-  {
-   "izvor": "Bloomberg Adria",
-   "napomena": "vecernji termin: nije pregledan, pretrage usmerene na nove dogadjaje dana (Baric, razmena zarobljenika, G20) i kupce",
-   "oblast": "ekonomija",
-   "stanje": "nije_procitan"
-  },
-  {
-   "izvor": "Fastmarkets (papir i celuloza)",
-   "napomena": "pretraga dala samo rasporede objavljivanja cena, nema novog teksta",
-   "oblast": "ekonomija",
-   "stanje": "prazan"
-  },
-  {
-   "izvor": "EUWID Pulp and Paper",
-   "napomena": "vecernji termin: nije pregledan, pretrage usmerene na nove dogadjaje dana (Baric, razmena zarobljenika, G20) i kupce",
+   "izvor": "EUWID Pulp and Paper, Fastmarkets (papir i celuloza)",
+   "napomena": "Otvaranje stranice sa vestima EUWID je odbijeno (zahtev za dozvolu je istekao). Pretrage su vratile samo starije tekstove EUWID i Fastmarketsa, bez nicega posle 13.12.",
    "oblast": "ekonomija",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "PrintWeek",
-   "napomena": "vecernji termin: nije pregledan, pretrage usmerene na nove dogadjaje dana (Baric, razmena zarobljenika, G20) i kupce",
+   "napomena": "Pretraga je vratila samo godisnji pregled u digitalnom izdanju, a on nije otvaran.",
    "oblast": "ekonomija",
    "stanje": "nije_procitan"
   },
   {
-   "izvor": "Lonely Planet",
-   "napomena": "mesecne liste su verzije za 2026",
+   "izvor": "Lonely Planet, National Geographic Travel, The Points Guy",
+   "napomena": "Pregledani mesecni vodici (mart/februar): sve su verzije za 2026, nema nove verzije za 2027; ostalo vec u poznatim.",
    "oblast": "putovanja",
    "stanje": "prazan"
-  },
-  {
-   "izvor": "Conde Nast Traveler",
-   "napomena": "vecernji termin: nije pregledan, pretrage usmerene na nove dogadjaje dana (Baric, razmena zarobljenika, G20) i kupce",
-   "oblast": "putovanja",
-   "stanje": "nije_procitan"
-  },
-  {
-   "izvor": "National Geographic Travel",
-   "napomena": "Best of the World 2027 vec u listi",
-   "oblast": "putovanja",
-   "stanje": "prazan"
-  },
-  {
-   "izvor": "BBC Travel",
-   "napomena": "vecernji termin: nije pregledan, pretrage usmerene na nove dogadjaje dana (Baric, razmena zarobljenika, G20) i kupce",
-   "oblast": "putovanja",
-   "stanje": "nije_procitan"
-  },
-  {
-   "izvor": "Guardian Travel",
-   "napomena": "vecernji termin: nije pregledan, pretrage usmerene na nove dogadjaje dana (Baric, razmena zarobljenika, G20) i kupce",
-   "oblast": "putovanja",
-   "stanje": "nije_procitan"
   },
   {
    "izvor": "Travel + Leisure",
-   "napomena": "vecernji termin: nije pregledan, pretrage usmerene na nove dogadjaje dana (Baric, razmena zarobljenika, G20) i kupce",
+   "napomena": "Procitan prikaz liste '50 Best Places to Travel in 2027' (17.11.2026, preko Luxury Travel Magazine): bez razloga vezanih za januar-mart; nije uneto.",
    "oblast": "putovanja",
-   "stanje": "nije_procitan"
+   "stanje": "prazan"
   },
   {
-   "izvor": "Atlas Obscura",
-   "napomena": "vecernji termin: nije pregledan, pretrage usmerene na nove dogadjaje dana (Baric, razmena zarobljenika, G20) i kupce",
+   "izvor": "Conde Nast Traveler, Atlas Obscura",
+   "napomena": "Pretraga nije dala nov clanak o sezoni januar-mart 2027.",
    "oblast": "putovanja",
-   "stanje": "nije_procitan"
-  },
-  {
-   "izvor": "The Points Guy",
-   "napomena": "vecernji termin: nije pregledan, pretrage usmerene na nove dogadjaje dana (Baric, razmena zarobljenika, G20) i kupce",
-   "oblast": "putovanja",
-   "stanje": "nije_procitan"
-  },
-  {
-   "izvor": "Travel Magazine",
-   "napomena": "vecernji termin: nije pregledan, pretrage usmerene na nove dogadjaje dana (Baric, razmena zarobljenika, G20) i kupce",
-   "oblast": "putovanja",
-   "stanje": "nije_procitan"
+   "stanje": "prazan"
   },
   {
    "izvor": "B92 Putovanja",
-   "napomena": "vecernji termin: nije pregledan, pretrage usmerene na nove dogadjaje dana (Baric, razmena zarobljenika, G20) i kupce",
+   "napomena": "Pregledana rubrika Zanimljivosti (stanje 13.12.): nema nicega posle 13.12; neuneti tekstovi od 11-12.12. (Vajsenze klizaliste, sankanje Big Pintenfritz, luksuzni voz, metro kod Koloseuma) nisu otvoreni.",
    "oblast": "putovanja",
-   "stanje": "nije_procitan"
+   "stanje": "prazan"
   },
   {
    "izvor": "EX-YU Aviation News",
-   "napomena": "vecernji termin: nije pregledan, pretrage usmerene na nove dogadjaje dana (Baric, razmena zarobljenika, G20) i kupce",
+   "napomena": "Pretraga nije dala nove linije iz Beograda posle poznatih zapisa.",
+   "oblast": "putovanja",
+   "stanje": "prazan"
+  },
+  {
+   "izvor": "BBC Travel, Guardian Travel, Travel Magazine, Tango Six, YUTA, MSP Srbije - putna upozorenja",
+   "napomena": "nije pregledan u ovom terminu",
    "oblast": "putovanja",
    "stanje": "nije_procitan"
   },
   {
-   "izvor": "Tango Six",
-   "napomena": "vecernji termin: nije pregledan, pretrage usmerene na nove dogadjaje dana (Baric, razmena zarobljenika, G20) i kupce",
-   "oblast": "putovanja",
-   "stanje": "nije_procitan"
+   "izvor": "Jungle Tribe, GlobeTracker, Dreamland",
+   "napomena": "Procitane liste i stranice ponuda; unete nove ponude.",
+   "oblast": "ponude",
+   "stanje": "procitan"
   },
   {
-   "izvor": "YUTA",
-   "napomena": "vecernji termin: nije pregledan, pretrage usmerene na nove dogadjaje dana (Baric, razmena zarobljenika, G20) i kupce",
-   "oblast": "putovanja",
-   "stanje": "nije_procitan"
-  },
-  {
-   "izvor": "MSP Srbije - putna upozorenja",
-   "napomena": "vecernji termin: nije pregledan, pretrage usmerene na nove dogadjaje dana (Baric, razmena zarobljenika, G20) i kupce",
-   "oblast": "putovanja",
-   "stanje": "nije_procitan"
-  },
-  {
-   "izvor": "Jungle Tribe",
-   "napomena": "PDF-ovi SIM2 (Singapur, Bali, KL, Nova godina) vec u listi; nove ponude nisu nadjene",
+   "izvor": "Odeon World Travel",
+   "napomena": "Stranica Daleke destinacije procitana: Maroko 31.3.2027 (poznato) i Kina 8.5.2027 bez cene; ostalo 'Program u pripremi'.",
    "oblast": "ponude",
    "stanje": "prazan"
   },
   {
-   "izvor": "GlobeTracker",
-   "napomena": "vecernji termin: nije pregledan, pretrage usmerene na nove dogadjaje dana (Baric, razmena zarobljenika, G20) i kupce",
+   "izvor": "Air Serbia",
+   "napomena": "Pronadjena samo praznicna akcija iz decembra 2025 (istekla); nova akcija nije nadjena.",
+   "oblast": "ponude",
+   "stanje": "prazan"
+  },
+  {
+   "izvor": "Kontiki",
+   "napomena": "Sajt odbio automatsko citanje (robots.txt nedostupan) za stranicu Daleka putovanja i turu Kineski trougao 19.03.2027.",
    "oblast": "ponude",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "Your Way",
-   "napomena": "vecernji termin: nije pregledan, pretrage usmerene na nove dogadjaje dana (Baric, razmena zarobljenika, G20) i kupce",
+   "napomena": "Otvaranje naslovne stranice nije odobreno (link nije bio iz pretrage); nije ponovljeno.",
    "oblast": "ponude",
    "stanje": "nije_procitan"
   },
   {
-   "izvor": "Kontiki",
-   "napomena": "pretraga nije vratila ponude agencije",
-   "oblast": "ponude",
-   "stanje": "prazan"
-  },
-  {
-   "izvor": "Filip Travel",
-   "napomena": "vecernji termin: nije pregledan, pretrage usmerene na nove dogadjaje dana (Baric, razmena zarobljenika, G20) i kupce",
-   "oblast": "ponude",
-   "stanje": "nije_procitan"
-  },
-  {
-   "izvor": "Odeon World Travel",
-   "napomena": "vecernji termin: nije pregledan, pretrage usmerene na nove dogadjaje dana (Baric, razmena zarobljenika, G20) i kupce",
-   "oblast": "ponude",
-   "stanje": "nije_procitan"
-  },
-  {
-   "izvor": "Fantast",
-   "napomena": "vecernji termin: nije pregledan, pretrage usmerene na nove dogadjaje dana (Baric, razmena zarobljenika, G20) i kupce",
-   "oblast": "ponude",
-   "stanje": "nije_procitan"
-  },
-  {
-   "izvor": "Travelland",
-   "napomena": "vecernji termin: nije pregledan, pretrage usmerene na nove dogadjaje dana (Baric, razmena zarobljenika, G20) i kupce",
-   "oblast": "ponude",
-   "stanje": "nije_procitan"
-  },
-  {
-   "izvor": "Big Blue",
-   "napomena": "vecernji termin: nije pregledan, pretrage usmerene na nove dogadjaje dana (Baric, razmena zarobljenika, G20) i kupce",
-   "oblast": "ponude",
-   "stanje": "nije_procitan"
-  },
-  {
-   "izvor": "Argus Tours",
-   "napomena": "vecernji termin: nije pregledan, pretrage usmerene na nove dogadjaje dana (Baric, razmena zarobljenika, G20) i kupce",
-   "oblast": "ponude",
-   "stanje": "nije_procitan"
-  },
-  {
-   "izvor": "Ponte Travel",
-   "napomena": "vecernji termin: nije pregledan, pretrage usmerene na nove dogadjaje dana (Baric, razmena zarobljenika, G20) i kupce",
-   "oblast": "ponude",
-   "stanje": "nije_procitan"
-  },
-  {
-   "izvor": "Robinson Adventure Team",
-   "napomena": "vecernji termin: nije pregledan, pretrage usmerene na nove dogadjaje dana (Baric, razmena zarobljenika, G20) i kupce",
-   "oblast": "ponude",
-   "stanje": "nije_procitan"
-  },
-  {
-   "izvor": "1A Travel",
-   "napomena": "vecernji termin: nije pregledan, pretrage usmerene na nove dogadjaje dana (Baric, razmena zarobljenika, G20) i kupce",
-   "oblast": "ponude",
-   "stanje": "nije_procitan"
-  },
-  {
-   "izvor": "Viva Travel",
-   "napomena": "vecernji termin: nije pregledan, pretrage usmerene na nove dogadjaje dana (Baric, razmena zarobljenika, G20) i kupce",
-   "oblast": "ponude",
-   "stanje": "nije_procitan"
-  },
-  {
-   "izvor": "Dreamland",
-   "napomena": "pretraga dala samo stare cenovnike (2024-2026)",
-   "oblast": "ponude",
-   "stanje": "prazan"
-  },
-  {
-   "izvor": "Manga Trip",
-   "napomena": "vecernji termin: nije pregledan, pretrage usmerene na nove dogadjaje dana (Baric, razmena zarobljenika, G20) i kupce",
-   "oblast": "ponude",
-   "stanje": "nije_procitan"
-  },
-  {
-   "izvor": "Air Serbia",
-   "napomena": "vecernji termin: nije pregledan, pretrage usmerene na nove dogadjaje dana (Baric, razmena zarobljenika, G20) i kupce",
-   "oblast": "ponude",
-   "stanje": "nije_procitan"
-  },
-  {
-   "izvor": "Turkish Airlines",
-   "napomena": "vecernji termin: nije pregledan, pretrage usmerene na nove dogadjaje dana (Baric, razmena zarobljenika, G20) i kupce",
-   "oblast": "ponude",
-   "stanje": "nije_procitan"
-  },
-  {
-   "izvor": "Qatar Airways",
-   "napomena": "vecernji termin: nije pregledan, pretrage usmerene na nove dogadjaje dana (Baric, razmena zarobljenika, G20) i kupce",
-   "oblast": "ponude",
-   "stanje": "nije_procitan"
-  },
-  {
-   "izvor": "Emirates",
-   "napomena": "vecernji termin: nije pregledan, pretrage usmerene na nove dogadjaje dana (Baric, razmena zarobljenika, G20) i kupce",
-   "oblast": "ponude",
-   "stanje": "nije_procitan"
-  },
-  {
-   "izvor": "flydubai",
-   "napomena": "vecernji termin: nije pregledan, pretrage usmerene na nove dogadjaje dana (Baric, razmena zarobljenika, G20) i kupce",
-   "oblast": "ponude",
-   "stanje": "nije_procitan"
-  },
-  {
-   "izvor": "Etihad",
-   "napomena": "vecernji termin: nije pregledan, pretrage usmerene na nove dogadjaje dana (Baric, razmena zarobljenika, G20) i kupce",
-   "oblast": "ponude",
-   "stanje": "nije_procitan"
-  },
-  {
-   "izvor": "Wizz Air",
-   "napomena": "vecernji termin: nije pregledan, pretrage usmerene na nove dogadjaje dana (Baric, razmena zarobljenika, G20) i kupce",
+   "izvor": "Filip Travel, Fantast, Travelland, Big Blue, Argus Tours, Ponte Travel, Robinson Adventure Team, 1A Travel, Viva Travel, Manga Trip, Turkish Airlines, Qatar Airways, Emirates, flydubai, Etihad, Wizz Air",
+   "napomena": "nije pregledan u ovom terminu",
    "oblast": "ponude",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "Harvard Business Review",
-   "napomena": "pretraga nije vratila nove clanke sa hbr.org",
+   "napomena": "Pregledan hbr.org/the-latest; unesena 2 clanka (11. i 14.12.), clanci delimicno iza paywalla.",
    "oblast": "razvoj",
-   "stanje": "prazan"
-  },
-  {
-   "izvor": "McKinsey Insights",
-   "napomena": "vecernji termin: nije pregledan, pretrage usmerene na nove dogadjaje dana (Baric, razmena zarobljenika, G20) i kupce",
-   "oblast": "razvoj",
-   "stanje": "nije_procitan"
-  },
-  {
-   "izvor": "MIT Sloan Management Review",
-   "napomena": "vecernji termin: nije pregledan, pretrage usmerene na nove dogadjaje dana (Baric, razmena zarobljenika, G20) i kupce",
-   "oblast": "razvoj",
-   "stanje": "nije_procitan"
+   "stanje": "procitan"
   },
   {
    "izvor": "Knowledge at Wharton",
-   "napomena": "vecernji termin: nije pregledan, pretrage usmerene na nove dogadjaje dana (Baric, razmena zarobljenika, G20) i kupce",
-   "oblast": "razvoj",
-   "stanje": "nije_procitan"
-  },
-  {
-   "izvor": "Stanford GSB Insights",
-   "napomena": "vecernji termin: nije pregledan, pretrage usmerene na nove dogadjaje dana (Baric, razmena zarobljenika, G20) i kupce",
-   "oblast": "razvoj",
-   "stanje": "nije_procitan"
-  },
-  {
-   "izvor": "Behavioral Scientist",
-   "napomena": "vecernji termin: nije pregledan, pretrage usmerene na nove dogadjaje dana (Baric, razmena zarobljenika, G20) i kupce",
-   "oblast": "razvoj",
-   "stanje": "nije_procitan"
-  },
-  {
-   "izvor": "Greater Good",
-   "napomena": "vecernji termin: nije pregledan, pretrage usmerene na nove dogadjaje dana (Baric, razmena zarobljenika, G20) i kupce",
-   "oblast": "razvoj",
-   "stanje": "nije_procitan"
-  },
-  {
-   "izvor": "Farnam Street",
-   "napomena": "poslednji broj 13.12. vec u listi",
+   "napomena": "Lista clanaka: najnovije 8.12. (vec poznato ili van teme); nista novo posle 13.12.",
    "oblast": "razvoj",
    "stanje": "prazan"
   },
   {
-   "izvor": "James Clear",
-   "napomena": "vecernji termin: nije pregledan, pretrage usmerene na nove dogadjaje dana (Baric, razmena zarobljenika, G20) i kupce",
+   "izvor": "McKinsey Insights, MIT Sloan Management Review, Farnam Street, James Clear, Cal Newport, Psyche",
+   "napomena": "Nisu pregledani u ovom krugu - pretrage nisu dale listinge sa datumima, a broj pretraga je ogranicen.",
    "oblast": "razvoj",
    "stanje": "nije_procitan"
   },
   {
-   "izvor": "Cal Newport",
-   "napomena": "vecernji termin: nije pregledan, pretrage usmerene na nove dogadjaje dana (Baric, razmena zarobljenika, G20) i kupce",
+   "izvor": "Stanford GSB Insights, Greater Good, Behavioral Scientist",
+   "napomena": "Dostupni listinzi/RSS bili su zastarele kesirane kopije (GSB jan. 2026, Greater Good sept. 2026, Behavioral Scientist skracen feed), pa nove objave nije bilo moguce proveriti.",
    "oblast": "razvoj",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "Big Think",
-   "napomena": "vecernji termin: nije pregledan, pretrage usmerene na nove dogadjaje dana (Baric, razmena zarobljenika, G20) i kupce",
+   "napomena": "Listing leadership pregledan (bez datuma); dva kandidat clanka ('Writing forces your brain to discover what you really think', 'No one cares about your framework') alat nije dozvolio da se otvore (bez odobrenja).",
    "oblast": "razvoj",
    "stanje": "nije_procitan"
   },
   {
-   "izvor": "Psyche",
-   "napomena": "vecernji termin: nije pregledan, pretrage usmerene na nove dogadjaje dana (Baric, razmena zarobljenika, G20) i kupce",
+   "izvor": "Coaching for Leaders, Negotiate Anything (podkast)",
+   "napomena": "Unete epizode 813 (14.12.) i Druckenmiller (7.12.).",
    "oblast": "razvoj",
-   "stanje": "nije_procitan"
+   "stanje": "procitan"
   },
   {
-   "izvor": "Harvard Program on Negotiation",
-   "napomena": "najnoviji na listi (MESO, 9.12) je ponovljena objava teksta iz 2010 (datum 8.4.2026), nije unet",
-   "oblast": "komunikacija",
+   "izvor": "Huberman Lab, The Tim Ferriss Show",
+   "napomena": "Liste epizoda pregledane; sve epizode iz poslednjih 30 dana su vec poznate.",
+   "oblast": "razvoj",
    "stanje": "prazan"
   },
   {
-   "izvor": "Black Swan Group",
-   "napomena": "vecernji termin: nije pregledan, pretrage usmerene na nove dogadjaje dana (Baric, razmena zarobljenika, G20) i kupce",
-   "oblast": "komunikacija",
+   "izvor": "The Diary of a CEO",
+   "napomena": "Jedina nova epizoda (Shroud of Turin, Jeremiah Johnston) van teme; ostalo poznato.",
+   "oblast": "razvoj",
+   "stanje": "prazan"
+  },
+  {
+   "izvor": "HBR IdeaCast",
+   "napomena": "Apple lista epizoda bila je zastarela kopija (15.11.); nove epizode posle 10.12. nisu mogle da se provere.",
+   "oblast": "razvoj",
    "stanje": "nije_procitan"
   },
   {
+   "izvor": "Harvard Business Review",
+   "napomena": "Uneta 2 clanka (feedback zaposlenih i AI; forensic referencing).",
+   "oblast": "komunikacija",
+   "stanje": "procitan"
+  },
+  {
+   "izvor": "Harvard Program on Negotiation",
+   "napomena": "Decembarski blog listing pregledan; otvorena 2 clanka, ali su to ponovo objavljeni tekstovi sa datumima avg/sep 2026 - nista novo za unos.",
+   "oblast": "komunikacija",
+   "stanje": "procitan"
+  },
+  {
    "izvor": "Kellogg Insight",
-   "napomena": "strana teme Leadership: najnovije iz jula 2025",
+   "napomena": "Decembarski clanci su vec poznati ili van teme (kredit, kablovska TV, gerrymandering).",
    "oblast": "komunikacija",
    "stanje": "prazan"
   },
   {
    "izvor": "Think Fast Talk Smart (Stanford)",
-   "napomena": "pretraga nije vratila epizodu noviju od 349 (vec u listi)",
+   "napomena": "Najnovija epizoda 349 (14.12.) vec poznata.",
    "oblast": "komunikacija",
    "stanje": "prazan"
-  },
-  {
-   "izvor": "Center for Creative Leadership",
-   "napomena": "vecernji termin: nije pregledan, pretrage usmerene na nove dogadjaje dana (Baric, razmena zarobljenika, G20) i kupce",
-   "oblast": "komunikacija",
-   "stanje": "nije_procitan"
-  },
-  {
-   "izvor": "Gallup Workplace",
-   "napomena": "vecernji termin: nije pregledan, pretrage usmerene na nove dogadjaje dana (Baric, razmena zarobljenika, G20) i kupce",
-   "oblast": "komunikacija",
-   "stanje": "nije_procitan"
   },
   {
    "izvor": "First Round Review",
-   "napomena": "vecernji termin: nije pregledan, pretrage usmerene na nove dogadjaje dana (Baric, razmena zarobljenika, G20) i kupce",
+   "napomena": "Najnoviji tekst (decembar) vec poznat.",
    "oblast": "komunikacija",
-   "stanje": "nije_procitan"
+   "stanje": "prazan"
   },
   {
    "izvor": "Radical Candor",
-   "napomena": "vecernji termin: nije pregledan, pretrage usmerene na nove dogadjaje dana (Baric, razmena zarobljenika, G20) i kupce",
+   "napomena": "Otvoren 'A Radical Candor Year-End Reflection for Leaders' - objavljen 19.12.2025, prestar; nista novo.",
    "oblast": "komunikacija",
-   "stanje": "nije_procitan"
-  },
-  {
-   "izvor": "Admired Leadership",
-   "napomena": "arhiva: svi tekstovi 11-15.12. vec u listi",
-   "oblast": "komunikacija",
-   "stanje": "prazan"
-  },
-  {
-   "izvor": "Duarte",
-   "napomena": "vecernji termin: nije pregledan, pretrage usmerene na nove dogadjaje dana (Baric, razmena zarobljenika, G20) i kupce",
-   "oblast": "komunikacija",
-   "stanje": "nije_procitan"
-  },
-  {
-   "izvor": "Six Minutes",
-   "napomena": "vecernji termin: nije pregledan, pretrage usmerene na nove dogadjaje dana (Baric, razmena zarobljenika, G20) i kupce",
-   "oblast": "komunikacija",
-   "stanje": "nije_procitan"
+   "stanje": "procitan"
   },
   {
    "izvor": "Toastmasters Magazine",
-   "napomena": "vecernji termin: nije pregledan, pretrage usmerene na nove dogadjaje dana (Baric, razmena zarobljenika, G20) i kupce",
+   "napomena": "Decembarski broj tematski o hrani; procitan 'Bite-Sized Table Topics' (samo lista pitanja), nije unet kao usputan.",
+   "oblast": "komunikacija",
+   "stanje": "procitan"
+  },
+  {
+   "izvor": "Gallup Workplace",
+   "napomena": "Nadjen nov clanak 'Employer Cuts, More Than Job Market, Shape Layoff Concerns' (objavljen ~16.12.), ali alat nije dozvolio otvaranje (bez odobrenja).",
    "oblast": "komunikacija",
    "stanje": "nije_procitan"
   },
   {
-   "izvor": "Quartz, ThePage, Political.org, USA Today (Yahoo), Just The News, SCMP",
-   "napomena": "van registra; razmena zarobljenika i zavrsni dan G20",
-   "oblast": "svet",
+   "izvor": "Black Swan Group, Center for Creative Leadership, Admired Leadership, Duarte, Six Minutes",
+   "napomena": "Nisu pregledani u ovom krugu - pretraga za Black Swan nije dala listing, ostali nisu stigli u okvir od 3-5 pretraga.",
+   "oblast": "komunikacija",
+   "stanje": "nije_procitan"
+  },
+  {
+   "izvor": "WorkLife (TED)",
+   "napomena": "Uneta epizoda od 15.12. (Joe Hudson).",
+   "oblast": "komunikacija",
    "stanje": "procitan"
   },
   {
-   "izvor": "The Boston Report, NewsNation",
-   "napomena": "van registra; Rezaijevo naredjenje vec u listi (v319fb27d82); NewsNation se nije otvorio",
-   "oblast": "svet",
-   "stanje": "prazan"
+   "izvor": "Global Leadership Podcast",
+   "napomena": "Apple lista epizoda bila je zastarela kopija (20.11.); nove epizode posle Ep 228 nisu mogle da se provere.",
+   "oblast": "komunikacija",
+   "stanje": "nije_procitan"
   },
   {
-   "izvor": "Republika, Nedeljnik",
-   "napomena": "van registra; Republika u dopuni zapisa o istrazi, Nedeljnik (12.12, bez vremena) nije unet",
+   "izvor": "Pravo u centar, JuGmedia (van registra)",
+   "napomena": "Saopstenje Agencije za sprecavanje korupcije o zabrani da stranke dele pomoc vidjeno samo kao izvod na naslovi.net; original nije otvoren, pa nije uneto.",
    "oblast": "srbija",
-   "stanje": "procitan"
-  },
-  {
-   "izvor": "Trading Economics",
-   "napomena": "van registra; Brent 15.12.",
-   "oblast": "ekonomija",
-   "stanje": "procitan"
+   "stanje": "nije_procitan"
   }
  ],
  "rezime": "",
  "tumacenja": [],
- "ukupno": 888
+ "ukupno": 926
 }
