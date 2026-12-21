@@ -31,16 +31,16 @@
   ]
  },
  "nove_po_oblasti": {
-  "ekonomija": 2,
-  "geopolitika": 1,
-  "komunikacija": 1,
-  "ponude": 3,
-  "putovanja": 1,
-  "razvoj": 2,
-  "srbija": 2,
-  "svet": 3
+  "ekonomija": 0,
+  "geopolitika": 0,
+  "komunikacija": 0,
+  "ponude": 0,
+  "putovanja": 0,
+  "razvoj": 0,
+  "srbija": 1,
+  "svet": 0
  },
- "osvezeno": "2026-12-21T08:30:00+01:00",
+ "osvezeno": "2026-12-21T18:00:00+01:00",
  "po_oblasti": {
   "ekonomija": 197,
   "geopolitika": 128,
@@ -48,7 +48,7 @@
   "ponude": 86,
   "putovanja": 84,
   "razvoj": 118,
-  "srbija": 203,
+  "srbija": 204,
   "svet": 219
  },
  "pocetak": "2026-11-27T15:00:00+01:00",
@@ -92,277 +92,181 @@
  ],
  "pokrivenost": [
   {
-   "izvor": "Tanjug",
-   "napomena": "Cupic - konsultacije (dopuna)",
+   "izvor": "Mondo, Alo (van registra; Blic preko njih)",
+   "napomena": "mandatar - pad amandmana",
    "oblast": "srbija",
    "stanje": "procitan"
   },
   {
-   "izvor": "Telegraf",
-   "napomena": "Baric/Rumunija; Cupic",
+   "izvor": "Informer, Kurir, N1",
+   "napomena": "mandatar - amandman",
    "oblast": "srbija",
    "stanje": "procitan"
   },
   {
-   "izvor": "Nova",
-   "napomena": "Cupic (FoNet); tekst Nove o mandataru od 18.12. stariji od 3 dana",
+   "izvor": "B92, Euronews Srbija",
+   "napomena": "Cupic - konsultacije (B92 preko Tanjuga)",
    "oblast": "srbija",
    "stanje": "procitan"
   },
   {
-   "izvor": "B92",
-   "napomena": "Baric/Rumunija i blog 21.12.",
-   "oblast": "srbija",
-   "stanje": "procitan"
-  },
-  {
-   "izvor": "Vecernje novosti",
-   "napomena": "Causic o steti u Baricu",
-   "oblast": "srbija",
-   "stanje": "procitan"
-  },
-  {
-   "izvor": "Happy",
-   "napomena": "Cupic - vec u pokrivanju, bez novog teksta",
+   "izvor": "Beta",
+   "napomena": "preko 021.rs (mandatar) i N1 bloga (Baric)",
    "oblast": "srbija",
    "stanje": "procitan"
   },
   {
    "izvor": "021.rs",
-   "napomena": "tekst o modelu izbora mandatara od 16.12, stariji od 3 dana - nije unet",
+   "napomena": "Beta - mandatar",
+   "oblast": "srbija",
+   "stanje": "procitan"
+  },
+  {
+   "izvor": "Espreso, Glas javnosti, SNM (van registra)",
+   "napomena": "Cupic najava; Espreso i budzet (ekonomija)",
+   "oblast": "srbija",
+   "stanje": "procitan"
+  },
+  {
+   "izvor": "Vreme, Nova",
+   "napomena": "tekstovi o mandataru od 18.12, stariji od 3 dana - nisu uneti kao nove",
    "oblast": "srbija",
    "stanje": "procitan"
   },
   {
    "izvor": "Danas",
-   "napomena": "nadjen samo stariji tekst (12.12.) o Baricu; danasnji tekst o Rumuniji/Cupicu nije nadjen",
-   "oblast": "srbija",
-   "stanje": "procitan"
-  },
-  {
-   "izvor": "Blic, RTS",
-   "napomena": "videni samo isecci na naslovi.net (Cupic), clanci nisu otvoreni",
-   "oblast": "srbija",
-   "stanje": "nije_procitan"
-  },
-  {
-   "izvor": "NIN",
-   "napomena": "vest o 16 zrtava vidjena samo kao isecak na naslovi.net",
-   "oblast": "srbija",
-   "stanje": "nije_procitan"
-  },
-  {
-   "izvor": "N1",
-   "napomena": "nadjen tekst RTS-a o firmama u Baricu (unet u ekonomiju); politicki tekst N1 od danas nije nadjen",
+   "napomena": "pretraga je vratila samo tekst od 30.06. o NIS-u",
    "oblast": "srbija",
    "stanje": "prazan"
   },
   {
-   "izvor": "Republika, Srbija Danas, Espreso, Glas javnosti, 24sedam, Direktno (van registra)",
-   "napomena": "Baric/Rumunija, Baric stanje, Cupic, mandatar (Direktno 15.12. stariji)",
+   "izvor": "Blic",
+   "napomena": "prenet preko Ala i Monda; sajt Blica nije otvaran",
    "oblast": "srbija",
-   "stanje": "procitan"
+   "stanje": "nije_procitan"
   },
   {
-   "izvor": "Informer, Kurir, Alo, Politika, Euronews Srbija, Prva, TV Pink, Beta, FoNet (sajt), Radar, Vreme, NIN, BIRN, KRIK, CINS, Insajder, Istinomer, BBC na srpskom, Radio Slobodna Evropa",
-   "napomena": "pretrage nisu vratile njihove danasnje tekstove o glavnim temama; RSE tekst o Rumuniji od 17.12. procitan kao pozadina, nije unet",
+   "izvor": "RTS, Tanjug (sajt), FoNet, Radar, Politika, Vecernje novosti, NIN, BIRN / Balkan Insight, KRIK, CINS, Insajder, BBC na srpskom, Radio Slobodna Evropa, Istinomer, TV Pink, Prva, Happy, Telegraf",
+   "napomena": "vecernji termin: pretrage nisu vratile njihove danasnje tekstove o glavnim temama, nisu posebno trazeni",
    "oblast": "srbija",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "Vlada Srbije, Predsednik Republike, Narodna skupstina, RIK",
-   "napomena": "saopstenje Skupstine o konsultacijama procitano preko medija; sajtovi nisu otvarani",
+   "napomena": "sajtovi nisu otvarani; Skupstina preko medija",
    "oblast": "srbija",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "Al Jazeera English",
-   "napomena": "live blog 21.12. i tekst o Libanu",
-   "oblast": "svet",
-   "stanje": "procitan"
-  },
-  {
-   "izvor": "AFP (preko Citizen Digital)",
    "napomena": "Ormuz",
    "oblast": "svet",
    "stanje": "procitan"
   },
   {
-   "izvor": "Gulf News, The National, Ukrinform, Kyiv Independent (van registra)",
-   "napomena": "Ormuz, Liban, Krimski most",
+   "izvor": "Anadolu (A News), ABC News, ABC News Australia (AFP) (van registra)",
+   "napomena": "Ormuz, Krimski most",
    "oblast": "svet",
    "stanje": "procitan"
   },
   {
-   "izvor": "TASS",
-   "napomena": "procitani tekstovi od 14-16.12. (Iran, Zelenski, Nebenzja) stariji od 3 dana",
-   "oblast": "svet",
-   "stanje": "prazan"
-  },
-  {
-   "izvor": "The Standard (Hong Kong)",
-   "napomena": "jutarnji pregled; nista nije uneto posebno",
+   "izvor": "AFP",
+   "napomena": "preko ABC Australia",
    "oblast": "svet",
    "stanje": "procitan"
   },
   {
-   "izvor": "NBC News",
-   "napomena": "sajt odbija automatsko citanje (robots)",
+   "izvor": "Reuters, AP, BBC News, Deutsche Welle, France 24, The Guardian, Wall Street Journal, Fox News, Politico Europe, Euronews, Xinhua, TASS",
+   "napomena": "vecernji termin: nisu posebno pretrazivani",
    "oblast": "svet",
    "stanje": "nije_procitan"
   },
   {
-   "izvor": "RTE",
-   "napomena": "greska pri otvaranju",
-   "oblast": "svet",
-   "stanje": "nije_procitan"
-  },
-  {
-   "izvor": "Reuters, AP, BBC News, Deutsche Welle, France 24, The Guardian, Wall Street Journal, Fox News, Politico Europe, Euronews, Xinhua",
-   "napomena": "nisu otvarani u ovom terminu; agencijske vesti AFP/Reuters procitane preko drugih sajtova",
-   "oblast": "svet",
-   "stanje": "nije_procitan"
-  },
-  {
-   "izvor": "ISW (preko Critical Threats)",
-   "napomena": "procena za 20.12.",
-   "oblast": "geopolitika",
-   "stanje": "procitan"
-  },
-  {
-   "izvor": "GlobalSecurity (van registra)",
-   "napomena": "strana sa dnevnim izvestajem o Iranu vratila samo staru verziju (1.10.)",
+   "izvor": "War on the Rocks, CSIS",
+   "napomena": "nadjeni tekstovi od 04.12. (iza placanja) i 20.04. - stariji, nisu uneti",
    "oblast": "geopolitika",
    "stanje": "prazan"
   },
   {
-   "izvor": "Chatham House, CSIS, ECFR, Carnegie Endowment, IISS, Security Council Report, Foreign Affairs, Foreign Policy, War on the Rocks, Responsible Statecraft, The Diplomat, European Western Balkans, Al Jazeera Balkans",
-   "napomena": "nisu otvarani u ovom terminu (ograniceno vreme); pretraga 'geopolitics analysis' vratila samo blogove",
+   "izvor": "ISW, Chatham House, ECFR, Carnegie Endowment, IISS, Security Council Report, Foreign Affairs, Foreign Policy, Responsible Statecraft, The Diplomat, European Western Balkans, Al Jazeera Balkans",
+   "napomena": "vecernji termin: nisu posebno pretrazivani",
    "oblast": "geopolitika",
    "stanje": "nije_procitan"
+  },
+  {
+   "izvor": "Espreso (van registra)",
+   "napomena": "privremeno finansiranje - dopuna",
+   "oblast": "ekonomija",
+   "stanje": "procitan"
+  },
+  {
+   "izvor": "EUWID Pulp and Paper, Sappi, PrintCAN (papir)",
+   "napomena": "pretraga papira vratila samo vec unete najave poskupljenja (Sappi, Burgo)",
+   "oblast": "ekonomija",
+   "stanje": "prazan"
   },
   {
    "izvor": "NBS",
-   "napomena": "kursna lista br. 243 (kupovni i prodajni); srednji kurs evra preko Euronews/Alo",
-   "oblast": "ekonomija",
-   "stanje": "procitan"
-  },
-  {
-   "izvor": "The Nation (Tajland)",
-   "napomena": "Brent 21.12.",
-   "oblast": "ekonomija",
-   "stanje": "procitan"
-  },
-  {
-   "izvor": "N1 (RTS)",
-   "napomena": "firme u Baricu",
-   "oblast": "ekonomija",
-   "stanje": "procitan"
-  },
-  {
-   "izvor": "kursneliste.rs",
-   "napomena": "prikazivao staru listu br. 242",
+   "napomena": "kursna lista br. 243 za 21.12. vec uneta ujutru; nova lista nije formirana",
    "oblast": "ekonomija",
    "stanje": "prazan"
   },
   {
-   "izvor": "Fastmarkets, EUWID Pulp and Paper, PrintWeek",
-   "napomena": "pretraga cena papira i celuloze nije vratila nista novo od 18.12.",
-   "oblast": "ekonomija",
-   "stanje": "prazan"
-  },
-  {
-   "izvor": "RZS, Ministarstvo finansija, Fiskalni savet, ECB, Eurostat, Fed, BLS, BEA, MMF, Svetska banka, IEA, EIA, OPEC, Reuters Business, Financial Times, Biznis.rs, Nova ekonomija, eKapija, Bloomberg Adria",
-   "napomena": "nisu otvarani u ovom terminu; pokazatelji preneti",
+   "izvor": "RZS, Ministarstvo finansija, Fiskalni savet, ECB, Eurostat, Fed, BLS, BEA, MMF, Svetska banka, IEA, EIA, OPEC, Reuters Business, Financial Times, Biznis.rs, Nova ekonomija, eKapija, Bloomberg Adria, Fastmarkets (papir i celuloza), PrintWeek",
+   "napomena": "vecernji termin: nisu posebno pretrazivani",
    "oblast": "ekonomija",
    "stanje": "nije_procitan"
   },
   {
-   "izvor": "Passports and Grub (van registra)",
-   "napomena": "topla mesta za januar",
+   "izvor": "Lonely Planet, Audley Travel (van registra)",
+   "napomena": "Lonely Planet za februar vec u listi; Audley bez datuma objave za 2027 - nije uneto",
    "oblast": "putovanja",
-   "stanje": "procitan"
+   "stanje": "prazan"
   },
   {
-   "izvor": "WeRoad (van registra)",
-   "napomena": "februar 2027 - procitano, nije uneto (uopsten pregled)",
-   "oblast": "putovanja",
-   "stanje": "procitan"
-  },
-  {
-   "izvor": "Lonely Planet, Conde Nast Traveler, National Geographic Travel, BBC Travel, Guardian Travel, Travel + Leisure, Atlas Obscura, The Points Guy, Travel Magazine, B92 Putovanja, EX-YU Aviation News, Tango Six, YUTA, MSP Srbije - putna upozorenja",
-   "napomena": "pretrage 'where to go February 2027' i 'gde putovati' nisu vratile njihove tekstove; nisu otvarani",
+   "izvor": "Conde Nast Traveler, National Geographic Travel, BBC Travel, Guardian Travel, Travel + Leisure, Atlas Obscura, The Points Guy, Travel Magazine, B92 Putovanja, EX-YU Aviation News, Tango Six, YUTA, MSP Srbije - putna upozorenja",
+   "napomena": "vecernji termin: nisu posebno pretrazivani",
    "oblast": "putovanja",
    "stanje": "nije_procitan"
   },
   {
-   "izvor": "Manga Trip",
-   "napomena": "Tajland 22.01.",
-   "oblast": "ponude",
-   "stanje": "procitan"
-  },
-  {
-   "izvor": "Jungle Tribe",
-   "napomena": "zbirna strana destinacija, procitan prvi deo (januarski polasci)",
-   "oblast": "ponude",
-   "stanje": "procitan"
-  },
-  {
-   "izvor": "Sole Azur (van registra)",
-   "napomena": "strana kategorija bez konkretnih ponuda",
+   "izvor": "Telegraf, Kurir, N1 (oglasni tekstovi agencija)",
+   "napomena": "pretraga vratila stare ili sponzorisane tekstove; nista nije otvoreno ni uneto",
    "oblast": "ponude",
    "stanje": "prazan"
   },
   {
-   "izvor": "GlobeTracker, Your Way, Kontiki, Filip Travel, Odeon World Travel, Fantast, Travelland, Big Blue, Argus Tours, Ponte Travel, Robinson Adventure Team, 1A Travel, Viva Travel, Dreamland, Air Serbia, Turkish Airlines, Qatar Airways, Emirates, flydubai, Etihad, Wizz Air",
-   "napomena": "nisu otvarani u ovom terminu",
+   "izvor": "Jungle Tribe, GlobeTracker, Your Way, Kontiki, Filip Travel, Odeon World Travel, Fantast, Travelland, Big Blue, Argus Tours, Ponte Travel, Robinson Adventure Team, 1A Travel, Viva Travel, Dreamland, Manga Trip, Air Serbia, Turkish Airlines, Qatar Airways, Emirates, flydubai, Etihad, Wizz Air",
+   "napomena": "vecernji termin: sajtovi agencija i prevoznika nisu otvarani; ponude iz jutros ostaju",
    "oblast": "ponude",
    "stanje": "nije_procitan"
-  },
-  {
-   "izvor": "The Diary of a CEO (podkast)",
-   "napomena": "epizoda sa Joe Hudsonom (17.12.) uneta; epizoda sa Cembalestom (3.12.) procitana, nije uneta (ekonomska tema)",
-   "oblast": "razvoj",
-   "stanje": "procitan"
   },
   {
    "izvor": "Harvard Business Review",
-   "napomena": "pregled godine 9.12. (placeni sadrzaj, samo uvod)",
+   "napomena": "pretraga nije vratila nov clanak",
    "oblast": "razvoj",
    "stanje": "prazan"
   },
   {
-   "izvor": "Leading Blog, EconTalk, Coaching for Leaders (van registra)",
-   "napomena": "izvori za predlog knjige",
-   "oblast": "razvoj",
-   "stanje": "procitan"
-  },
-  {
    "izvor": "McKinsey Insights, MIT Sloan Management Review, Knowledge at Wharton, Stanford GSB Insights, Behavioral Scientist, Greater Good, Farnam Street, James Clear, Cal Newport, Big Think, Psyche",
-   "napomena": "nisu otvarani u ovom terminu",
+   "napomena": "vecernji termin: nisu posebno pretrazivani",
    "oblast": "razvoj",
    "stanje": "nije_procitan"
   },
   {
-   "izvor": "Huthwaite (van registra)",
-   "napomena": "lista najboljih epizoda 2026 bez datuma epizoda - nije uneto",
+   "izvor": "Harvard Program on Negotiation",
+   "napomena": "pretraga vratila samo strane sa oznakama, bez novog datiranog clanka",
    "oblast": "komunikacija",
    "stanje": "prazan"
   },
   {
-   "izvor": "PBS (Connections)",
-   "napomena": "razgovor sa Ronom Fridmanom - izvor za predlog knjige",
-   "oblast": "komunikacija",
-   "stanje": "procitan"
-  },
-  {
-   "izvor": "Harvard Program on Negotiation, Black Swan Group, Kellogg Insight, Think Fast Talk Smart (Stanford), Center for Creative Leadership, Gallup Workplace, First Round Review, Radical Candor, Admired Leadership, Duarte, Six Minutes, Toastmasters Magazine",
-   "napomena": "nisu otvarani u ovom terminu",
+   "izvor": "Black Swan Group, Kellogg Insight, Think Fast Talk Smart (Stanford), Center for Creative Leadership, Gallup Workplace, First Round Review, Radical Candor, Admired Leadership, Duarte, Six Minutes, Toastmasters Magazine",
+   "napomena": "vecernji termin: nisu posebno pretrazivani",
    "oblast": "komunikacija",
    "stanje": "nije_procitan"
   }
  ],
  "rezime": "",
  "tumacenja": [],
- "ukupno": 1139
+ "ukupno": 1140
 }
