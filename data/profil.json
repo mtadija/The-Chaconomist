@@ -1,5 +1,5 @@
 {
- "izracunato": "2026-12-22T08:30:00+01:00",
+ "izracunato": "2026-12-22T18:00:00+01:00",
  "prag_izvora": 30,
  "izvori_merenje": {
   "021.rs": {
@@ -79,6 +79,46 @@
    },
    "ton_SNS": {
     "kritican": 1,
+    "ne_odnosi_se": 1
+   }
+  },
+  "021.rs (FoNet)": {
+   "citira": {
+    "srbija:SL": 1
+   },
+   "komentar": 0,
+   "n": 1,
+   "naslov_jaci": 0,
+   "oblasti": {
+    "srbija": 1
+   },
+   "osnov": {
+    "anoniman": 1
+   },
+   "ton_SL": {
+    "neutralan": 1
+   },
+   "ton_SNS": {
+    "ne_odnosi_se": 1
+   }
+  },
+  "021.rs (Insajder)": {
+   "citira": {
+    "srbija:strucnjaci": 1
+   },
+   "komentar": 1,
+   "n": 1,
+   "naslov_jaci": 0,
+   "oblasti": {
+    "srbija": 1
+   },
+   "osnov": {
+    "imenovan": 1
+   },
+   "ton_SL": {
+    "neutralan": 1
+   },
+   "ton_SNS": {
     "ne_odnosi_se": 1
    }
   },
@@ -1748,6 +1788,21 @@
     "anoniman": 1
    }
   },
+  "BBC News (preko Symplexia)": {
+   "citira": {
+    "svet:Rusija": 1,
+    "svet:Ukrajina": 1
+   },
+   "komentar": 0,
+   "n": 1,
+   "naslov_jaci": 0,
+   "oblasti": {
+    "svet": 1
+   },
+   "osnov": {
+    "imenovan": 1
+   }
+  },
   "BBC News (preko Yahoo News)": {
    "citira": {
     "svet:Ukrajina": 1,
@@ -2642,6 +2697,21 @@
    },
    "ton_SNS": {
     "ne_odnosi_se": 2
+   }
+  },
+  "Eunews": {
+   "citira": {
+    "svet:EU_institucije": 1,
+    "svet:Ukrajina": 1
+   },
+   "komentar": 0,
+   "n": 1,
+   "naslov_jaci": 0,
+   "oblasti": {
+    "svet": 1
+   },
+   "osnov": {
+    "imenovan": 1
    }
   },
   "Euro Weekly News": {
@@ -4817,7 +4887,7 @@
   "Nova": {
    "citira": {
     "srbija:EU_strani": 2,
-    "srbija:SL": 11,
+    "srbija:SL": 12,
     "srbija:SNS": 6,
     "srbija:institucije": 11,
     "srbija:niko": 2,
@@ -4825,24 +4895,24 @@
     "srbija:strucnjaci": 7
    },
    "komentar": 2,
-   "n": 25,
-   "naslov_jaci": 5,
+   "n": 26,
+   "naslov_jaci": 6,
    "obe_strane": 2,
    "oblasti": {
-    "srbija": 25
+    "srbija": 26
    },
    "osnov": {
     "anoniman": 4,
     "dokument": 1,
-    "imenovan": 14
+    "imenovan": 15
    },
    "ton_SL": {
     "ne_odnosi_se": 8,
-    "neutralan": 11
+    "neutralan": 12
    },
    "ton_SNS": {
     "kritican": 2,
-    "ne_odnosi_se": 14,
+    "ne_odnosi_se": 15,
     "neutralan": 3
    }
   },
@@ -5151,6 +5221,20 @@
   "Predsednik Ukrajine (president.gov.ua)": {
    "citira": {
     "svet:Ukrajina": 1
+   },
+   "komentar": 0,
+   "n": 1,
+   "naslov_jaci": 0,
+   "oblasti": {
+    "svet": 1
+   },
+   "osnov": {
+    "imenovan": 1
+   }
+  },
+  "Prensa Latina": {
+   "citira": {
+    "svet:Iran": 1
    },
    "komentar": 0,
    "n": 1,
@@ -6344,7 +6428,7 @@
     "svet:EU_institucije": 6,
     "svet:Iran": 14,
     "svet:Kina": 3,
-    "svet:Rusija": 41,
+    "svet:Rusija": 42,
     "svet:Ukrajina": 4,
     "svet:anonimni": 6,
     "svet:niko": 2,
@@ -6353,16 +6437,16 @@
     "svet:zapadne_vlade": 24
    },
    "komentar": 2,
-   "n": 90,
+   "n": 91,
    "naslov_jaci": 3,
    "oblasti": {
     "geopolitika": 11,
-    "svet": 79
+    "svet": 80
    },
    "osnov": {
     "anoniman": 4,
     "dokument": 7,
-    "imenovan": 66
+    "imenovan": 67
    }
   },
   "TASS (prema CNN)": {
@@ -6806,6 +6890,21 @@
     "imenovan": 1
    }
   },
+  "The Independent (preko AOL)": {
+   "citira": {
+    "svet:Iran": 1,
+    "svet:anonimni": 1
+   },
+   "komentar": 0,
+   "n": 1,
+   "naslov_jaci": 0,
+   "oblasti": {
+    "svet": 1
+   },
+   "osnov": {
+    "anoniman": 1
+   }
+  },
   "The Independent (preko Yahoo News Australia)": {
    "citira": {
     "svet:Rusija": 1,
@@ -6915,18 +7014,20 @@
   },
   "The National": {
    "citira": {
+    "svet:Iran": 1,
     "svet:Izrael": 2,
     "svet:medjunarodne_org": 1,
-    "svet:niko": 1
+    "svet:niko": 1,
+    "svet:zalivske_drzave": 1
    },
    "komentar": 0,
-   "n": 3,
+   "n": 4,
    "naslov_jaci": 0,
    "oblasti": {
-    "svet": 3
+    "svet": 4
    },
    "osnov": {
-    "imenovan": 2
+    "imenovan": 3
    }
   },
   "The National (UAE)": {
@@ -7274,7 +7375,7 @@
   "Vecernje novosti": {
    "citira": {
     "srbija:EU_strani": 1,
-    "srbija:SL": 10,
+    "srbija:SL": 11,
     "srbija:SNS": 21,
     "srbija:institucije": 13,
     "srbija:niko": 1,
@@ -7285,28 +7386,28 @@
     "svet:zapadne_vlade": 1
    },
    "komentar": 0,
-   "n": 40,
+   "n": 41,
    "naslov_jaci": 11,
    "obe_strane": 5,
    "oblasti": {
-    "srbija": 39,
+    "srbija": 40,
     "svet": 1
    },
    "osnov": {
     "anoniman": 2,
     "dokument": 3,
-    "imenovan": 29
+    "imenovan": 30
    },
    "ton_SL": {
     "kritican": 13,
     "naklonjen": 1,
     "ne_odnosi_se": 14,
-    "neutralan": 6
+    "neutralan": 7
    },
    "ton_SNS": {
     "kritican": 1,
     "naklonjen": 13,
-    "ne_odnosi_se": 13,
+    "ne_odnosi_se": 14,
     "neutralan": 7
    }
   },
@@ -21752,6 +21853,38 @@
      "ne_odnosi_se": 1
     }
    },
+   "021.rs (FoNet)": {
+    "komentar": 0,
+    "n": 1,
+    "n_srbija": 1,
+    "naslov_jaci": 0,
+    "obe_strane": 0,
+    "osnov": {
+     "anoniman": 1
+    },
+    "ton_SL": {
+     "neutralan": 1
+    },
+    "ton_SNS": {
+     "ne_odnosi_se": 1
+    }
+   },
+   "021.rs (Insajder)": {
+    "komentar": 1,
+    "n": 1,
+    "n_srbija": 1,
+    "naslov_jaci": 0,
+    "obe_strane": 0,
+    "osnov": {
+     "imenovan": 1
+    },
+    "ton_SL": {
+     "neutralan": 1
+    },
+    "ton_SNS": {
+     "ne_odnosi_se": 1
+    }
+   },
    "021.rs (N1)": {
     "komentar": 0,
     "n": 1,
@@ -22987,6 +23120,18 @@
     "ton_SL": {},
     "ton_SNS": {}
    },
+   "BBC News (preko Symplexia)": {
+    "komentar": 0,
+    "n": 1,
+    "n_srbija": 0,
+    "naslov_jaci": 0,
+    "obe_strane": 0,
+    "osnov": {
+     "imenovan": 1
+    },
+    "ton_SL": {},
+    "ton_SNS": {}
+   },
    "BBC News (preko Yahoo News)": {
     "komentar": 0,
     "n": 1,
@@ -23667,6 +23812,18 @@
     "ton_SNS": {
      "ne_odnosi_se": 2
     }
+   },
+   "Eunews": {
+    "komentar": 0,
+    "n": 1,
+    "n_srbija": 0,
+    "naslov_jaci": 0,
+    "obe_strane": 0,
+    "osnov": {
+     "imenovan": 1
+    },
+    "ton_SL": {},
+    "ton_SNS": {}
    },
    "Euro Weekly News": {
     "komentar": 0,
@@ -25282,22 +25439,22 @@
    },
    "Nova": {
     "komentar": 2,
-    "n": 25,
-    "n_srbija": 25,
-    "naslov_jaci": 5,
+    "n": 26,
+    "n_srbija": 26,
+    "naslov_jaci": 6,
     "obe_strane": 2,
     "osnov": {
      "anoniman": 4,
      "dokument": 1,
-     "imenovan": 14
+     "imenovan": 15
     },
     "ton_SL": {
      "ne_odnosi_se": 8,
-     "neutralan": 11
+     "neutralan": 12
     },
     "ton_SNS": {
      "kritican": 2,
-     "ne_odnosi_se": 14,
+     "ne_odnosi_se": 15,
      "neutralan": 3
     }
    },
@@ -25536,6 +25693,18 @@
     }
    },
    "Predsednik Ukrajine (president.gov.ua)": {
+    "komentar": 0,
+    "n": 1,
+    "n_srbija": 0,
+    "naslov_jaci": 0,
+    "obe_strane": 0,
+    "osnov": {
+     "imenovan": 1
+    },
+    "ton_SL": {},
+    "ton_SNS": {}
+   },
+   "Prensa Latina": {
     "komentar": 0,
     "n": 1,
     "n_srbija": 0,
@@ -26437,14 +26606,14 @@
    },
    "TASS": {
     "komentar": 2,
-    "n": 90,
+    "n": 91,
     "n_srbija": 0,
     "naslov_jaci": 3,
     "obe_strane": 0,
     "osnov": {
      "anoniman": 4,
      "dokument": 7,
-     "imenovan": 66
+     "imenovan": 67
     },
     "ton_SL": {},
     "ton_SNS": {}
@@ -26790,6 +26959,18 @@
     "ton_SL": {},
     "ton_SNS": {}
    },
+   "The Independent (preko AOL)": {
+    "komentar": 0,
+    "n": 1,
+    "n_srbija": 0,
+    "naslov_jaci": 0,
+    "obe_strane": 0,
+    "osnov": {
+     "anoniman": 1
+    },
+    "ton_SL": {},
+    "ton_SNS": {}
+   },
    "The Independent (preko Yahoo News Australia)": {
     "komentar": 0,
     "n": 1,
@@ -26875,12 +27056,12 @@
    },
    "The National": {
     "komentar": 0,
-    "n": 3,
+    "n": 4,
     "n_srbija": 0,
     "naslov_jaci": 0,
     "obe_strane": 0,
     "osnov": {
-     "imenovan": 2
+     "imenovan": 3
     },
     "ton_SL": {},
     "ton_SNS": {}
@@ -27157,25 +27338,25 @@
    },
    "Vecernje novosti": {
     "komentar": 0,
-    "n": 40,
-    "n_srbija": 39,
+    "n": 41,
+    "n_srbija": 40,
     "naslov_jaci": 11,
     "obe_strane": 5,
     "osnov": {
      "anoniman": 2,
      "dokument": 3,
-     "imenovan": 29
+     "imenovan": 30
     },
     "ton_SL": {
      "kritican": 13,
      "naklonjen": 1,
      "ne_odnosi_se": 14,
-     "neutralan": 6
+     "neutralan": 7
     },
     "ton_SNS": {
      "kritican": 1,
      "naklonjen": 13,
-     "ne_odnosi_se": 13,
+     "ne_odnosi_se": 14,
      "neutralan": 7
     }
    },
