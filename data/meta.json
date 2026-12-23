@@ -1,30 +1,30 @@
 {
  "kursevi": {
-  "datum": "21.12.2026.",
-  "izvor": "Kupovni i prodajni: NBS webappcenter, kursna lista za devize br. 243, procitano 21.12. Srednji EUR: NBS preko Euronews Srbija i Alo (117,7875). Srednji kurs USD, CHF i GBP za 21.12. nije procitan (strana NBS sa srednjim kursom nije otvorena), zato pise 'nije procitan'.",
-  "lista": "Kursna lista NBS br. 243 za 21.12.2026.",
+  "datum": "23.12.2026.",
+  "izvor": "Kupovni i prodajni: kursna lista NBS za devize br. 245 preko RTS (23.12. 08:00). Srednji EUR: Vecernje novosti (117,8007), poklapa se sa sredinom liste. Srednji kurs USD, CHF i GBP za 23.12. nije procitan.",
+  "lista": "Kursna lista NBS br. 245 za 23.12.2026.",
   "valute": [
    {
-    "kupovni": "117,4341",
-    "prodajni": "118,1409",
-    "srednji": "117,7875",
+    "kupovni": "117,4473",
+    "prodajni": "118,1541",
+    "srednji": "117,8007",
     "valuta": "EUR"
    },
    {
-    "kupovni": "109,9056",
-    "prodajni": "110,5670",
+    "kupovni": "109,9899",
+    "prodajni": "110,6519",
     "srednji": "nije procitan",
     "valuta": "USD"
    },
    {
-    "kupovni": "126,6956",
-    "prodajni": "127,4580",
+    "kupovni": "126,9289",
+    "prodajni": "127,6927",
     "srednji": "nije procitan",
     "valuta": "CHF"
    },
    {
-    "kupovni": "140,4043",
-    "prodajni": "141,2493",
+    "kupovni": "140,3026",
+    "prodajni": "141,1470",
     "srednji": "nije procitan",
     "valuta": "GBP"
    }
@@ -33,23 +33,23 @@
  "nove_po_oblasti": {
   "ekonomija": 1,
   "geopolitika": 0,
-  "komunikacija": 0,
-  "ponude": 0,
+  "komunikacija": 1,
+  "ponude": 2,
   "putovanja": 0,
   "razvoj": 0,
   "srbija": 1,
   "svet": 2
  },
- "osvezeno": "2026-12-22T18:00:00+01:00",
+ "osvezeno": "2026-12-23T08:30:00+01:00",
  "po_oblasti": {
-  "ekonomija": 198,
+  "ekonomija": 199,
   "geopolitika": 128,
-  "komunikacija": 105,
-  "ponude": 84,
+  "komunikacija": 106,
+  "ponude": 85,
   "putovanja": 84,
   "razvoj": 118,
-  "srbija": 207,
-  "svet": 224
+  "srbija": 208,
+  "svet": 226
  },
  "pocetak": "2026-11-27T15:00:00+01:00",
  "pokazatelji": [
@@ -66,16 +66,16 @@
    "vrednost": "4,6% (novembar)"
   },
   {
-   "datum": "21.12.2026. (lista br. 243)",
-   "izvor": "NBS preko Euronews Srbija (naslovi.net) i Alo, procitano 21.12; poklapa se sa sredinom kupovnog i prodajnog kursa NBS liste br. 243",
+   "datum": "23.12.2026. (lista br. 245)",
+   "izvor": "NBS preko Vecernjih novosti (23.12. 07:55); poklapa se sa sredinom kupovnog i prodajnog kursa liste br. 245 (RTS)",
    "naziv": "Srednji kurs EUR (NBS)",
-   "vrednost": "117,7875"
+   "vrednost": "117,8007"
   },
   {
-   "datum": "22.12.2026.",
-   "izvor": "HDFC Sky (oilprice.com), 22.12. 09:43 +05:30",
+   "datum": "23.12.2026.",
+   "izvor": "Interfaks, 23.12. 08:30 po moskovskom vremenu",
    "naziv": "Nafta Brent",
-   "vrednost": "90,6 USD (-0,06%, jutro 22.12.)"
+   "vrednost": "92,96 USD (-1%, jutro 23.12; 22.12. zatvoren na 93,90, +3,6%)"
   },
   {
    "datum": "17.12.2026.",
@@ -92,139 +92,133 @@
  ],
  "pokrivenost": [
   {
-   "izvor": "021.rs, FoNet, Insajder, Vecernje novosti, Nova",
-   "napomena": "mandatar: glasanje do ponoci, uzorak za vazan dogadjaj",
+   "izvor": "Danas, N1, Kurir, Blic (Mondo), Vreme, FoNet (RTV), Telegraf",
+   "napomena": "mandatar Soskic - uzorak 8 medija ukljucujuci Direktno (van registra)",
    "oblast": "srbija",
    "stanje": "procitan"
   },
   {
-   "izvor": "RTS, Tanjug, Beta, N1, Danas, Radar, Vreme, Politika, NIN, Blic, B92, Kurir, Informer, Euronews Srbija, BIRN / Balkan Insight, KRIK, CINS, BBC na srpskom, Radio Slobodna Evropa, Istinomer, TV Pink, Prva, Happy, Alo, Telegraf",
-   "napomena": "pretrage o mandataru i Baricu vratile su starije ili vec unete tekstove; nisu otvarani",
+   "izvor": "Vecernje novosti, Informer",
+   "napomena": "pretraga nije vratila njihov tekst o izboru mandatara 23.12; nisu otvarani",
    "oblast": "srbija",
    "stanje": "nije_procitan"
   },
   {
-   "izvor": "Vlada Srbije, Predsednik Republike, Narodna skupstina, RIK",
-   "napomena": "sajtovi nisu otvarani",
+   "izvor": "RTS, Tanjug, Beta, Nova, Radar, Politika, NIN, B92, Euronews Srbija, BIRN / Balkan Insight, KRIK, CINS, Insajder, BBC na srpskom, Radio Slobodna Evropa, 021.rs, Istinomer, TV Pink, Prva, Happy, Alo, Vlada Srbije, Predsednik Republike, Narodna skupstina, RIK",
+   "napomena": "nisu posebno pretrazivani u ovom terminu (B92, Politika, Republika i Mondo tekstovi od 18. i 22.12. procitani kao pozadina, stariji)",
    "oblast": "srbija",
    "stanje": "nije_procitan"
   },
   {
-   "izvor": "The National, Prensa Latina, The Independent (AOL), Eunews, BBC News (Symplexia)",
-   "napomena": "Kuvajt, Irak, primirje u Ukrajini (van registra osim BBC)",
+   "izvor": "AFP (Business Recorder), Clash Report, Iran International, Press TV, TASS",
+   "napomena": "primirje u Ukrajini i Iran/Irak (TASS od 18.12; ostali van registra)",
    "oblast": "svet",
    "stanje": "procitan"
   },
   {
-   "izvor": "TASS",
-   "napomena": "uslovi primirja (14.12.) za pokrivanje",
-   "oblast": "svet",
-   "stanje": "procitan"
-  },
-  {
-   "izvor": "Ukrainska pravda, Japan Times",
-   "napomena": "sajt odbio otvaranje (client error)",
+   "izvor": "GlobalSecurity.org, AND Magazine, RTE",
+   "napomena": "GlobalSecurity strana je kopija od 1.10. (nije aktuelna); AND Magazine i RTE odbili otvaranje (client error)",
    "oblast": "svet",
    "stanje": "nije_procitan"
   },
   {
-   "izvor": "Reuters, AP, AFP, Deutsche Welle, France 24, The Guardian, Wall Street Journal, Fox News, Politico Europe, Euronews, Al Jazeera English, Xinhua",
+   "izvor": "Reuters, AP, BBC News, Deutsche Welle, France 24, The Guardian, Wall Street Journal, Fox News, Politico Europe, Euronews, Al Jazeera English, Xinhua",
    "napomena": "nisu posebno pretrazivani u ovom terminu",
    "oblast": "svet",
    "stanje": "nije_procitan"
   },
   {
-   "izvor": "Carnegie Endowment",
-   "napomena": "otvoren tekst Bechev od 01.12. - stariji od 3 dana, nije unet",
+   "izvor": "ISW (preko Mezha)",
+   "napomena": "Iran Update 22.12. upisan u pokrivanje zapisa o Iranu (oblast svet); procena o Ukrajini za 22.12. nije nadjena",
    "oblast": "geopolitika",
-   "stanje": "prazan"
+   "stanje": "procitan"
   },
   {
-   "izvor": "ISW",
-   "napomena": "pretraga nije vratila procenu za 21.12.",
-   "oblast": "geopolitika",
-   "stanje": "prazan"
-  },
-  {
-   "izvor": "Chatham House, CSIS, ECFR, IISS, Security Council Report, Foreign Affairs, Foreign Policy, War on the Rocks, Responsible Statecraft, The Diplomat, European Western Balkans, Al Jazeera Balkans",
+   "izvor": "Chatham House, CSIS, ECFR, Carnegie Endowment, IISS, Security Council Report, Foreign Affairs, Foreign Policy, War on the Rocks, Responsible Statecraft, The Diplomat, European Western Balkans, Al Jazeera Balkans",
    "napomena": "nisu posebno pretrazivani u ovom terminu",
    "oblast": "geopolitika",
    "stanje": "nije_procitan"
   },
   {
-   "izvor": "HDFC Sky (oilprice.com)",
-   "napomena": "Brent 22.12. (van registra)",
+   "izvor": "Interfaks, Industry.co.id",
+   "napomena": "Brent 22-23.12. (van registra)",
    "oblast": "ekonomija",
    "stanje": "procitan"
   },
   {
-   "izvor": "NBS",
-   "napomena": "pretraga nije vratila kursnu listu za 22.12.; kursevi preneti",
+   "izvor": "NBS (preko RTS i Vecernjih novosti)",
+   "napomena": "kursna lista br. 245 za 23.12.",
    "oblast": "ekonomija",
-   "stanje": "nije_procitan"
+   "stanje": "procitan"
   },
   {
-   "izvor": "Fastmarkets (papir i celuloza)",
+   "izvor": "Fastmarkets (papir i celuloza), EUWID Pulp and Paper",
    "napomena": "pretraga papira i celuloze nije vratila nov tekst",
    "oblast": "ekonomija",
    "stanje": "prazan"
   },
   {
-   "izvor": "RZS, Ministarstvo finansija, Fiskalni savet, ECB, Eurostat, Fed, BLS, BEA, MMF, Svetska banka, IEA, EIA, OPEC, Reuters Business, Financial Times, Biznis.rs, Nova ekonomija, eKapija, Bloomberg Adria, EUWID Pulp and Paper, PrintWeek",
+   "izvor": "RZS, Ministarstvo finansija, Fiskalni savet, ECB, Eurostat, Fed, BLS, BEA, MMF, Svetska banka, IEA, EIA, OPEC, Reuters Business, Financial Times, Biznis.rs, Nova ekonomija, eKapija, Bloomberg Adria, PrintWeek",
    "napomena": "nisu posebno pretrazivani u ovom terminu",
    "oblast": "ekonomija",
    "stanje": "nije_procitan"
   },
   {
-   "izvor": "National Geographic Travel, Lonely Planet, Kurir (BBC Travel)",
-   "napomena": "otvoreni pregledi (Best of the World 2027, februar, 20 destinacija 2027) vec su u listi",
+   "izvor": "Lonely Planet, The Traveler, In Your Pocket",
+   "napomena": "otvoreni pregledi za februar i zimu 2027. vec su u listi",
    "oblast": "putovanja",
    "stanje": "prazan"
   },
   {
-   "izvor": "Conde Nast Traveler, BBC Travel, Guardian Travel, Travel + Leisure, Atlas Obscura, The Points Guy, Travel Magazine, B92 Putovanja, EX-YU Aviation News, Tango Six, YUTA, MSP Srbije - putna upozorenja",
-   "napomena": "nisu posebno pretrazivani u ovom terminu",
+   "izvor": "Conde Nast Traveler, National Geographic Travel, BBC Travel, Guardian Travel, Travel + Leisure, Atlas Obscura, The Points Guy, Travel Magazine, B92 Putovanja, EX-YU Aviation News, Tango Six, YUTA, MSP Srbije - putna upozorenja",
+   "napomena": "pretrage (Atlas Obscura, Conde Nast, srpski upiti) nisu vratile nov datiran tekst; nisu otvarani",
    "oblast": "putovanja",
    "stanje": "nije_procitan"
   },
   {
-   "izvor": "Jungle Tribe",
-   "napomena": "Singapur-Bali-KL (polazak 25.12.) procitan, ali rok uplate je prosao i ne vidi se da li ima mesta - nije uneto",
+   "izvor": "Disko Drugar, GlobeTracker",
+   "napomena": "Tanzanija i Zanzibar 03.01; Zanzibar januar",
    "oblast": "ponude",
-   "stanje": "prazan"
+   "stanje": "procitan"
   },
   {
-   "izvor": "GlobeTracker, Your Way, Kontiki, Filip Travel, Odeon World Travel, Fantast, Travelland, Big Blue, Argus Tours, Ponte Travel, Robinson Adventure Team, 1A Travel, Viva Travel, Dreamland, Manga Trip, Air Serbia, Turkish Airlines, Qatar Airways, Emirates, flydubai, Etihad, Wizz Air",
-   "napomena": "sajtovi nisu otvarani; ranije ponude ostaju",
+   "izvor": "Jungle Tribe, Your Way, Kontiki, Filip Travel, Odeon World Travel, Fantast, Travelland, Big Blue, Argus Tours, Ponte Travel, Robinson Adventure Team, 1A Travel, Viva Travel, Dreamland, Manga Trip, Air Serbia, Turkish Airlines, Qatar Airways, Emirates, flydubai, Etihad, Wizz Air",
+   "napomena": "sajtovi nisu otvarani; pretrage nisu vratile njihove strane; ranije ponude ostaju",
    "oblast": "ponude",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "Harvard Business Review",
-   "napomena": "tagteam lista HBR preusmerena (302), nije procitana",
+   "napomena": "tagteam lista HBR nije otvorena (dozvola za adresu nije stigla na vreme); pretraga hbr.org/2026/12 vratila samo vec unete tekstove",
    "oblast": "razvoj",
    "stanje": "nije_procitan"
   },
   {
-   "izvor": "McKinsey Insights, MIT Sloan Management Review, Knowledge at Wharton, Stanford GSB Insights, Behavioral Scientist, Greater Good, Farnam Street, James Clear, Cal Newport, Big Think, Psyche",
+   "izvor": "Greater Good",
+   "napomena": "RSS je kopija od 26.10. (zastareo)",
+   "oblast": "razvoj",
+   "stanje": "nije_procitan"
+  },
+  {
+   "izvor": "McKinsey Insights, MIT Sloan Management Review, Knowledge at Wharton, Stanford GSB Insights, Behavioral Scientist, Farnam Street, James Clear, Cal Newport, Big Think, Psyche",
    "napomena": "nisu posebno pretrazivani u ovom terminu",
    "oblast": "razvoj",
    "stanje": "nije_procitan"
   },
   {
-   "izvor": "Think Fast Talk Smart (Stanford)",
-   "napomena": "pretraga nije vratila novu datiranu epizodu",
+   "izvor": "Coaching for Leaders, HBR IdeaCast",
+   "napomena": "epizoda sa Kerol Kaufman uneta; IdeaCast epizode starije (Innovation Summit) i van teme",
    "oblast": "komunikacija",
-   "stanje": "prazan"
+   "stanje": "procitan"
   },
   {
-   "izvor": "Harvard Program on Negotiation, Black Swan Group, Kellogg Insight, Center for Creative Leadership, Gallup Workplace, First Round Review, Radical Candor, Admired Leadership, Duarte, Six Minutes, Toastmasters Magazine",
-   "napomena": "nisu posebno pretrazivani u ovom terminu",
+   "izvor": "Harvard Program on Negotiation, Black Swan Group, Kellogg Insight, Think Fast Talk Smart (Stanford), Center for Creative Leadership, Gallup Workplace, First Round Review, Radical Candor, Admired Leadership, Duarte, Six Minutes, Toastmasters Magazine",
+   "napomena": "nisu posebno pretrazivani; pretraga Admired Leadership nije vratila datiran tekst",
    "oblast": "komunikacija",
    "stanje": "nije_procitan"
   }
  ],
  "rezime": "",
  "tumacenja": [],
- "ukupno": 1148
+ "ukupno": 1154
 }
