@@ -1,42 +1,42 @@
 {
  "kursevi": {
-  "datum": "24.12.2026.",
-  "izvor": "Kupovni, srednji i prodajni: servisinfo.com (kursna lista NBS na dan 24.12.2026). Srednji je sredina kupovnog i prodajnog. Strana NBS dostupna samo kao stara kopija, pa poklapanje sa NBS nije provereno. CHF i GBP nisu procitani.",
-  "lista": "Kursna lista NBS za 24.12.2026. (broj liste nije procitan)",
+  "datum": "25.12.2026.",
+  "izvor": "Srednji kurs: NBS (webappcenter.nbs.rs), lista br. 247 formirana 25.12.2026. Kupovni i prodajni kurs za ovu listu nisu procitani, pa nisu upisani.",
+  "lista": "Kursna lista NBS br. 247",
   "valute": [
    {
-    "kupovni": "117,4520",
-    "prodajni": "118,1588",
-    "srednji": "117,8054",
+    "kupovni": "",
+    "prodajni": "",
+    "srednji": "117,7790",
     "valuta": "EUR"
    },
    {
-    "kupovni": "109,8914",
-    "prodajni": "110,5528",
-    "srednji": "110,2221",
+    "kupovni": "",
+    "prodajni": "",
+    "srednji": "109,9916",
     "valuta": "USD"
    }
   ]
  },
  "nove_po_oblasti": {
-  "ekonomija": 1,
-  "geopolitika": 0,
+  "ekonomija": 2,
+  "geopolitika": 1,
   "komunikacija": 0,
-  "ponude": 1,
+  "ponude": 0,
   "putovanja": 1,
   "razvoj": 0,
-  "srbija": 2,
-  "svet": 1
+  "srbija": 3,
+  "svet": 0
  },
- "osvezeno": "2026-12-25T08:30:00+01:00",
+ "osvezeno": "2026-12-25T18:00:00+01:00",
  "po_oblasti": {
-  "ekonomija": 204,
-  "geopolitika": 129,
+  "ekonomija": 206,
+  "geopolitika": 130,
   "komunikacija": 107,
   "ponude": 87,
-  "putovanja": 87,
+  "putovanja": 88,
   "razvoj": 119,
-  "srbija": 215,
+  "srbija": 218,
   "svet": 232
  },
  "pocetak": "2026-11-27T15:00:00+01:00",
@@ -54,16 +54,16 @@
    "vrednost": "4,6% (novembar)"
   },
   {
-   "datum": "24.12.2026.",
-   "izvor": "Kursna lista NBS preko servisinfo.com (24.12); broj liste i NBS stranica nisu procitani",
+   "datum": "25.12.2026.",
+   "izvor": "NBS, kursna lista br. 247 (webappcenter.nbs.rs)",
    "naziv": "Srednji kurs EUR (NBS)",
-   "vrednost": "117,8054"
+   "vrednost": "117,7790"
   },
   {
    "datum": "24.12.2026.",
-   "izvor": "EnergyNow (Reuters kotacije), 24.12. 05:28 MDT; skraceno trgovanje, 25.12 berze zatvorene",
+   "izvor": "Gulf News 25.12. (WTI 80,93 USD); 25.12 berze zatvorene",
    "naziv": "Nafta Brent",
-   "vrednost": "90,61 USD (-0,04% u 4:53 MDT 24.12; 23.12 zatvoren na 90,65, -3,46%)"
+   "vrednost": "90,80 USD (zatvaranje 24.12.)"
   },
   {
    "datum": "17.12.2026.",
@@ -81,978 +81,954 @@
  "pokrivenost": [
   {
    "izvor": "RTS",
-   "napomena": "nije otvaran u ovom terminu (Bozic, ograniceno vreme; teme dana pokrivene drugim izvorima)",
+   "napomena": "preko Naslovi.net (Dimitrovgrad)",
    "oblast": "srbija",
-   "stanje": "nije_procitan"
+   "stanje": "procitan"
   },
   {
    "izvor": "Tanjug",
-   "napomena": "nije otvaran u ovom terminu (Bozic, ograniceno vreme; teme dana pokrivene drugim izvorima)",
+   "napomena": "lista najnovijih je bila kopija od 01:16; clanak o izbornoj tisini odbijen pri citanju (bez dozvole)",
    "oblast": "srbija",
-   "stanje": "nije_procitan"
+   "stanje": "procitan"
   },
   {
    "izvor": "Beta",
-   "napomena": "preko 021.rs i Nova.rs",
+   "napomena": "preko Naslovi.net (Dimitrovgrad)",
    "oblast": "srbija",
    "stanje": "procitan"
   },
   {
    "izvor": "FoNet",
-   "napomena": "nije otvaran u ovom terminu (Bozic, ograniceno vreme; teme dana pokrivene drugim izvorima)",
+   "napomena": "nije otvaran u vecernjem terminu (Bozic, ograniceno vreme; teme pokrivene drugim izvorima)",
    "oblast": "srbija",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "N1",
-   "napomena": "Sapic (tuzilastvo) i atmosfera pred izbore",
+   "napomena": "Dimitrovgrad; o Jovanovicu pretraga nije dala tekst",
    "oblast": "srbija",
    "stanje": "procitan"
   },
   {
    "izvor": "Nova",
-   "napomena": "SRCE o Sapicu i Telegrafov spisak hapsenja",
+   "napomena": "Dimitrovgrad, sastanak SL",
    "oblast": "srbija",
    "stanje": "procitan"
   },
   {
    "izvor": "Danas",
-   "napomena": "pretraga dala samo tekst iz 2019; o Sapicu nije procitan",
+   "napomena": "nije otvaran u vecernjem terminu (Bozic, ograniceno vreme; teme pokrivene drugim izvorima)",
    "oblast": "srbija",
-   "stanje": "prazan"
+   "stanje": "nije_procitan"
   },
   {
    "izvor": "Radar",
-   "napomena": "nije otvaran u ovom terminu (Bozic, ograniceno vreme; teme dana pokrivene drugim izvorima)",
+   "napomena": "nije otvaran u vecernjem terminu (Bozic, ograniceno vreme; teme pokrivene drugim izvorima)",
    "oblast": "srbija",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "Vreme",
-   "napomena": "nije otvaran u ovom terminu (Bozic, ograniceno vreme; teme dana pokrivene drugim izvorima)",
+   "napomena": "nije otvaran u vecernjem terminu (Bozic, ograniceno vreme; teme pokrivene drugim izvorima)",
    "oblast": "srbija",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "Politika",
-   "napomena": "nije otvaran u ovom terminu (Bozic, ograniceno vreme; teme dana pokrivene drugim izvorima)",
+   "napomena": "nije otvaran u vecernjem terminu (Bozic, ograniceno vreme; teme pokrivene drugim izvorima)",
    "oblast": "srbija",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "Vecernje novosti",
-   "napomena": "Jovanov o hapsenjima (tekstovi o Vucicu iz pretrage bili su od 7.1.2026 - nisu uneti)",
+   "napomena": "Jovanovic",
    "oblast": "srbija",
    "stanje": "procitan"
   },
   {
    "izvor": "NIN",
-   "napomena": "nije otvaran u ovom terminu (Bozic, ograniceno vreme; teme dana pokrivene drugim izvorima)",
+   "napomena": "Jovanovic, preko Naslovi.net (tekst Blica)",
    "oblast": "srbija",
-   "stanje": "nije_procitan"
+   "stanje": "procitan"
   },
   {
    "izvor": "Blic",
-   "napomena": "nije otvaran u ovom terminu (Bozic, ograniceno vreme; teme dana pokrivene drugim izvorima)",
+   "napomena": "preko B92, Novosti i NIN",
    "oblast": "srbija",
-   "stanje": "nije_procitan"
+   "stanje": "procitan"
   },
   {
    "izvor": "B92",
-   "napomena": "Sapic, izborna tisina, RIK",
+   "napomena": "naslovna (kopija u 12:06), Jovanovic, sastanak SL; dva clanka (Sapic o ostavci, izborna tisina) odbijena pri citanju (bez dozvole)",
    "oblast": "srbija",
    "stanje": "procitan"
   },
   {
    "izvor": "Kurir",
-   "napomena": "Vucic o hapsenjima; izborna tisina",
+   "napomena": "Dimitrovgrad, sastanak SL",
    "oblast": "srbija",
    "stanje": "procitan"
   },
   {
    "izvor": "Informer",
-   "napomena": "pustanje Sapica",
+   "napomena": "Jovanovic preko nistv.rs",
    "oblast": "srbija",
    "stanje": "procitan"
   },
   {
    "izvor": "Euronews Srbija",
-   "napomena": "nije otvaran u ovom terminu (Bozic, ograniceno vreme; teme dana pokrivene drugim izvorima)",
+   "napomena": "nije otvaran u vecernjem terminu (Bozic, ograniceno vreme; teme pokrivene drugim izvorima)",
    "oblast": "srbija",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "BIRN / Balkan Insight",
-   "napomena": "nije otvaran u ovom terminu (Bozic, ograniceno vreme; teme dana pokrivene drugim izvorima)",
+   "napomena": "nije otvaran u vecernjem terminu (Bozic, ograniceno vreme; teme pokrivene drugim izvorima)",
    "oblast": "srbija",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "KRIK",
-   "napomena": "nije otvaran u ovom terminu (Bozic, ograniceno vreme; teme dana pokrivene drugim izvorima)",
+   "napomena": "nije otvaran u vecernjem terminu (Bozic, ograniceno vreme; teme pokrivene drugim izvorima)",
    "oblast": "srbija",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "CINS",
-   "napomena": "nije otvaran u ovom terminu (Bozic, ograniceno vreme; teme dana pokrivene drugim izvorima)",
+   "napomena": "nije otvaran u vecernjem terminu (Bozic, ograniceno vreme; teme pokrivene drugim izvorima)",
    "oblast": "srbija",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "Insajder",
-   "napomena": "nije otvaran u ovom terminu (Bozic, ograniceno vreme; teme dana pokrivene drugim izvorima)",
+   "napomena": "nije otvaran u vecernjem terminu (Bozic, ograniceno vreme; teme pokrivene drugim izvorima)",
    "oblast": "srbija",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "BBC na srpskom",
-   "napomena": "nije otvaran u ovom terminu (Bozic, ograniceno vreme; teme dana pokrivene drugim izvorima)",
+   "napomena": "nije otvaran u vecernjem terminu (Bozic, ograniceno vreme; teme pokrivene drugim izvorima)",
    "oblast": "srbija",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "Radio Slobodna Evropa",
-   "napomena": "blog o formiranju vlade, dopuna",
+   "napomena": "nije otvaran u vecernjem terminu (Bozic, ograniceno vreme; teme pokrivene drugim izvorima)",
    "oblast": "srbija",
-   "stanje": "procitan"
+   "stanje": "nije_procitan"
   },
   {
    "izvor": "021.rs",
-   "napomena": "izborna tisina (Beta)",
+   "napomena": "nije otvaran u vecernjem terminu (Bozic, ograniceno vreme; teme pokrivene drugim izvorima)",
    "oblast": "srbija",
-   "stanje": "procitan"
+   "stanje": "nije_procitan"
   },
   {
    "izvor": "Istinomer",
-   "napomena": "nije otvaran u ovom terminu (Bozic, ograniceno vreme; teme dana pokrivene drugim izvorima)",
+   "napomena": "nije otvaran u vecernjem terminu (Bozic, ograniceno vreme; teme pokrivene drugim izvorima)",
    "oblast": "srbija",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "TV Pink",
-   "napomena": "Vucic o hapsenjima (preuzeto od Kurira)",
+   "napomena": "nije otvaran u vecernjem terminu (Bozic, ograniceno vreme; teme pokrivene drugim izvorima)",
    "oblast": "srbija",
-   "stanje": "procitan"
+   "stanje": "nije_procitan"
   },
   {
    "izvor": "Prva",
-   "napomena": "nije otvaran u ovom terminu (Bozic, ograniceno vreme; teme dana pokrivene drugim izvorima)",
+   "napomena": "nije otvaran u vecernjem terminu (Bozic, ograniceno vreme; teme pokrivene drugim izvorima)",
    "oblast": "srbija",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "Happy",
-   "napomena": "nije otvaran u ovom terminu (Bozic, ograniceno vreme; teme dana pokrivene drugim izvorima)",
+   "napomena": "nije otvaran u vecernjem terminu (Bozic, ograniceno vreme; teme pokrivene drugim izvorima)",
    "oblast": "srbija",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "Alo",
-   "napomena": "nije otvaran u ovom terminu (Bozic, ograniceno vreme; teme dana pokrivene drugim izvorima)",
-   "oblast": "srbija",
-   "stanje": "nije_procitan"
-  },
-  {
-   "izvor": "Telegraf",
-   "napomena": "spisak hapsenja preko Nova.rs",
+   "napomena": "Jovanovic",
    "oblast": "srbija",
    "stanje": "procitan"
   },
   {
+   "izvor": "Telegraf",
+   "napomena": "nije otvaran u vecernjem terminu (Bozic, ograniceno vreme; teme pokrivene drugim izvorima)",
+   "oblast": "srbija",
+   "stanje": "nije_procitan"
+  },
+  {
    "izvor": "Vlada Srbije",
-   "napomena": "nije otvaran u ovom terminu (Bozic, ograniceno vreme; teme dana pokrivene drugim izvorima)",
+   "napomena": "nije otvaran u vecernjem terminu (Bozic, ograniceno vreme; teme pokrivene drugim izvorima)",
    "oblast": "srbija",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "Predsednik Republike",
-   "napomena": "nije otvaran u ovom terminu (Bozic, ograniceno vreme; teme dana pokrivene drugim izvorima)",
+   "napomena": "nije otvaran u vecernjem terminu (Bozic, ograniceno vreme; teme pokrivene drugim izvorima)",
    "oblast": "srbija",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "Narodna skupstina",
-   "napomena": "nije otvaran u ovom terminu (Bozic, ograniceno vreme; teme dana pokrivene drugim izvorima)",
+   "napomena": "nije otvaran u vecernjem terminu (Bozic, ograniceno vreme; teme pokrivene drugim izvorima)",
    "oblast": "srbija",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "RIK",
-   "napomena": "uputstvo o glasanju van birackog mesta, preko B92",
+   "napomena": "nije otvaran u vecernjem terminu (Bozic, ograniceno vreme; teme pokrivene drugim izvorima)",
    "oblast": "srbija",
-   "stanje": "procitan"
+   "stanje": "nije_procitan"
   },
   {
    "izvor": "Reuters",
-   "napomena": "nije otvaran u ovom terminu (Bozic, ograniceno vreme; teme dana pokrivene drugim izvorima)",
+   "napomena": "nije otvaran u vecernjem terminu (Bozic, ograniceno vreme; teme pokrivene drugim izvorima)",
    "oblast": "svet",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "AP",
-   "napomena": "nije otvaran u ovom terminu (Bozic, ograniceno vreme; teme dana pokrivene drugim izvorima)",
+   "napomena": "preko CBS i PBS (primirje)",
    "oblast": "svet",
-   "stanje": "nije_procitan"
+   "stanje": "procitan"
   },
   {
    "izvor": "AFP",
-   "napomena": "nije otvaran u ovom terminu (Bozic, ograniceno vreme; teme dana pokrivene drugim izvorima)",
+   "napomena": "nije otvaran u vecernjem terminu (Bozic, ograniceno vreme; teme pokrivene drugim izvorima)",
    "oblast": "svet",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "BBC News",
-   "napomena": "nije otvaran u ovom terminu (Bozic, ograniceno vreme; teme dana pokrivene drugim izvorima)",
+   "napomena": "nije otvaran u vecernjem terminu (Bozic, ograniceno vreme; teme pokrivene drugim izvorima)",
    "oblast": "svet",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "Deutsche Welle",
-   "napomena": "nije otvaran u ovom terminu (Bozic, ograniceno vreme; teme dana pokrivene drugim izvorima)",
+   "napomena": "nije otvaran u vecernjem terminu (Bozic, ograniceno vreme; teme pokrivene drugim izvorima)",
    "oblast": "svet",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "France 24",
-   "napomena": "nije otvaran u ovom terminu (Bozic, ograniceno vreme; teme dana pokrivene drugim izvorima)",
+   "napomena": "nije otvaran u vecernjem terminu (Bozic, ograniceno vreme; teme pokrivene drugim izvorima)",
    "oblast": "svet",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "The Guardian",
-   "napomena": "nije otvaran u ovom terminu (Bozic, ograniceno vreme; teme dana pokrivene drugim izvorima)",
+   "napomena": "nije otvaran u vecernjem terminu (Bozic, ograniceno vreme; teme pokrivene drugim izvorima)",
    "oblast": "svet",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "Wall Street Journal",
-   "napomena": "nije otvaran u ovom terminu (Bozic, ograniceno vreme; teme dana pokrivene drugim izvorima)",
+   "napomena": "nije otvaran u vecernjem terminu (Bozic, ograniceno vreme; teme pokrivene drugim izvorima)",
    "oblast": "svet",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "Fox News",
-   "napomena": "nije otvaran u ovom terminu (Bozic, ograniceno vreme; teme dana pokrivene drugim izvorima)",
+   "napomena": "nije otvaran u vecernjem terminu (Bozic, ograniceno vreme; teme pokrivene drugim izvorima)",
    "oblast": "svet",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "Politico Europe",
-   "napomena": "nije otvaran u ovom terminu (Bozic, ograniceno vreme; teme dana pokrivene drugim izvorima)",
+   "napomena": "nije otvaran u vecernjem terminu (Bozic, ograniceno vreme; teme pokrivene drugim izvorima)",
    "oblast": "svet",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "Euronews",
-   "napomena": "nije otvaran u ovom terminu (Bozic, ograniceno vreme; teme dana pokrivene drugim izvorima)",
-   "oblast": "svet",
-   "stanje": "nije_procitan"
-  },
-  {
-   "izvor": "Al Jazeera English",
-   "napomena": "Soskic i Vucevic; live blog o Iranu 23.12 zatvoren bez unosa",
+   "napomena": "video bilten 25.12 u podne - samo spisak tema, bez teksta",
    "oblast": "svet",
    "stanje": "procitan"
   },
   {
+   "izvor": "Al Jazeera English",
+   "napomena": "nije otvaran u vecernjem terminu (Bozic, ograniceno vreme; teme pokrivene drugim izvorima)",
+   "oblast": "svet",
+   "stanje": "nije_procitan"
+  },
+  {
    "izvor": "Xinhua",
-   "napomena": "nije otvaran u ovom terminu (Bozic, ograniceno vreme; teme dana pokrivene drugim izvorima)",
+   "napomena": "nije otvaran u vecernjem terminu (Bozic, ograniceno vreme; teme pokrivene drugim izvorima)",
    "oblast": "svet",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "TASS",
-   "napomena": "nije otvaran u ovom terminu (Bozic, ograniceno vreme; teme dana pokrivene drugim izvorima)",
+   "napomena": "nije otvaran u vecernjem terminu (Bozic, ograniceno vreme; teme pokrivene drugim izvorima)",
    "oblast": "svet",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "ISW",
-   "napomena": "procena od 22.12 starija od vec unete (23.12)",
+   "napomena": "procena za 23.12 vec u listi; novija nije nadjena pretragom",
    "oblast": "geopolitika",
    "stanje": "prazan"
   },
   {
    "izvor": "Chatham House",
-   "napomena": "nije otvaran u ovom terminu (Bozic, ograniceno vreme; teme dana pokrivene drugim izvorima)",
+   "napomena": "nije otvaran u vecernjem terminu (Bozic, ograniceno vreme; teme pokrivene drugim izvorima)",
    "oblast": "geopolitika",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "CSIS",
-   "napomena": "nije otvaran u ovom terminu (Bozic, ograniceno vreme; teme dana pokrivene drugim izvorima)",
+   "napomena": "nije otvaran u vecernjem terminu (Bozic, ograniceno vreme; teme pokrivene drugim izvorima)",
    "oblast": "geopolitika",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "ECFR",
-   "napomena": "nije otvaran u ovom terminu (Bozic, ograniceno vreme; teme dana pokrivene drugim izvorima)",
+   "napomena": "nije otvaran u vecernjem terminu (Bozic, ograniceno vreme; teme pokrivene drugim izvorima)",
    "oblast": "geopolitika",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "Carnegie Endowment",
-   "napomena": "procitan 'A Bumpy Road Ahead for the Western Balkans' (1.12) - stariji od 3 dana",
+   "napomena": "nije otvaran u vecernjem terminu (Bozic, ograniceno vreme; teme pokrivene drugim izvorima)",
    "oblast": "geopolitika",
-   "stanje": "prazan"
+   "stanje": "nije_procitan"
   },
   {
    "izvor": "IISS",
-   "napomena": "nije otvaran u ovom terminu (Bozic, ograniceno vreme; teme dana pokrivene drugim izvorima)",
+   "napomena": "nije otvaran u vecernjem terminu (Bozic, ograniceno vreme; teme pokrivene drugim izvorima)",
    "oblast": "geopolitika",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "Security Council Report",
-   "napomena": "nije otvaran u ovom terminu (Bozic, ograniceno vreme; teme dana pokrivene drugim izvorima)",
+   "napomena": "nije otvaran u vecernjem terminu (Bozic, ograniceno vreme; teme pokrivene drugim izvorima)",
    "oblast": "geopolitika",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "Foreign Affairs",
-   "napomena": "nije otvaran u ovom terminu (Bozic, ograniceno vreme; teme dana pokrivene drugim izvorima)",
+   "napomena": "nije otvaran u vecernjem terminu (Bozic, ograniceno vreme; teme pokrivene drugim izvorima)",
    "oblast": "geopolitika",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "Foreign Policy",
-   "napomena": "nije otvaran u ovom terminu (Bozic, ograniceno vreme; teme dana pokrivene drugim izvorima)",
+   "napomena": "nije otvaran u vecernjem terminu (Bozic, ograniceno vreme; teme pokrivene drugim izvorima)",
    "oblast": "geopolitika",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "War on the Rocks",
-   "napomena": "pregled od 18.12 (samo besplatan deo) - stariji od 3 dana",
+   "napomena": "nije otvaran u vecernjem terminu (Bozic, ograniceno vreme; teme pokrivene drugim izvorima)",
    "oblast": "geopolitika",
-   "stanje": "prazan"
+   "stanje": "nije_procitan"
   },
   {
    "izvor": "Responsible Statecraft",
-   "napomena": "nije otvaran u ovom terminu (Bozic, ograniceno vreme; teme dana pokrivene drugim izvorima)",
+   "napomena": "nije otvaran u vecernjem terminu (Bozic, ograniceno vreme; teme pokrivene drugim izvorima)",
    "oblast": "geopolitika",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "The Diplomat",
-   "napomena": "nije otvaran u ovom terminu (Bozic, ograniceno vreme; teme dana pokrivene drugim izvorima)",
+   "napomena": "nije otvaran u vecernjem terminu (Bozic, ograniceno vreme; teme pokrivene drugim izvorima)",
    "oblast": "geopolitika",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "European Western Balkans",
-   "napomena": "nije otvaran u ovom terminu (Bozic, ograniceno vreme; teme dana pokrivene drugim izvorima)",
+   "napomena": "nije otvaran u vecernjem terminu (Bozic, ograniceno vreme; teme pokrivene drugim izvorima)",
    "oblast": "geopolitika",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "Al Jazeera Balkans",
-   "napomena": "nije otvaran u ovom terminu (Bozic, ograniceno vreme; teme dana pokrivene drugim izvorima)",
+   "napomena": "nije otvaran u vecernjem terminu (Bozic, ograniceno vreme; teme pokrivene drugim izvorima)",
    "oblast": "geopolitika",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "NBS",
-   "napomena": "nije otvaran u ovom terminu (Bozic, ograniceno vreme; teme dana pokrivene drugim izvorima)",
+   "napomena": "kursna lista br. 247 (samo srednji kurs)",
    "oblast": "ekonomija",
-   "stanje": "nije_procitan"
+   "stanje": "procitan"
   },
   {
    "izvor": "RZS",
-   "napomena": "nije otvaran u ovom terminu (Bozic, ograniceno vreme; teme dana pokrivene drugim izvorima)",
+   "napomena": "nije otvaran u vecernjem terminu (Bozic, ograniceno vreme; teme pokrivene drugim izvorima)",
    "oblast": "ekonomija",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "Ministarstvo finansija",
-   "napomena": "nije otvaran u ovom terminu (Bozic, ograniceno vreme; teme dana pokrivene drugim izvorima)",
+   "napomena": "nije otvaran u vecernjem terminu (Bozic, ograniceno vreme; teme pokrivene drugim izvorima)",
    "oblast": "ekonomija",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "Fiskalni savet",
-   "napomena": "nije otvaran u ovom terminu (Bozic, ograniceno vreme; teme dana pokrivene drugim izvorima)",
+   "napomena": "nije otvaran u vecernjem terminu (Bozic, ograniceno vreme; teme pokrivene drugim izvorima)",
    "oblast": "ekonomija",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "ECB",
-   "napomena": "nije otvaran u ovom terminu (Bozic, ograniceno vreme; teme dana pokrivene drugim izvorima)",
+   "napomena": "nije otvaran u vecernjem terminu (Bozic, ograniceno vreme; teme pokrivene drugim izvorima)",
    "oblast": "ekonomija",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "Eurostat",
-   "napomena": "nije otvaran u ovom terminu (Bozic, ograniceno vreme; teme dana pokrivene drugim izvorima)",
+   "napomena": "nije otvaran u vecernjem terminu (Bozic, ograniceno vreme; teme pokrivene drugim izvorima)",
    "oblast": "ekonomija",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "Fed",
-   "napomena": "nije otvaran u ovom terminu (Bozic, ograniceno vreme; teme dana pokrivene drugim izvorima)",
+   "napomena": "nije otvaran u vecernjem terminu (Bozic, ograniceno vreme; teme pokrivene drugim izvorima)",
    "oblast": "ekonomija",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "BLS",
-   "napomena": "nije otvaran u ovom terminu (Bozic, ograniceno vreme; teme dana pokrivene drugim izvorima)",
+   "napomena": "nije otvaran u vecernjem terminu (Bozic, ograniceno vreme; teme pokrivene drugim izvorima)",
    "oblast": "ekonomija",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "BEA",
-   "napomena": "nije otvaran u ovom terminu (Bozic, ograniceno vreme; teme dana pokrivene drugim izvorima)",
+   "napomena": "nije otvaran u vecernjem terminu (Bozic, ograniceno vreme; teme pokrivene drugim izvorima)",
    "oblast": "ekonomija",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "MMF",
-   "napomena": "nije otvaran u ovom terminu (Bozic, ograniceno vreme; teme dana pokrivene drugim izvorima)",
+   "napomena": "nije otvaran u vecernjem terminu (Bozic, ograniceno vreme; teme pokrivene drugim izvorima)",
    "oblast": "ekonomija",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "Svetska banka",
-   "napomena": "nije otvaran u ovom terminu (Bozic, ograniceno vreme; teme dana pokrivene drugim izvorima)",
+   "napomena": "nije otvaran u vecernjem terminu (Bozic, ograniceno vreme; teme pokrivene drugim izvorima)",
    "oblast": "ekonomija",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "IEA",
-   "napomena": "nije otvaran u ovom terminu (Bozic, ograniceno vreme; teme dana pokrivene drugim izvorima)",
+   "napomena": "nije otvaran u vecernjem terminu (Bozic, ograniceno vreme; teme pokrivene drugim izvorima)",
    "oblast": "ekonomija",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "EIA",
-   "napomena": "nije otvaran u ovom terminu (Bozic, ograniceno vreme; teme dana pokrivene drugim izvorima)",
+   "napomena": "nije otvaran u vecernjem terminu (Bozic, ograniceno vreme; teme pokrivene drugim izvorima)",
    "oblast": "ekonomija",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "OPEC",
-   "napomena": "nije otvaran u ovom terminu (Bozic, ograniceno vreme; teme dana pokrivene drugim izvorima)",
+   "napomena": "nije otvaran u vecernjem terminu (Bozic, ograniceno vreme; teme pokrivene drugim izvorima)",
    "oblast": "ekonomija",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "Reuters Business",
-   "napomena": "nije otvaran u ovom terminu (Bozic, ograniceno vreme; teme dana pokrivene drugim izvorima)",
+   "napomena": "nije otvaran u vecernjem terminu (Bozic, ograniceno vreme; teme pokrivene drugim izvorima)",
    "oblast": "ekonomija",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "Financial Times",
-   "napomena": "nije otvaran u ovom terminu (Bozic, ograniceno vreme; teme dana pokrivene drugim izvorima)",
+   "napomena": "nije otvaran u vecernjem terminu (Bozic, ograniceno vreme; teme pokrivene drugim izvorima)",
    "oblast": "ekonomija",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "Biznis.rs",
-   "napomena": "'Pet ekonomskih tema' od 21.12 - stariji od 3 dana; budzet vec unet",
+   "napomena": "pretraga bez nove vesti",
    "oblast": "ekonomija",
    "stanje": "prazan"
   },
   {
    "izvor": "Nova ekonomija",
-   "napomena": "nije otvaran u ovom terminu (Bozic, ograniceno vreme; teme dana pokrivene drugim izvorima)",
+   "napomena": "nije otvaran u vecernjem terminu (Bozic, ograniceno vreme; teme pokrivene drugim izvorima)",
    "oblast": "ekonomija",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "eKapija",
-   "napomena": "nije otvaran u ovom terminu (Bozic, ograniceno vreme; teme dana pokrivene drugim izvorima)",
+   "napomena": "nije otvaran u vecernjem terminu (Bozic, ograniceno vreme; teme pokrivene drugim izvorima)",
    "oblast": "ekonomija",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "Bloomberg Adria",
-   "napomena": "nije otvaran u ovom terminu (Bozic, ograniceno vreme; teme dana pokrivene drugim izvorima)",
+   "napomena": "Kvartalni monitor (rizici 2027)",
    "oblast": "ekonomija",
-   "stanje": "nije_procitan"
+   "stanje": "procitan"
   },
   {
    "izvor": "Fastmarkets (papir i celuloza)",
-   "napomena": "tekst o trzistu celuloze iz 2026 bez nove cene; najava Sappija (+10-12% od 1.1.2027) je od 24.11 - starija",
+   "napomena": "pretraga: samo tekst o 2026 bez novih cena",
    "oblast": "ekonomija",
    "stanje": "prazan"
   },
   {
    "izvor": "EUWID Pulp and Paper",
-   "napomena": "nije otvaran u ovom terminu (Bozic, ograniceno vreme; teme dana pokrivene drugim izvorima)",
+   "napomena": "pretraga: arhiva bez novog teksta",
    "oblast": "ekonomija",
-   "stanje": "nije_procitan"
+   "stanje": "prazan"
   },
   {
    "izvor": "PrintWeek",
-   "napomena": "nije otvaran u ovom terminu (Bozic, ograniceno vreme; teme dana pokrivene drugim izvorima)",
+   "napomena": "nije otvaran u vecernjem terminu (Bozic, ograniceno vreme; teme pokrivene drugim izvorima)",
    "oblast": "ekonomija",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "Lonely Planet",
-   "napomena": "pretraga dala samo stare tekstove (februar 2026)",
+   "napomena": "pretraga 'where to go in February 2027' nije dala njihov tekst",
    "oblast": "putovanja",
    "stanje": "prazan"
   },
   {
    "izvor": "Conde Nast Traveler",
-   "napomena": "nije otvaran u ovom terminu (Bozic, ograniceno vreme; teme dana pokrivene drugim izvorima)",
+   "napomena": "nije otvaran u vecernjem terminu (Bozic, ograniceno vreme; teme pokrivene drugim izvorima)",
    "oblast": "putovanja",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "National Geographic Travel",
-   "napomena": "procitan 'Best of the World 2027' (20.10) - nije unet, opsti godisnji izbor",
+   "napomena": "nije otvaran u vecernjem terminu (Bozic, ograniceno vreme; teme pokrivene drugim izvorima)",
    "oblast": "putovanja",
-   "stanje": "prazan"
+   "stanje": "nije_procitan"
   },
   {
    "izvor": "BBC Travel",
-   "napomena": "nije otvaran u ovom terminu (Bozic, ograniceno vreme; teme dana pokrivene drugim izvorima)",
+   "napomena": "nije otvaran u vecernjem terminu (Bozic, ograniceno vreme; teme pokrivene drugim izvorima)",
    "oblast": "putovanja",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "Guardian Travel",
-   "napomena": "nije otvaran u ovom terminu (Bozic, ograniceno vreme; teme dana pokrivene drugim izvorima)",
+   "napomena": "nije otvaran u vecernjem terminu (Bozic, ograniceno vreme; teme pokrivene drugim izvorima)",
    "oblast": "putovanja",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "Travel + Leisure",
-   "napomena": "nije otvaran u ovom terminu (Bozic, ograniceno vreme; teme dana pokrivene drugim izvorima)",
+   "napomena": "nije otvaran u vecernjem terminu (Bozic, ograniceno vreme; teme pokrivene drugim izvorima)",
    "oblast": "putovanja",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "Atlas Obscura",
-   "napomena": "nije otvaran u ovom terminu (Bozic, ograniceno vreme; teme dana pokrivene drugim izvorima)",
+   "napomena": "nije otvaran u vecernjem terminu (Bozic, ograniceno vreme; teme pokrivene drugim izvorima)",
    "oblast": "putovanja",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "The Points Guy",
-   "napomena": "nije otvaran u ovom terminu (Bozic, ograniceno vreme; teme dana pokrivene drugim izvorima)",
+   "napomena": "nije otvaran u vecernjem terminu (Bozic, ograniceno vreme; teme pokrivene drugim izvorima)",
    "oblast": "putovanja",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "Travel Magazine",
-   "napomena": "nije otvaran u ovom terminu (Bozic, ograniceno vreme; teme dana pokrivene drugim izvorima)",
+   "napomena": "nije otvaran u vecernjem terminu (Bozic, ograniceno vreme; teme pokrivene drugim izvorima)",
    "oblast": "putovanja",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "B92 Putovanja",
-   "napomena": "nije otvaran u ovom terminu (Bozic, ograniceno vreme; teme dana pokrivene drugim izvorima)",
+   "napomena": "nije otvaran u vecernjem terminu (Bozic, ograniceno vreme; teme pokrivene drugim izvorima)",
    "oblast": "putovanja",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "EX-YU Aviation News",
-   "napomena": "nije otvaran u ovom terminu (Bozic, ograniceno vreme; teme dana pokrivene drugim izvorima)",
+   "napomena": "nije otvaran u vecernjem terminu (Bozic, ograniceno vreme; teme pokrivene drugim izvorima)",
    "oblast": "putovanja",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "Tango Six",
-   "napomena": "nije otvaran u ovom terminu (Bozic, ograniceno vreme; teme dana pokrivene drugim izvorima)",
+   "napomena": "nije otvaran u vecernjem terminu (Bozic, ograniceno vreme; teme pokrivene drugim izvorima)",
    "oblast": "putovanja",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "YUTA",
-   "napomena": "nije otvaran u ovom terminu (Bozic, ograniceno vreme; teme dana pokrivene drugim izvorima)",
+   "napomena": "nije otvaran u vecernjem terminu (Bozic, ograniceno vreme; teme pokrivene drugim izvorima)",
    "oblast": "putovanja",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "MSP Srbije - putna upozorenja",
-   "napomena": "nije otvaran u ovom terminu (Bozic, ograniceno vreme; teme dana pokrivene drugim izvorima)",
+   "napomena": "nije otvaran u vecernjem terminu (Bozic, ograniceno vreme; teme pokrivene drugim izvorima)",
    "oblast": "putovanja",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "Jungle Tribe",
-   "napomena": "Mauricijus Nova godina; Singapur-Bali (polazak 25.12) nije unet jer je vec krenuo",
+   "napomena": "nije otvaran u vecernjem terminu (Bozic, ograniceno vreme; teme pokrivene drugim izvorima)",
    "oblast": "ponude",
-   "stanje": "procitan"
+   "stanje": "nije_procitan"
   },
   {
    "izvor": "GlobeTracker",
-   "napomena": "nije otvaran u ovom terminu (Bozic, ograniceno vreme; teme dana pokrivene drugim izvorima)",
+   "napomena": "nije otvaran u vecernjem terminu (Bozic, ograniceno vreme; teme pokrivene drugim izvorima)",
    "oblast": "ponude",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "Your Way",
-   "napomena": "nije otvaran u ovom terminu (Bozic, ograniceno vreme; teme dana pokrivene drugim izvorima)",
+   "napomena": "nije otvaran u vecernjem terminu (Bozic, ograniceno vreme; teme pokrivene drugim izvorima)",
    "oblast": "ponude",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "Kontiki",
-   "napomena": "pretraga bez aktuelne ponude",
+   "napomena": "robots.txt nije mogao da se procita",
    "oblast": "ponude",
-   "stanje": "prazan"
+   "stanje": "nije_procitan"
   },
   {
    "izvor": "Filip Travel",
-   "napomena": "nije otvaran u ovom terminu (Bozic, ograniceno vreme; teme dana pokrivene drugim izvorima)",
+   "napomena": "nije otvaran u vecernjem terminu (Bozic, ograniceno vreme; teme pokrivene drugim izvorima)",
    "oblast": "ponude",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "Odeon World Travel",
-   "napomena": "nije otvaran u ovom terminu (Bozic, ograniceno vreme; teme dana pokrivene drugim izvorima)",
+   "napomena": "nije otvaran u vecernjem terminu (Bozic, ograniceno vreme; teme pokrivene drugim izvorima)",
    "oblast": "ponude",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "Fantast",
-   "napomena": "nije otvaran u ovom terminu (Bozic, ograniceno vreme; teme dana pokrivene drugim izvorima)",
+   "napomena": "nije otvaran u vecernjem terminu (Bozic, ograniceno vreme; teme pokrivene drugim izvorima)",
    "oblast": "ponude",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "Travelland",
-   "napomena": "nije otvaran u ovom terminu (Bozic, ograniceno vreme; teme dana pokrivene drugim izvorima)",
+   "napomena": "nije otvaran u vecernjem terminu (Bozic, ograniceno vreme; teme pokrivene drugim izvorima)",
    "oblast": "ponude",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "Big Blue",
-   "napomena": "pretraga dala samo stari PDF",
-   "oblast": "ponude",
-   "stanje": "prazan"
-  },
-  {
-   "izvor": "Argus Tours",
-   "napomena": "nije otvaran u ovom terminu (Bozic, ograniceno vreme; teme dana pokrivene drugim izvorima)",
+   "napomena": "nije otvaran u vecernjem terminu (Bozic, ograniceno vreme; teme pokrivene drugim izvorima)",
    "oblast": "ponude",
    "stanje": "nije_procitan"
   },
   {
+   "izvor": "Argus Tours",
+   "napomena": "naslovna: samo evropske destinacije",
+   "oblast": "ponude",
+   "stanje": "prazan"
+  },
+  {
    "izvor": "Ponte Travel",
-   "napomena": "nije otvaran u ovom terminu (Bozic, ograniceno vreme; teme dana pokrivene drugim izvorima)",
+   "napomena": "nije otvaran u vecernjem terminu (Bozic, ograniceno vreme; teme pokrivene drugim izvorima)",
    "oblast": "ponude",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "Robinson Adventure Team",
-   "napomena": "nije otvaran u ovom terminu (Bozic, ograniceno vreme; teme dana pokrivene drugim izvorima)",
+   "napomena": "nije otvaran u vecernjem terminu (Bozic, ograniceno vreme; teme pokrivene drugim izvorima)",
    "oblast": "ponude",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "1A Travel",
-   "napomena": "nije otvaran u ovom terminu (Bozic, ograniceno vreme; teme dana pokrivene drugim izvorima)",
+   "napomena": "nije otvaran u vecernjem terminu (Bozic, ograniceno vreme; teme pokrivene drugim izvorima)",
    "oblast": "ponude",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "Viva Travel",
-   "napomena": "nije otvaran u ovom terminu (Bozic, ograniceno vreme; teme dana pokrivene drugim izvorima)",
+   "napomena": "nije otvaran u vecernjem terminu (Bozic, ograniceno vreme; teme pokrivene drugim izvorima)",
    "oblast": "ponude",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "Dreamland",
-   "napomena": "pretraga dala samo cenovnike za 2025-2026 sa proslim polascima",
+   "napomena": "Maldivi od 2.399 EUR vec u listi (20.12); strana skracena, nista novo nije uneto",
    "oblast": "ponude",
    "stanje": "prazan"
   },
   {
    "izvor": "Manga Trip",
-   "napomena": "nije otvaran u ovom terminu (Bozic, ograniceno vreme; teme dana pokrivene drugim izvorima)",
-   "oblast": "ponude",
-   "stanje": "nije_procitan"
-  },
-  {
-   "izvor": "Air Serbia",
-   "napomena": "nove linije 2027 vec objavljene u oktobru; nema nove ponude",
+   "napomena": "Indokina 01.02.2027 vec u listi; cena na naslovnoj nije navedena",
    "oblast": "ponude",
    "stanje": "prazan"
   },
   {
+   "izvor": "Air Serbia",
+   "napomena": "nije otvaran u vecernjem terminu (Bozic, ograniceno vreme; teme pokrivene drugim izvorima)",
+   "oblast": "ponude",
+   "stanje": "nije_procitan"
+  },
+  {
    "izvor": "Turkish Airlines",
-   "napomena": "nije otvaran u ovom terminu (Bozic, ograniceno vreme; teme dana pokrivene drugim izvorima)",
+   "napomena": "nije otvaran u vecernjem terminu (Bozic, ograniceno vreme; teme pokrivene drugim izvorima)",
    "oblast": "ponude",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "Qatar Airways",
-   "napomena": "nije otvaran u ovom terminu (Bozic, ograniceno vreme; teme dana pokrivene drugim izvorima)",
+   "napomena": "nije otvaran u vecernjem terminu (Bozic, ograniceno vreme; teme pokrivene drugim izvorima)",
    "oblast": "ponude",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "Emirates",
-   "napomena": "nije otvaran u ovom terminu (Bozic, ograniceno vreme; teme dana pokrivene drugim izvorima)",
+   "napomena": "nije otvaran u vecernjem terminu (Bozic, ograniceno vreme; teme pokrivene drugim izvorima)",
    "oblast": "ponude",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "flydubai",
-   "napomena": "nije otvaran u ovom terminu (Bozic, ograniceno vreme; teme dana pokrivene drugim izvorima)",
+   "napomena": "nije otvaran u vecernjem terminu (Bozic, ograniceno vreme; teme pokrivene drugim izvorima)",
    "oblast": "ponude",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "Etihad",
-   "napomena": "nije otvaran u ovom terminu (Bozic, ograniceno vreme; teme dana pokrivene drugim izvorima)",
+   "napomena": "nije otvaran u vecernjem terminu (Bozic, ograniceno vreme; teme pokrivene drugim izvorima)",
    "oblast": "ponude",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "Wizz Air",
-   "napomena": "nije otvaran u ovom terminu (Bozic, ograniceno vreme; teme dana pokrivene drugim izvorima)",
+   "napomena": "nije otvaran u vecernjem terminu (Bozic, ograniceno vreme; teme pokrivene drugim izvorima)",
    "oblast": "ponude",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "Harvard Business Review",
-   "napomena": "pretraga nije dala nov tekst iz decembra sa datumom",
+   "napomena": "tri decembarska teksta vec u listi",
    "oblast": "razvoj",
    "stanje": "prazan"
   },
   {
    "izvor": "McKinsey Insights",
-   "napomena": "nije otvaran u ovom terminu (Bozic, ograniceno vreme; teme dana pokrivene drugim izvorima)",
+   "napomena": "nije otvaran u vecernjem terminu (Bozic, ograniceno vreme; teme pokrivene drugim izvorima)",
    "oblast": "razvoj",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "MIT Sloan Management Review",
-   "napomena": "nije otvaran u ovom terminu (Bozic, ograniceno vreme; teme dana pokrivene drugim izvorima)",
+   "napomena": "nije otvaran u vecernjem terminu (Bozic, ograniceno vreme; teme pokrivene drugim izvorima)",
    "oblast": "razvoj",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "Knowledge at Wharton",
-   "napomena": "nije otvaran u ovom terminu (Bozic, ograniceno vreme; teme dana pokrivene drugim izvorima)",
+   "napomena": "nije otvaran u vecernjem terminu (Bozic, ograniceno vreme; teme pokrivene drugim izvorima)",
    "oblast": "razvoj",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "Stanford GSB Insights",
-   "napomena": "nije otvaran u ovom terminu (Bozic, ograniceno vreme; teme dana pokrivene drugim izvorima)",
+   "napomena": "nije otvaran u vecernjem terminu (Bozic, ograniceno vreme; teme pokrivene drugim izvorima)",
    "oblast": "razvoj",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "Behavioral Scientist",
-   "napomena": "RSS: poslednji tekst 15.10.2026, nista u 30 dana",
+   "napomena": "nije otvaran u vecernjem terminu (Bozic, ograniceno vreme; teme pokrivene drugim izvorima)",
    "oblast": "razvoj",
-   "stanje": "prazan"
+   "stanje": "nije_procitan"
   },
   {
    "izvor": "Greater Good",
-   "napomena": "RSS (kopija od 26.10) bez novijih tekstova",
+   "napomena": "nije otvaran u vecernjem terminu (Bozic, ograniceno vreme; teme pokrivene drugim izvorima)",
    "oblast": "razvoj",
-   "stanje": "prazan"
+   "stanje": "nije_procitan"
   },
   {
    "izvor": "Farnam Street",
-   "napomena": "nije otvaran u ovom terminu (Bozic, ograniceno vreme; teme dana pokrivene drugim izvorima)",
+   "napomena": "nije otvaran u vecernjem terminu (Bozic, ograniceno vreme; teme pokrivene drugim izvorima)",
    "oblast": "razvoj",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "James Clear",
-   "napomena": "nije otvaran u ovom terminu (Bozic, ograniceno vreme; teme dana pokrivene drugim izvorima)",
+   "napomena": "nije otvaran u vecernjem terminu (Bozic, ograniceno vreme; teme pokrivene drugim izvorima)",
    "oblast": "razvoj",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "Cal Newport",
-   "napomena": "nije otvaran u ovom terminu (Bozic, ograniceno vreme; teme dana pokrivene drugim izvorima)",
+   "napomena": "nije otvaran u vecernjem terminu (Bozic, ograniceno vreme; teme pokrivene drugim izvorima)",
    "oblast": "razvoj",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "Big Think",
-   "napomena": "nije otvaran u ovom terminu (Bozic, ograniceno vreme; teme dana pokrivene drugim izvorima)",
+   "napomena": "nije otvaran u vecernjem terminu (Bozic, ograniceno vreme; teme pokrivene drugim izvorima)",
    "oblast": "razvoj",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "Psyche",
-   "napomena": "nije otvaran u ovom terminu (Bozic, ograniceno vreme; teme dana pokrivene drugim izvorima)",
+   "napomena": "nije otvaran u vecernjem terminu (Bozic, ograniceno vreme; teme pokrivene drugim izvorima)",
    "oblast": "razvoj",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "Harvard Program on Negotiation",
-   "napomena": "pretraga nije dala nov tekst sa datumom",
+   "napomena": "stranica sa oznakom 'in negotiation' bila je kopija od 08.10; nista iz decembra",
    "oblast": "komunikacija",
    "stanje": "prazan"
   },
   {
    "izvor": "Black Swan Group",
-   "napomena": "nije otvaran u ovom terminu (Bozic, ograniceno vreme; teme dana pokrivene drugim izvorima)",
+   "napomena": "nije otvaran u vecernjem terminu (Bozic, ograniceno vreme; teme pokrivene drugim izvorima)",
    "oblast": "komunikacija",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "Kellogg Insight",
-   "napomena": "pretraga dala samo strane sa spiskovima bez datuma",
+   "napomena": "nije otvaran u vecernjem terminu (Bozic, ograniceno vreme; teme pokrivene drugim izvorima)",
    "oblast": "komunikacija",
-   "stanje": "prazan"
+   "stanje": "nije_procitan"
   },
   {
    "izvor": "Think Fast Talk Smart (Stanford)",
-   "napomena": "nije otvaran u ovom terminu (Bozic, ograniceno vreme; teme dana pokrivene drugim izvorima)",
+   "napomena": "nije otvaran u vecernjem terminu (Bozic, ograniceno vreme; teme pokrivene drugim izvorima)",
    "oblast": "komunikacija",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "Center for Creative Leadership",
-   "napomena": "nije otvaran u ovom terminu (Bozic, ograniceno vreme; teme dana pokrivene drugim izvorima)",
+   "napomena": "nije otvaran u vecernjem terminu (Bozic, ograniceno vreme; teme pokrivene drugim izvorima)",
    "oblast": "komunikacija",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "Gallup Workplace",
-   "napomena": "nije otvaran u ovom terminu (Bozic, ograniceno vreme; teme dana pokrivene drugim izvorima)",
+   "napomena": "nije otvaran u vecernjem terminu (Bozic, ograniceno vreme; teme pokrivene drugim izvorima)",
    "oblast": "komunikacija",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "First Round Review",
-   "napomena": "nije otvaran u ovom terminu (Bozic, ograniceno vreme; teme dana pokrivene drugim izvorima)",
+   "napomena": "nije otvaran u vecernjem terminu (Bozic, ograniceno vreme; teme pokrivene drugim izvorima)",
    "oblast": "komunikacija",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "Radical Candor",
-   "napomena": "nije otvaran u ovom terminu (Bozic, ograniceno vreme; teme dana pokrivene drugim izvorima)",
+   "napomena": "nije otvaran u vecernjem terminu (Bozic, ograniceno vreme; teme pokrivene drugim izvorima)",
    "oblast": "komunikacija",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "Admired Leadership",
-   "napomena": "nije otvaran u ovom terminu (Bozic, ograniceno vreme; teme dana pokrivene drugim izvorima)",
+   "napomena": "nije otvaran u vecernjem terminu (Bozic, ograniceno vreme; teme pokrivene drugim izvorima)",
    "oblast": "komunikacija",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "Duarte",
-   "napomena": "nije otvaran u ovom terminu (Bozic, ograniceno vreme; teme dana pokrivene drugim izvorima)",
+   "napomena": "nije otvaran u vecernjem terminu (Bozic, ograniceno vreme; teme pokrivene drugim izvorima)",
    "oblast": "komunikacija",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "Six Minutes",
-   "napomena": "nije otvaran u ovom terminu (Bozic, ograniceno vreme; teme dana pokrivene drugim izvorima)",
+   "napomena": "nije otvaran u vecernjem terminu (Bozic, ograniceno vreme; teme pokrivene drugim izvorima)",
    "oblast": "komunikacija",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "Toastmasters Magazine",
-   "napomena": "nije otvaran u ovom terminu (Bozic, ograniceno vreme; teme dana pokrivene drugim izvorima)",
+   "napomena": "nije otvaran u vecernjem terminu (Bozic, ograniceno vreme; teme pokrivene drugim izvorima)",
    "oblast": "komunikacija",
    "stanje": "nije_procitan"
   },
   {
-   "izvor": "Gulf News",
-   "napomena": "van registra; Tramp o Iranu i pregled 23.12",
-   "oblast": "svet",
-   "stanje": "procitan"
-  },
-  {
-   "izvor": "Anadolu Agency",
-   "napomena": "van registra; primirje i Kremlj",
-   "oblast": "svet",
-   "stanje": "procitan"
-  },
-  {
-   "izvor": "Times of Israel",
-   "napomena": "van registra",
-   "oblast": "svet",
-   "stanje": "procitan"
-  },
-  {
-   "izvor": "Outlook India",
-   "napomena": "van registra",
-   "oblast": "svet",
-   "stanje": "procitan"
-  },
-  {
-   "izvor": "Kyiv Independent",
-   "napomena": "van registra",
-   "oblast": "svet",
-   "stanje": "procitan"
-  },
-  {
-   "izvor": "CBS News",
-   "napomena": "van registra; isto kao AP, nije posebno upisano",
-   "oblast": "svet",
-   "stanje": "procitan"
-  },
-  {
-   "izvor": "Breitbart",
-   "napomena": "sajt vratio gresku",
-   "oblast": "svet",
-   "stanje": "nije_procitan"
-  },
-  {
-   "izvor": "Mondo",
-   "napomena": "van registra; Djukanovic o hapsenjima",
-   "oblast": "srbija",
-   "stanje": "procitan"
-  },
-  {
-   "izvor": "RTV SLO",
-   "napomena": "van registra",
-   "oblast": "srbija",
-   "stanje": "procitan"
-  },
-  {
-   "izvor": "Euronews",
-   "napomena": "januar 2027",
-   "oblast": "putovanja",
-   "stanje": "procitan"
-  },
-  {
-   "izvor": "In Your Pocket",
-   "napomena": "zima 2027",
-   "oblast": "putovanja",
-   "stanje": "procitan"
-  },
-  {
-   "izvor": "Afar",
-   "napomena": "tekst iz 2025, zastareo",
-   "oblast": "putovanja",
-   "stanje": "prazan"
-  },
-  {
-   "izvor": "Travelland",
-   "napomena": "preko Kurira",
+   "izvor": "Disko Drugar",
+   "napomena": "strana skracena; cene (Zanzibar 1.399, Tajland 2.099, Maldivi 1.799 EUR) nisu procitane doslovno, pa nisu unete",
    "oblast": "ponude",
+   "stanje": "prazan"
+  },
+  {
+   "izvor": "iTravel",
+   "napomena": "Maldivi januar 2.648 EUR vec u listi",
+   "oblast": "ponude",
+   "stanje": "prazan"
+  },
+  {
+   "izvor": "Newsmax Balkans",
+   "napomena": "van registra; Dimitrovgrad",
+   "oblast": "srbija",
    "stanje": "procitan"
   },
   {
-   "izvor": "021.rs",
-   "napomena": "Becki institut (Beta)",
-   "oblast": "ekonomija",
+   "izvor": "Nas portal",
+   "napomena": "van registra; sastanak SL",
+   "oblast": "srbija",
    "stanje": "procitan"
   },
   {
-   "izvor": "NBS (kursna lista)",
-   "napomena": "strana NBS ne prikazuje tabelu bez skripte; kursevi i pokazatelji preneti od 24.12",
-   "oblast": "ekonomija",
+   "izvor": "nistv.rs",
+   "napomena": "van registra; prenosi Informer",
+   "oblast": "srbija",
+   "stanje": "procitan"
+  },
+  {
+   "izvor": "Gulf News",
+   "napomena": "van registra; live blog i pregled 300 dana",
+   "oblast": "svet",
+   "stanje": "procitan"
+  },
+  {
+   "izvor": "The Peninsula, Khaleej Times (WAM), The National",
+   "napomena": "van registra; Al Shamal",
+   "oblast": "svet",
+   "stanje": "procitan"
+  },
+  {
+   "izvor": "Albawaba",
+   "napomena": "greska pri citanju",
+   "oblast": "svet",
    "stanje": "nije_procitan"
   },
   {
-   "izvor": "Podkasti (Huberman, Diary of a CEO, HBR IdeaCast)",
-   "napomena": "pretrage dale samo strane kanala bez datuma epizoda; nijedna epizoda nije uneta",
-   "oblast": "razvoj",
-   "stanje": "prazan"
+   "izvor": "CTV News (AP)",
+   "napomena": "dobijen samo naslov i uvod (25.12, 'Russian attack kills 2'), telo teksta nije procitano",
+   "oblast": "svet",
+   "stanje": "nije_procitan"
+  },
+  {
+   "izvor": "Anadolu",
+   "napomena": "van registra; primirje i Tramp o Iranu - starije od vec unetog, nije uneto",
+   "oblast": "svet",
+   "stanje": "procitan"
+  },
+  {
+   "izvor": "Tanjug (ekonomija)",
+   "napomena": "Arsic",
+   "oblast": "ekonomija",
+   "stanje": "procitan"
+  },
+  {
+   "izvor": "Otta, The Edited Traveler",
+   "napomena": "van registra; februar 2027",
+   "oblast": "putovanja",
+   "stanje": "procitan"
   }
  ],
  "rezime": "",
  "tumacenja": [],
- "ukupno": 1180
+ "ukupno": 1187
 }
