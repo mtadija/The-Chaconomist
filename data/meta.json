@@ -20,23 +20,23 @@
  },
  "nove_po_oblasti": {
   "ekonomija": 1,
-  "geopolitika": 0,
-  "komunikacija": 1,
-  "ponude": 0,
-  "putovanja": 0,
-  "razvoj": 0,
-  "srbija": 0,
-  "svet": 3
+  "geopolitika": 1,
+  "komunikacija": 0,
+  "ponude": 1,
+  "putovanja": 1,
+  "razvoj": 1,
+  "srbija": 1,
+  "svet": 0
  },
- "osvezeno": "2026-12-26T18:00:00+01:00",
+ "osvezeno": "2026-12-27T08:30:00+01:00",
  "po_oblasti": {
-  "ekonomija": 211,
-  "geopolitika": 132,
+  "ekonomija": 212,
+  "geopolitika": 133,
   "komunikacija": 113,
-  "ponude": 84,
-  "putovanja": 89,
-  "razvoj": 123,
-  "srbija": 219,
+  "ponude": 85,
+  "putovanja": 90,
+  "razvoj": 124,
+  "srbija": 220,
   "svet": 237
  },
  "pocetak": "2026-11-27T15:00:00+01:00",
@@ -80,901 +80,931 @@
  ],
  "pokrivenost": [
   {
-   "izvor": "N1",
-   "napomena": "tekstovi o izbornoj tisini (24.12) i atmosferi pred izbore vec u listi",
-   "oblast": "srbija",
-   "stanje": "procitan"
-  },
-  {
-   "izvor": "Nova",
-   "napomena": "tekst o pocetku izborne tisine vec u listi; tekst Nedeljkov (Crta) nije mogao da se otvori",
-   "oblast": "srbija",
-   "stanje": "procitan"
-  },
-  {
-   "izvor": "Danas",
-   "napomena": "pretraga je vratila samo tekst iz 2017; tekst za 2026. nije nadjen",
-   "oblast": "srbija",
-   "stanje": "nije_procitan"
-  },
-  {
-   "izvor": "B92",
-   "napomena": "saopstenje Studentskog pokreta uneto kao dopuna",
-   "oblast": "srbija",
-   "stanje": "procitan"
-  },
-  {
-   "izvor": "Kurir",
-   "napomena": "nezvanicna lista ministara uneta kao dopuna",
-   "oblast": "srbija",
-   "stanje": "procitan"
-  },
-  {
-   "izvor": "Informer",
-   "napomena": "procitan tekst iz hronike (23.12), nije unet",
-   "oblast": "srbija",
-   "stanje": "procitan"
-  },
-  {
-   "izvor": "021.rs",
-   "napomena": "servisni tekst o izbornoj tisini, nista novo",
-   "oblast": "srbija",
-   "stanje": "procitan"
-  },
-  {
    "izvor": "RTS",
-   "napomena": "vecernji termin: izvor nije pojedinacno pregledan (oblast pokrivena opstim pretragama)",
+   "napomena": "pretraga nije dala danasnji tekst RTS-a o izborima",
    "oblast": "srbija",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "Tanjug",
-   "napomena": "vecernji termin: izvor nije pojedinacno pregledan (oblast pokrivena opstim pretragama)",
+   "napomena": "tekstovi Tanjuga preko K1 info i Alo uneti u pokrivanje izbornog zapisa",
    "oblast": "srbija",
-   "stanje": "nije_procitan"
+   "stanje": "procitan"
   },
   {
    "izvor": "Beta",
-   "napomena": "vecernji termin: izvor nije pojedinacno pregledan (oblast pokrivena opstim pretragama)",
+   "napomena": "nije pregledan u ovom terminu (obim: prioritet su dali izbori u Srbiji i kupci)",
    "oblast": "srbija",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "FoNet",
-   "napomena": "vecernji termin: izvor nije pojedinacno pregledan (oblast pokrivena opstim pretragama)",
+   "napomena": "nije pregledan u ovom terminu (obim: prioritet su dali izbori u Srbiji i kupci)",
+   "oblast": "srbija",
+   "stanje": "nije_procitan"
+  },
+  {
+   "izvor": "N1",
+   "napomena": "jutarnji blog o izborima unet u pokrivanje",
+   "oblast": "srbija",
+   "stanje": "procitan"
+  },
+  {
+   "izvor": "Nova",
+   "napomena": "jutarnji blog procitan preko Naslovi.net (original nova.rs nije otvaran)",
+   "oblast": "srbija",
+   "stanje": "procitan"
+  },
+  {
+   "izvor": "Danas",
+   "napomena": "pretraga je vratila starije tekstove; danasnji izborni tekst nije nadjen",
    "oblast": "srbija",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "Radar",
-   "napomena": "vecernji termin: izvor nije pojedinacno pregledan (oblast pokrivena opstim pretragama)",
+   "napomena": "nije pregledan u ovom terminu (obim: prioritet su dali izbori u Srbiji i kupci)",
    "oblast": "srbija",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "Vreme",
-   "napomena": "vecernji termin: izvor nije pojedinacno pregledan (oblast pokrivena opstim pretragama)",
+   "napomena": "nije pregledan u ovom terminu (obim: prioritet su dali izbori u Srbiji i kupci)",
    "oblast": "srbija",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "Politika",
-   "napomena": "vecernji termin: izvor nije pojedinacno pregledan (oblast pokrivena opstim pretragama)",
+   "napomena": "nije pregledan u ovom terminu (obim: prioritet su dali izbori u Srbiji i kupci)",
    "oblast": "srbija",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "Vecernje novosti",
-   "napomena": "vecernji termin: izvor nije pojedinacno pregledan (oblast pokrivena opstim pretragama)",
+   "napomena": "pretraga je vratila tekstove sa ranijih izbora",
    "oblast": "srbija",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "NIN",
-   "napomena": "vecernji termin: izvor nije pojedinacno pregledan (oblast pokrivena opstim pretragama)",
+   "napomena": "nije pregledan u ovom terminu (obim: prioritet su dali izbori u Srbiji i kupci)",
    "oblast": "srbija",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "Blic",
-   "napomena": "vecernji termin: izvor nije pojedinacno pregledan (oblast pokrivena opstim pretragama)",
+   "napomena": "nije pregledan u ovom terminu (obim: prioritet su dali izbori u Srbiji i kupci)",
+   "oblast": "srbija",
+   "stanje": "nije_procitan"
+  },
+  {
+   "izvor": "B92",
+   "napomena": "jutarnji blog o izborima unet u pokrivanje",
+   "oblast": "srbija",
+   "stanje": "procitan"
+  },
+  {
+   "izvor": "Kurir",
+   "napomena": "jutarnji blog o izborima - glavni izvor zapisa",
+   "oblast": "srbija",
+   "stanje": "procitan"
+  },
+  {
+   "izvor": "Informer",
+   "napomena": "pretraga je vratila samo starije tekstove (bojkot, kampanja), danasnji tekst nije nadjen",
    "oblast": "srbija",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "Euronews Srbija",
-   "napomena": "vecernji termin: izvor nije pojedinacno pregledan (oblast pokrivena opstim pretragama)",
+   "napomena": "nije pregledan u ovom terminu (obim: prioritet su dali izbori u Srbiji i kupci)",
    "oblast": "srbija",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "BIRN / Balkan Insight",
-   "napomena": "vecernji termin: izvor nije pojedinacno pregledan (oblast pokrivena opstim pretragama)",
+   "napomena": "nije pregledan u ovom terminu (obim: prioritet su dali izbori u Srbiji i kupci)",
    "oblast": "srbija",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "KRIK",
-   "napomena": "vecernji termin: izvor nije pojedinacno pregledan (oblast pokrivena opstim pretragama)",
+   "napomena": "nije pregledan u ovom terminu (obim: prioritet su dali izbori u Srbiji i kupci)",
    "oblast": "srbija",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "CINS",
-   "napomena": "vecernji termin: izvor nije pojedinacno pregledan (oblast pokrivena opstim pretragama)",
+   "napomena": "nije pregledan u ovom terminu (obim: prioritet su dali izbori u Srbiji i kupci)",
    "oblast": "srbija",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "Insajder",
-   "napomena": "vecernji termin: izvor nije pojedinacno pregledan (oblast pokrivena opstim pretragama)",
+   "napomena": "nije pregledan u ovom terminu (obim: prioritet su dali izbori u Srbiji i kupci)",
    "oblast": "srbija",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "BBC na srpskom",
-   "napomena": "vecernji termin: izvor nije pojedinacno pregledan (oblast pokrivena opstim pretragama)",
+   "napomena": "nije pregledan u ovom terminu (obim: prioritet su dali izbori u Srbiji i kupci)",
    "oblast": "srbija",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "Radio Slobodna Evropa",
-   "napomena": "vecernji termin: izvor nije pojedinacno pregledan (oblast pokrivena opstim pretragama)",
+   "napomena": "nije pregledan u ovom terminu (obim: prioritet su dali izbori u Srbiji i kupci)",
+   "oblast": "srbija",
+   "stanje": "nije_procitan"
+  },
+  {
+   "izvor": "021.rs",
+   "napomena": "nije pregledan u ovom terminu (obim: prioritet su dali izbori u Srbiji i kupci)",
    "oblast": "srbija",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "Istinomer",
-   "napomena": "vecernji termin: izvor nije pojedinacno pregledan (oblast pokrivena opstim pretragama)",
+   "napomena": "nije pregledan u ovom terminu (obim: prioritet su dali izbori u Srbiji i kupci)",
    "oblast": "srbija",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "TV Pink",
-   "napomena": "vecernji termin: izvor nije pojedinacno pregledan (oblast pokrivena opstim pretragama)",
+   "napomena": "nije pregledan u ovom terminu (obim: prioritet su dali izbori u Srbiji i kupci)",
    "oblast": "srbija",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "Prva",
-   "napomena": "vecernji termin: izvor nije pojedinacno pregledan (oblast pokrivena opstim pretragama)",
+   "napomena": "nije pregledan u ovom terminu (obim: prioritet su dali izbori u Srbiji i kupci)",
    "oblast": "srbija",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "Happy",
-   "napomena": "vecernji termin: izvor nije pojedinacno pregledan (oblast pokrivena opstim pretragama)",
+   "napomena": "nije pregledan u ovom terminu (obim: prioritet su dali izbori u Srbiji i kupci)",
    "oblast": "srbija",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "Alo",
-   "napomena": "vecernji termin: izvor nije pojedinacno pregledan (oblast pokrivena opstim pretragama)",
+   "napomena": "agencijski tekst o pocetku izbora unet u pokrivanje",
    "oblast": "srbija",
-   "stanje": "nije_procitan"
+   "stanje": "procitan"
   },
   {
    "izvor": "Telegraf",
-   "napomena": "vecernji termin: izvor nije pojedinacno pregledan (oblast pokrivena opstim pretragama)",
+   "napomena": "jutarnji blog o izborima unet u pokrivanje",
    "oblast": "srbija",
-   "stanje": "nije_procitan"
+   "stanje": "procitan"
   },
   {
    "izvor": "Vlada Srbije",
-   "napomena": "vecernji termin: izvor nije pojedinacno pregledan (oblast pokrivena opstim pretragama)",
+   "napomena": "nije pregledan u ovom terminu (obim: prioritet su dali izbori u Srbiji i kupci)",
    "oblast": "srbija",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "Predsednik Republike",
-   "napomena": "vecernji termin: izvor nije pojedinacno pregledan (oblast pokrivena opstim pretragama)",
+   "napomena": "nije pregledan u ovom terminu (obim: prioritet su dali izbori u Srbiji i kupci)",
    "oblast": "srbija",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "Narodna skupstina",
-   "napomena": "vecernji termin: izvor nije pojedinacno pregledan (oblast pokrivena opstim pretragama)",
+   "napomena": "nije pregledan u ovom terminu (obim: prioritet su dali izbori u Srbiji i kupci)",
    "oblast": "srbija",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "RIK",
-   "napomena": "vecernji termin: izvor nije pojedinacno pregledan (oblast pokrivena opstim pretragama)",
+   "napomena": "nije pregledan u ovom terminu (obim: prioritet su dali izbori u Srbiji i kupci)",
    "oblast": "srbija",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "Reuters",
-   "napomena": "preko RFE/RL i EnergyNow",
+   "napomena": "RTE tekst (agencijski) o izborima u Srbiji odbijen pri citanju (greska sajta)",
    "oblast": "svet",
-   "stanje": "procitan"
+   "stanje": "nije_procitan"
+  },
+  {
+   "izvor": "AP",
+   "napomena": "tekst AP o Kosovu (24.12) vec u listi; nista novije nije otvarano",
+   "oblast": "svet",
+   "stanje": "nije_procitan"
   },
   {
    "izvor": "AFP",
-   "napomena": "preko RFE/RL",
+   "napomena": "preko Malay Mail i Taipei Times - dopuna zapisa o nastavku ruskih udara",
    "oblast": "svet",
    "stanje": "procitan"
   },
   {
    "izvor": "BBC News",
-   "napomena": "preko AOL",
-   "oblast": "svet",
-   "stanje": "procitan"
-  },
-  {
-   "izvor": "Al Jazeera English",
-   "napomena": "",
-   "oblast": "svet",
-   "stanje": "procitan"
-  },
-  {
-   "izvor": "AP",
-   "napomena": "vecernji termin: izvor nije pojedinacno pregledan (oblast pokrivena opstim pretragama)",
+   "napomena": "nije pregledan u ovom terminu (obim: prioritet su dali izbori u Srbiji i kupci)",
    "oblast": "svet",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "Deutsche Welle",
-   "napomena": "vecernji termin: izvor nije pojedinacno pregledan (oblast pokrivena opstim pretragama)",
+   "napomena": "nije pregledan u ovom terminu (obim: prioritet su dali izbori u Srbiji i kupci)",
    "oblast": "svet",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "France 24",
-   "napomena": "vecernji termin: izvor nije pojedinacno pregledan (oblast pokrivena opstim pretragama)",
+   "napomena": "nije pregledan u ovom terminu (obim: prioritet su dali izbori u Srbiji i kupci)",
    "oblast": "svet",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "The Guardian",
-   "napomena": "vecernji termin: izvor nije pojedinacno pregledan (oblast pokrivena opstim pretragama)",
+   "napomena": "nije pregledan u ovom terminu (obim: prioritet su dali izbori u Srbiji i kupci)",
    "oblast": "svet",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "Wall Street Journal",
-   "napomena": "vecernji termin: izvor nije pojedinacno pregledan (oblast pokrivena opstim pretragama)",
+   "napomena": "nije pregledan u ovom terminu (obim: prioritet su dali izbori u Srbiji i kupci)",
    "oblast": "svet",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "Fox News",
-   "napomena": "vecernji termin: izvor nije pojedinacno pregledan (oblast pokrivena opstim pretragama)",
+   "napomena": "nije pregledan u ovom terminu (obim: prioritet su dali izbori u Srbiji i kupci)",
    "oblast": "svet",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "Politico Europe",
-   "napomena": "vecernji termin: izvor nije pojedinacno pregledan (oblast pokrivena opstim pretragama)",
+   "napomena": "nije pregledan u ovom terminu (obim: prioritet su dali izbori u Srbiji i kupci)",
    "oblast": "svet",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "Euronews",
-   "napomena": "vecernji termin: izvor nije pojedinacno pregledan (oblast pokrivena opstim pretragama)",
+   "napomena": "nije pregledan u ovom terminu (obim: prioritet su dali izbori u Srbiji i kupci)",
+   "oblast": "svet",
+   "stanje": "nije_procitan"
+  },
+  {
+   "izvor": "Al Jazeera English",
+   "napomena": "nije pregledan u ovom terminu (obim: prioritet su dali izbori u Srbiji i kupci)",
    "oblast": "svet",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "Xinhua",
-   "napomena": "vecernji termin: izvor nije pojedinacno pregledan (oblast pokrivena opstim pretragama)",
+   "napomena": "nije pregledan u ovom terminu (obim: prioritet su dali izbori u Srbiji i kupci)",
    "oblast": "svet",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "TASS",
-   "napomena": "vecernji termin: izvor nije pojedinacno pregledan (oblast pokrivena opstim pretragama)",
+   "napomena": "nije pregledan u ovom terminu (obim: prioritet su dali izbori u Srbiji i kupci)",
    "oblast": "svet",
    "stanje": "nije_procitan"
   },
   {
-   "izvor": "Chatham House",
-   "napomena": "'The world in 2027' od 14.12, starije od 3 dana",
-   "oblast": "geopolitika",
-   "stanje": "prazan"
-  },
-  {
-   "izvor": "Foreign Policy",
-   "napomena": "pretraga bez novih tekstova u roku",
-   "oblast": "geopolitika",
-   "stanje": "prazan"
-  },
-  {
-   "izvor": "European Western Balkans",
-   "napomena": "pretraga bez novih tekstova",
-   "oblast": "geopolitika",
-   "stanje": "prazan"
-  },
-  {
    "izvor": "ISW",
-   "napomena": "vecernji termin: izvor nije pojedinacno pregledan (oblast pokrivena opstim pretragama)",
+   "napomena": "nije pregledan u ovom terminu (obim: prioritet su dali izbori u Srbiji i kupci)",
+   "oblast": "geopolitika",
+   "stanje": "nije_procitan"
+  },
+  {
+   "izvor": "Chatham House",
+   "napomena": "nije pregledan u ovom terminu (obim: prioritet su dali izbori u Srbiji i kupci)",
    "oblast": "geopolitika",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "CSIS",
-   "napomena": "vecernji termin: izvor nije pojedinacno pregledan (oblast pokrivena opstim pretragama)",
+   "napomena": "nije pregledan u ovom terminu (obim: prioritet su dali izbori u Srbiji i kupci)",
    "oblast": "geopolitika",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "ECFR",
-   "napomena": "vecernji termin: izvor nije pojedinacno pregledan (oblast pokrivena opstim pretragama)",
+   "napomena": "nije pregledan u ovom terminu (obim: prioritet su dali izbori u Srbiji i kupci)",
    "oblast": "geopolitika",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "Carnegie Endowment",
-   "napomena": "vecernji termin: izvor nije pojedinacno pregledan (oblast pokrivena opstim pretragama)",
+   "napomena": "nije pregledan u ovom terminu (obim: prioritet su dali izbori u Srbiji i kupci)",
    "oblast": "geopolitika",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "IISS",
-   "napomena": "vecernji termin: izvor nije pojedinacno pregledan (oblast pokrivena opstim pretragama)",
+   "napomena": "nije pregledan u ovom terminu (obim: prioritet su dali izbori u Srbiji i kupci)",
    "oblast": "geopolitika",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "Security Council Report",
-   "napomena": "vecernji termin: izvor nije pojedinacno pregledan (oblast pokrivena opstim pretragama)",
+   "napomena": "nije pregledan u ovom terminu (obim: prioritet su dali izbori u Srbiji i kupci)",
    "oblast": "geopolitika",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "Foreign Affairs",
-   "napomena": "vecernji termin: izvor nije pojedinacno pregledan (oblast pokrivena opstim pretragama)",
+   "napomena": "nije pregledan u ovom terminu (obim: prioritet su dali izbori u Srbiji i kupci)",
+   "oblast": "geopolitika",
+   "stanje": "nije_procitan"
+  },
+  {
+   "izvor": "Foreign Policy",
+   "napomena": "nije pregledan u ovom terminu (obim: prioritet su dali izbori u Srbiji i kupci)",
    "oblast": "geopolitika",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "War on the Rocks",
-   "napomena": "vecernji termin: izvor nije pojedinacno pregledan (oblast pokrivena opstim pretragama)",
+   "napomena": "nije pregledan u ovom terminu (obim: prioritet su dali izbori u Srbiji i kupci)",
    "oblast": "geopolitika",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "Responsible Statecraft",
-   "napomena": "vecernji termin: izvor nije pojedinacno pregledan (oblast pokrivena opstim pretragama)",
+   "napomena": "nije pregledan u ovom terminu (obim: prioritet su dali izbori u Srbiji i kupci)",
    "oblast": "geopolitika",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "The Diplomat",
-   "napomena": "vecernji termin: izvor nije pojedinacno pregledan (oblast pokrivena opstim pretragama)",
+   "napomena": "nije pregledan u ovom terminu (obim: prioritet su dali izbori u Srbiji i kupci)",
+   "oblast": "geopolitika",
+   "stanje": "nije_procitan"
+  },
+  {
+   "izvor": "European Western Balkans",
+   "napomena": "nije pregledan u ovom terminu (obim: prioritet su dali izbori u Srbiji i kupci)",
    "oblast": "geopolitika",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "Al Jazeera Balkans",
-   "napomena": "vecernji termin: izvor nije pojedinacno pregledan (oblast pokrivena opstim pretragama)",
+   "napomena": "nije pregledan u ovom terminu (obim: prioritet su dali izbori u Srbiji i kupci)",
    "oblast": "geopolitika",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "NBS",
-   "napomena": "subota, nova kursna lista nije formirana; vazi lista od 25.12",
+   "napomena": "nije pregledan u ovom terminu (obim: prioritet su dali izbori u Srbiji i kupci)",
    "oblast": "ekonomija",
-   "stanje": "prazan"
-  },
-  {
-   "izvor": "Reuters Business",
-   "napomena": "cene poravnanja preko EnergyNow",
-   "oblast": "ekonomija",
-   "stanje": "procitan"
-  },
-  {
-   "izvor": "Fastmarkets (papir i celuloza)",
-   "napomena": "preko Packaging Dive: karton i ambalazni papir bez promene u decembru (21.12), starije od 3 dana",
-   "oblast": "ekonomija",
-   "stanje": "prazan"
+   "stanje": "nije_procitan"
   },
   {
    "izvor": "RZS",
-   "napomena": "vecernji termin: izvor nije pojedinacno pregledan (oblast pokrivena opstim pretragama)",
+   "napomena": "nije pregledan u ovom terminu (obim: prioritet su dali izbori u Srbiji i kupci)",
    "oblast": "ekonomija",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "Ministarstvo finansija",
-   "napomena": "vecernji termin: izvor nije pojedinacno pregledan (oblast pokrivena opstim pretragama)",
+   "napomena": "nije pregledan u ovom terminu (obim: prioritet su dali izbori u Srbiji i kupci)",
    "oblast": "ekonomija",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "Fiskalni savet",
-   "napomena": "vecernji termin: izvor nije pojedinacno pregledan (oblast pokrivena opstim pretragama)",
+   "napomena": "nije pregledan u ovom terminu (obim: prioritet su dali izbori u Srbiji i kupci)",
    "oblast": "ekonomija",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "ECB",
-   "napomena": "vecernji termin: izvor nije pojedinacno pregledan (oblast pokrivena opstim pretragama)",
+   "napomena": "nije pregledan u ovom terminu (obim: prioritet su dali izbori u Srbiji i kupci)",
    "oblast": "ekonomija",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "Eurostat",
-   "napomena": "vecernji termin: izvor nije pojedinacno pregledan (oblast pokrivena opstim pretragama)",
+   "napomena": "nije pregledan u ovom terminu (obim: prioritet su dali izbori u Srbiji i kupci)",
    "oblast": "ekonomija",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "Fed",
-   "napomena": "vecernji termin: izvor nije pojedinacno pregledan (oblast pokrivena opstim pretragama)",
+   "napomena": "nije pregledan u ovom terminu (obim: prioritet su dali izbori u Srbiji i kupci)",
    "oblast": "ekonomija",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "BLS",
-   "napomena": "vecernji termin: izvor nije pojedinacno pregledan (oblast pokrivena opstim pretragama)",
+   "napomena": "nije pregledan u ovom terminu (obim: prioritet su dali izbori u Srbiji i kupci)",
    "oblast": "ekonomija",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "BEA",
-   "napomena": "vecernji termin: izvor nije pojedinacno pregledan (oblast pokrivena opstim pretragama)",
+   "napomena": "nije pregledan u ovom terminu (obim: prioritet su dali izbori u Srbiji i kupci)",
    "oblast": "ekonomija",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "MMF",
-   "napomena": "vecernji termin: izvor nije pojedinacno pregledan (oblast pokrivena opstim pretragama)",
+   "napomena": "nije pregledan u ovom terminu (obim: prioritet su dali izbori u Srbiji i kupci)",
    "oblast": "ekonomija",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "Svetska banka",
-   "napomena": "vecernji termin: izvor nije pojedinacno pregledan (oblast pokrivena opstim pretragama)",
+   "napomena": "nije pregledan u ovom terminu (obim: prioritet su dali izbori u Srbiji i kupci)",
    "oblast": "ekonomija",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "IEA",
-   "napomena": "vecernji termin: izvor nije pojedinacno pregledan (oblast pokrivena opstim pretragama)",
+   "napomena": "nije pregledan u ovom terminu (obim: prioritet su dali izbori u Srbiji i kupci)",
    "oblast": "ekonomija",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "EIA",
-   "napomena": "vecernji termin: izvor nije pojedinacno pregledan (oblast pokrivena opstim pretragama)",
+   "napomena": "nije pregledan u ovom terminu (obim: prioritet su dali izbori u Srbiji i kupci)",
    "oblast": "ekonomija",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "OPEC",
-   "napomena": "vecernji termin: izvor nije pojedinacno pregledan (oblast pokrivena opstim pretragama)",
+   "napomena": "nije pregledan u ovom terminu (obim: prioritet su dali izbori u Srbiji i kupci)",
+   "oblast": "ekonomija",
+   "stanje": "nije_procitan"
+  },
+  {
+   "izvor": "Reuters Business",
+   "napomena": "nije pregledan u ovom terminu (obim: prioritet su dali izbori u Srbiji i kupci)",
    "oblast": "ekonomija",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "Financial Times",
-   "napomena": "vecernji termin: izvor nije pojedinacno pregledan (oblast pokrivena opstim pretragama)",
+   "napomena": "nije pregledan u ovom terminu (obim: prioritet su dali izbori u Srbiji i kupci)",
    "oblast": "ekonomija",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "Biznis.rs",
-   "napomena": "vecernji termin: izvor nije pojedinacno pregledan (oblast pokrivena opstim pretragama)",
+   "napomena": "nije pregledan u ovom terminu (obim: prioritet su dali izbori u Srbiji i kupci)",
    "oblast": "ekonomija",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "Nova ekonomija",
-   "napomena": "vecernji termin: izvor nije pojedinacno pregledan (oblast pokrivena opstim pretragama)",
+   "napomena": "nije pregledan u ovom terminu (obim: prioritet su dali izbori u Srbiji i kupci)",
    "oblast": "ekonomija",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "eKapija",
-   "napomena": "vecernji termin: izvor nije pojedinacno pregledan (oblast pokrivena opstim pretragama)",
+   "napomena": "nije pregledan u ovom terminu (obim: prioritet su dali izbori u Srbiji i kupci)",
    "oblast": "ekonomija",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "Bloomberg Adria",
-   "napomena": "vecernji termin: izvor nije pojedinacno pregledan (oblast pokrivena opstim pretragama)",
+   "napomena": "tekst o rizicima za 2027. unet",
    "oblast": "ekonomija",
-   "stanje": "nije_procitan"
+   "stanje": "procitan"
+  },
+  {
+   "izvor": "Fastmarkets (papir i celuloza)",
+   "napomena": "pregledano pretragom, nema novog clanka koji vec nije u listi",
+   "oblast": "ekonomija",
+   "stanje": "prazan"
   },
   {
    "izvor": "EUWID Pulp and Paper",
-   "napomena": "vecernji termin: izvor nije pojedinacno pregledan (oblast pokrivena opstim pretragama)",
+   "napomena": "pregledano pretragom, nema novog clanka koji vec nije u listi",
    "oblast": "ekonomija",
-   "stanje": "nije_procitan"
+   "stanje": "prazan"
   },
   {
    "izvor": "PrintWeek",
-   "napomena": "vecernji termin: izvor nije pojedinacno pregledan (oblast pokrivena opstim pretragama)",
+   "napomena": "nije pregledan u ovom terminu (obim: prioritet su dali izbori u Srbiji i kupci)",
    "oblast": "ekonomija",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "Lonely Planet",
-   "napomena": "samo pretraga",
+   "napomena": "februarski pregled vec u listi (od 24.11), nije ponovo unet",
    "oblast": "putovanja",
-   "stanje": "prazan"
-  },
-  {
-   "izvor": "National Geographic Travel",
-   "napomena": "vodic za februar azuriran 31.1.2026, datumi za 2026, nije unet",
-   "oblast": "putovanja",
-   "stanje": "prazan"
+   "stanje": "procitan"
   },
   {
    "izvor": "Conde Nast Traveler",
-   "napomena": "vecernji termin: izvor nije pojedinacno pregledan (oblast pokrivena opstim pretragama)",
+   "napomena": "nije pregledan u ovom terminu (obim: prioritet su dali izbori u Srbiji i kupci)",
+   "oblast": "putovanja",
+   "stanje": "nije_procitan"
+  },
+  {
+   "izvor": "National Geographic Travel",
+   "napomena": "nije pregledan u ovom terminu (obim: prioritet su dali izbori u Srbiji i kupci)",
    "oblast": "putovanja",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "BBC Travel",
-   "napomena": "vecernji termin: izvor nije pojedinacno pregledan (oblast pokrivena opstim pretragama)",
+   "napomena": "nije pregledan u ovom terminu (obim: prioritet su dali izbori u Srbiji i kupci)",
    "oblast": "putovanja",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "Guardian Travel",
-   "napomena": "vecernji termin: izvor nije pojedinacno pregledan (oblast pokrivena opstim pretragama)",
+   "napomena": "nije pregledan u ovom terminu (obim: prioritet su dali izbori u Srbiji i kupci)",
    "oblast": "putovanja",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "Travel + Leisure",
-   "napomena": "vecernji termin: izvor nije pojedinacno pregledan (oblast pokrivena opstim pretragama)",
+   "napomena": "nije pregledan u ovom terminu (obim: prioritet su dali izbori u Srbiji i kupci)",
    "oblast": "putovanja",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "Atlas Obscura",
-   "napomena": "vecernji termin: izvor nije pojedinacno pregledan (oblast pokrivena opstim pretragama)",
+   "napomena": "nije pregledan u ovom terminu (obim: prioritet su dali izbori u Srbiji i kupci)",
    "oblast": "putovanja",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "The Points Guy",
-   "napomena": "vecernji termin: izvor nije pojedinacno pregledan (oblast pokrivena opstim pretragama)",
+   "napomena": "nije pregledan u ovom terminu (obim: prioritet su dali izbori u Srbiji i kupci)",
    "oblast": "putovanja",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "Travel Magazine",
-   "napomena": "vecernji termin: izvor nije pojedinacno pregledan (oblast pokrivena opstim pretragama)",
+   "napomena": "nije pregledan u ovom terminu (obim: prioritet su dali izbori u Srbiji i kupci)",
    "oblast": "putovanja",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "B92 Putovanja",
-   "napomena": "vecernji termin: izvor nije pojedinacno pregledan (oblast pokrivena opstim pretragama)",
+   "napomena": "nije pregledan u ovom terminu (obim: prioritet su dali izbori u Srbiji i kupci)",
    "oblast": "putovanja",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "EX-YU Aviation News",
-   "napomena": "vecernji termin: izvor nije pojedinacno pregledan (oblast pokrivena opstim pretragama)",
+   "napomena": "nije pregledan u ovom terminu (obim: prioritet su dali izbori u Srbiji i kupci)",
    "oblast": "putovanja",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "Tango Six",
-   "napomena": "vecernji termin: izvor nije pojedinacno pregledan (oblast pokrivena opstim pretragama)",
+   "napomena": "nije pregledan u ovom terminu (obim: prioritet su dali izbori u Srbiji i kupci)",
    "oblast": "putovanja",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "YUTA",
-   "napomena": "vecernji termin: izvor nije pojedinacno pregledan (oblast pokrivena opstim pretragama)",
+   "napomena": "nije pregledan u ovom terminu (obim: prioritet su dali izbori u Srbiji i kupci)",
    "oblast": "putovanja",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "MSP Srbije - putna upozorenja",
-   "napomena": "vecernji termin: izvor nije pojedinacno pregledan (oblast pokrivena opstim pretragama)",
+   "napomena": "nije pregledan u ovom terminu (obim: prioritet su dali izbori u Srbiji i kupci)",
    "oblast": "putovanja",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "Jungle Tribe",
-   "napomena": "Mauricijus Nova godina vec u listi; Singapur-Bali polazak 25.12. prosao",
-   "oblast": "ponude",
-   "stanje": "prazan"
-  },
-  {
-   "izvor": "Travelland",
-   "napomena": "ponuda Hurgada/Kipar/Malta/Dubai (Kurir 23.12) vec u listi",
+   "napomena": "pregledano pretragom, nema novog clanka koji vec nije u listi",
    "oblast": "ponude",
    "stanje": "prazan"
   },
   {
    "izvor": "GlobeTracker",
-   "napomena": "vecernji termin: izvor nije pojedinacno pregledan (oblast pokrivena opstim pretragama)",
+   "napomena": "nije pregledan u ovom terminu (obim: prioritet su dali izbori u Srbiji i kupci)",
    "oblast": "ponude",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "Your Way",
-   "napomena": "vecernji termin: izvor nije pojedinacno pregledan (oblast pokrivena opstim pretragama)",
+   "napomena": "nije pregledan u ovom terminu (obim: prioritet su dali izbori u Srbiji i kupci)",
    "oblast": "ponude",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "Kontiki",
-   "napomena": "vecernji termin: izvor nije pojedinacno pregledan (oblast pokrivena opstim pretragama)",
+   "napomena": "nije pregledan u ovom terminu (obim: prioritet su dali izbori u Srbiji i kupci)",
    "oblast": "ponude",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "Filip Travel",
-   "napomena": "vecernji termin: izvor nije pojedinacno pregledan (oblast pokrivena opstim pretragama)",
+   "napomena": "nije pregledan u ovom terminu (obim: prioritet su dali izbori u Srbiji i kupci)",
    "oblast": "ponude",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "Odeon World Travel",
-   "napomena": "vecernji termin: izvor nije pojedinacno pregledan (oblast pokrivena opstim pretragama)",
+   "napomena": "nije pregledan u ovom terminu (obim: prioritet su dali izbori u Srbiji i kupci)",
    "oblast": "ponude",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "Fantast",
-   "napomena": "vecernji termin: izvor nije pojedinacno pregledan (oblast pokrivena opstim pretragama)",
+   "napomena": "nije pregledan u ovom terminu (obim: prioritet su dali izbori u Srbiji i kupci)",
+   "oblast": "ponude",
+   "stanje": "nije_procitan"
+  },
+  {
+   "izvor": "Travelland",
+   "napomena": "nije pregledan u ovom terminu (obim: prioritet su dali izbori u Srbiji i kupci)",
    "oblast": "ponude",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "Big Blue",
-   "napomena": "vecernji termin: izvor nije pojedinacno pregledan (oblast pokrivena opstim pretragama)",
+   "napomena": "nije pregledan u ovom terminu (obim: prioritet su dali izbori u Srbiji i kupci)",
    "oblast": "ponude",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "Argus Tours",
-   "napomena": "vecernji termin: izvor nije pojedinacno pregledan (oblast pokrivena opstim pretragama)",
+   "napomena": "nije pregledan u ovom terminu (obim: prioritet su dali izbori u Srbiji i kupci)",
    "oblast": "ponude",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "Ponte Travel",
-   "napomena": "vecernji termin: izvor nije pojedinacno pregledan (oblast pokrivena opstim pretragama)",
+   "napomena": "nije pregledan u ovom terminu (obim: prioritet su dali izbori u Srbiji i kupci)",
    "oblast": "ponude",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "Robinson Adventure Team",
-   "napomena": "vecernji termin: izvor nije pojedinacno pregledan (oblast pokrivena opstim pretragama)",
+   "napomena": "nije pregledan u ovom terminu (obim: prioritet su dali izbori u Srbiji i kupci)",
    "oblast": "ponude",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "1A Travel",
-   "napomena": "vecernji termin: izvor nije pojedinacno pregledan (oblast pokrivena opstim pretragama)",
+   "napomena": "nije pregledan u ovom terminu (obim: prioritet su dali izbori u Srbiji i kupci)",
    "oblast": "ponude",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "Viva Travel",
-   "napomena": "vecernji termin: izvor nije pojedinacno pregledan (oblast pokrivena opstim pretragama)",
+   "napomena": "nije pregledan u ovom terminu (obim: prioritet su dali izbori u Srbiji i kupci)",
    "oblast": "ponude",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "Dreamland",
-   "napomena": "vecernji termin: izvor nije pojedinacno pregledan (oblast pokrivena opstim pretragama)",
+   "napomena": "nije pregledan u ovom terminu (obim: prioritet su dali izbori u Srbiji i kupci)",
    "oblast": "ponude",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "Manga Trip",
-   "napomena": "vecernji termin: izvor nije pojedinacno pregledan (oblast pokrivena opstim pretragama)",
+   "napomena": "Bali 16.01. unet",
    "oblast": "ponude",
-   "stanje": "nije_procitan"
+   "stanje": "procitan"
   },
   {
    "izvor": "Air Serbia",
-   "napomena": "vecernji termin: izvor nije pojedinacno pregledan (oblast pokrivena opstim pretragama)",
+   "napomena": "nije pregledan u ovom terminu (obim: prioritet su dali izbori u Srbiji i kupci)",
    "oblast": "ponude",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "Turkish Airlines",
-   "napomena": "vecernji termin: izvor nije pojedinacno pregledan (oblast pokrivena opstim pretragama)",
+   "napomena": "nije pregledan u ovom terminu (obim: prioritet su dali izbori u Srbiji i kupci)",
    "oblast": "ponude",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "Qatar Airways",
-   "napomena": "vecernji termin: izvor nije pojedinacno pregledan (oblast pokrivena opstim pretragama)",
+   "napomena": "nije pregledan u ovom terminu (obim: prioritet su dali izbori u Srbiji i kupci)",
    "oblast": "ponude",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "Emirates",
-   "napomena": "vecernji termin: izvor nije pojedinacno pregledan (oblast pokrivena opstim pretragama)",
+   "napomena": "nije pregledan u ovom terminu (obim: prioritet su dali izbori u Srbiji i kupci)",
    "oblast": "ponude",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "flydubai",
-   "napomena": "vecernji termin: izvor nije pojedinacno pregledan (oblast pokrivena opstim pretragama)",
+   "napomena": "nije pregledan u ovom terminu (obim: prioritet su dali izbori u Srbiji i kupci)",
    "oblast": "ponude",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "Etihad",
-   "napomena": "vecernji termin: izvor nije pojedinacno pregledan (oblast pokrivena opstim pretragama)",
+   "napomena": "nije pregledan u ovom terminu (obim: prioritet su dali izbori u Srbiji i kupci)",
    "oblast": "ponude",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "Wizz Air",
-   "napomena": "vecernji termin: izvor nije pojedinacno pregledan (oblast pokrivena opstim pretragama)",
+   "napomena": "nije pregledan u ovom terminu (obim: prioritet su dali izbori u Srbiji i kupci)",
    "oblast": "ponude",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "Harvard Business Review",
-   "napomena": "pretraga bez novih tekstova u roku",
+   "napomena": "pregledano pretragom, nema novog clanka koji vec nije u listi",
    "oblast": "razvoj",
    "stanje": "prazan"
   },
   {
    "izvor": "McKinsey Insights",
-   "napomena": "vecernji termin: izvor nije pojedinacno pregledan (oblast pokrivena opstim pretragama)",
+   "napomena": "nije pregledan u ovom terminu (obim: prioritet su dali izbori u Srbiji i kupci)",
    "oblast": "razvoj",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "MIT Sloan Management Review",
-   "napomena": "vecernji termin: izvor nije pojedinacno pregledan (oblast pokrivena opstim pretragama)",
+   "napomena": "nije pregledan u ovom terminu (obim: prioritet su dali izbori u Srbiji i kupci)",
    "oblast": "razvoj",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "Knowledge at Wharton",
-   "napomena": "vecernji termin: izvor nije pojedinacno pregledan (oblast pokrivena opstim pretragama)",
+   "napomena": "nije pregledan u ovom terminu (obim: prioritet su dali izbori u Srbiji i kupci)",
    "oblast": "razvoj",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "Stanford GSB Insights",
-   "napomena": "vecernji termin: izvor nije pojedinacno pregledan (oblast pokrivena opstim pretragama)",
+   "napomena": "nije pregledan u ovom terminu (obim: prioritet su dali izbori u Srbiji i kupci)",
    "oblast": "razvoj",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "Behavioral Scientist",
-   "napomena": "vecernji termin: izvor nije pojedinacno pregledan (oblast pokrivena opstim pretragama)",
+   "napomena": "nije pregledan u ovom terminu (obim: prioritet su dali izbori u Srbiji i kupci)",
    "oblast": "razvoj",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "Greater Good",
-   "napomena": "vecernji termin: izvor nije pojedinacno pregledan (oblast pokrivena opstim pretragama)",
+   "napomena": "nije pregledan u ovom terminu (obim: prioritet su dali izbori u Srbiji i kupci)",
    "oblast": "razvoj",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "Farnam Street",
-   "napomena": "vecernji termin: izvor nije pojedinacno pregledan (oblast pokrivena opstim pretragama)",
+   "napomena": "epizoda Year In Review unet",
    "oblast": "razvoj",
-   "stanje": "nije_procitan"
+   "stanje": "procitan"
   },
   {
    "izvor": "James Clear",
-   "napomena": "vecernji termin: izvor nije pojedinacno pregledan (oblast pokrivena opstim pretragama)",
+   "napomena": "nije pregledan u ovom terminu (obim: prioritet su dali izbori u Srbiji i kupci)",
    "oblast": "razvoj",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "Cal Newport",
-   "napomena": "vecernji termin: izvor nije pojedinacno pregledan (oblast pokrivena opstim pretragama)",
+   "napomena": "nije pregledan u ovom terminu (obim: prioritet su dali izbori u Srbiji i kupci)",
    "oblast": "razvoj",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "Big Think",
-   "napomena": "vecernji termin: izvor nije pojedinacno pregledan (oblast pokrivena opstim pretragama)",
+   "napomena": "nije pregledan u ovom terminu (obim: prioritet su dali izbori u Srbiji i kupci)",
    "oblast": "razvoj",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "Psyche",
-   "napomena": "vecernji termin: izvor nije pojedinacno pregledan (oblast pokrivena opstim pretragama)",
+   "napomena": "nije pregledan u ovom terminu (obim: prioritet su dali izbori u Srbiji i kupci)",
    "oblast": "razvoj",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "Harvard Program on Negotiation",
-   "napomena": "",
+   "napomena": "nije pregledan u ovom terminu (obim: prioritet su dali izbori u Srbiji i kupci)",
    "oblast": "komunikacija",
-   "stanje": "procitan"
+   "stanje": "nije_procitan"
   },
   {
    "izvor": "Black Swan Group",
-   "napomena": "vecernji termin: izvor nije pojedinacno pregledan (oblast pokrivena opstim pretragama)",
+   "napomena": "nije pregledan u ovom terminu (obim: prioritet su dali izbori u Srbiji i kupci)",
    "oblast": "komunikacija",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "Kellogg Insight",
-   "napomena": "vecernji termin: izvor nije pojedinacno pregledan (oblast pokrivena opstim pretragama)",
+   "napomena": "nije pregledan u ovom terminu (obim: prioritet su dali izbori u Srbiji i kupci)",
    "oblast": "komunikacija",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "Think Fast Talk Smart (Stanford)",
-   "napomena": "vecernji termin: izvor nije pojedinacno pregledan (oblast pokrivena opstim pretragama)",
+   "napomena": "nije pregledan u ovom terminu (obim: prioritet su dali izbori u Srbiji i kupci)",
    "oblast": "komunikacija",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "Center for Creative Leadership",
-   "napomena": "vecernji termin: izvor nije pojedinacno pregledan (oblast pokrivena opstim pretragama)",
+   "napomena": "nije pregledan u ovom terminu (obim: prioritet su dali izbori u Srbiji i kupci)",
    "oblast": "komunikacija",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "Gallup Workplace",
-   "napomena": "vecernji termin: izvor nije pojedinacno pregledan (oblast pokrivena opstim pretragama)",
+   "napomena": "nije pregledan u ovom terminu (obim: prioritet su dali izbori u Srbiji i kupci)",
    "oblast": "komunikacija",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "First Round Review",
-   "napomena": "vecernji termin: izvor nije pojedinacno pregledan (oblast pokrivena opstim pretragama)",
+   "napomena": "nije pregledan u ovom terminu (obim: prioritet su dali izbori u Srbiji i kupci)",
    "oblast": "komunikacija",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "Radical Candor",
-   "napomena": "vecernji termin: izvor nije pojedinacno pregledan (oblast pokrivena opstim pretragama)",
+   "napomena": "nije pregledan u ovom terminu (obim: prioritet su dali izbori u Srbiji i kupci)",
    "oblast": "komunikacija",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "Admired Leadership",
-   "napomena": "vecernji termin: izvor nije pojedinacno pregledan (oblast pokrivena opstim pretragama)",
+   "napomena": "nije pregledan u ovom terminu (obim: prioritet su dali izbori u Srbiji i kupci)",
    "oblast": "komunikacija",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "Duarte",
-   "napomena": "vecernji termin: izvor nije pojedinacno pregledan (oblast pokrivena opstim pretragama)",
+   "napomena": "nije pregledan u ovom terminu (obim: prioritet su dali izbori u Srbiji i kupci)",
    "oblast": "komunikacija",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "Six Minutes",
-   "napomena": "vecernji termin: izvor nije pojedinacno pregledan (oblast pokrivena opstim pretragama)",
+   "napomena": "nije pregledan u ovom terminu (obim: prioritet su dali izbori u Srbiji i kupci)",
    "oblast": "komunikacija",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "Toastmasters Magazine",
-   "napomena": "vecernji termin: izvor nije pojedinacno pregledan (oblast pokrivena opstim pretragama)",
+   "napomena": "nije pregledan u ovom terminu (obim: prioritet su dali izbori u Srbiji i kupci)",
    "oblast": "komunikacija",
    "stanje": "nije_procitan"
   },
   {
-   "izvor": "h.ua, Breitbart, Democrata, Iran International, Times of Israel, AND Magazine, Gulf News, EnergyNow, Packaging Dive",
-   "napomena": "van registra, za pokrivanje politickih dogadjaja i cene",
-   "oblast": "svet",
+   "izvor": "Mondo",
+   "napomena": "van registra; jutarnji blog o izborima",
+   "oblast": "srbija",
    "stanje": "procitan"
   },
   {
-   "izvor": "Manila Times, Anadolu (ru i mk izdanje)",
-   "napomena": "servis za citanje odbio (ogranicenje broja zahteva / robots.txt)",
+   "izvor": "Novi list i tportal (Hina)",
+   "napomena": "van registra; tekst Hine od 25.12. o bojkotu SNS",
+   "oblast": "srbija",
+   "stanje": "procitan"
+  },
+  {
+   "izvor": "GSM Global News i Straits",
+   "napomena": "van registra; iranske tvrdnje o minama i americko poricanje",
+   "oblast": "geopolitika",
+   "stanje": "procitan"
+  },
+  {
+   "izvor": "Japan Times (AFP)",
+   "napomena": "tekst o upozorenju Zelenskog odbijen pri citanju (greska sajta)",
    "oblast": "svet",
    "stanje": "nije_procitan"
   },
   {
-   "izvor": "CIDOB, Chicago Council on Global Affairs",
-   "napomena": "van registra; pregledi za 2027 od 12.12. i 22.12, stariji od 3 dana",
+   "izvor": "GlobalSecurity.org",
+   "napomena": "strana o ratu sa Iranom je zastarela verzija od 1.10.2026; nije uneto",
    "oblast": "geopolitika",
-   "stanje": "prazan"
+   "stanje": "nije_procitan"
+  },
+  {
+   "izvor": "Danas (analiza ekonomije 2027)",
+   "napomena": "navedeno u napomeni zapisa Bloomberg Adria",
+   "oblast": "ekonomija",
+   "stanje": "procitan"
+  },
+  {
+   "izvor": "Kurir Biznis",
+   "napomena": "van registra; januarske destinacije u Evropi",
+   "oblast": "putovanja",
+   "stanje": "procitan"
+  },
+  {
+   "izvor": "Weather2Travel",
+   "napomena": "van registra; delimicno procitano, iskorisceno samo za napomenu (Evora 6.2.)",
+   "oblast": "putovanja",
+   "stanje": "procitan"
   }
  ],
  "rezime": "",
  "tumacenja": [],
- "ukupno": 1208
+ "ukupno": 1214
 }
