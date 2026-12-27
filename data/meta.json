@@ -19,25 +19,25 @@
   ]
  },
  "nove_po_oblasti": {
-  "ekonomija": 1,
+  "ekonomija": 0,
   "geopolitika": 1,
-  "komunikacija": 0,
-  "ponude": 1,
-  "putovanja": 1,
-  "razvoj": 1,
+  "komunikacija": 1,
+  "ponude": 0,
+  "putovanja": 0,
+  "razvoj": 0,
   "srbija": 1,
-  "svet": 0
+  "svet": 1
  },
- "osvezeno": "2026-12-27T08:30:00+01:00",
+ "osvezeno": "2026-12-27T18:00:00+01:00",
  "po_oblasti": {
-  "ekonomija": 212,
-  "geopolitika": 133,
-  "komunikacija": 113,
-  "ponude": 85,
-  "putovanja": 90,
-  "razvoj": 124,
-  "srbija": 220,
-  "svet": 237
+  "ekonomija": 196,
+  "geopolitika": 123,
+  "komunikacija": 105,
+  "ponude": 76,
+  "putovanja": 80,
+  "razvoj": 113,
+  "srbija": 198,
+  "svet": 225
  },
  "pocetak": "2026-11-27T15:00:00+01:00",
  "pokazatelji": [
@@ -81,930 +81,954 @@
  "pokrivenost": [
   {
    "izvor": "RTS",
-   "napomena": "pretraga nije dala danasnji tekst RTS-a o izborima",
+   "napomena": "vecernji termin: nije pregledan (obim; prednost su dobili izbori, rat u Ukrajini/Iran i kupci)",
    "oblast": "srbija",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "Tanjug",
-   "napomena": "tekstovi Tanjuga preko K1 info i Alo uneti u pokrivanje izbornog zapisa",
+   "napomena": "preko TV Pink bloga, uneto u pokrivanje izlaznosti",
    "oblast": "srbija",
    "stanje": "procitan"
   },
   {
    "izvor": "Beta",
-   "napomena": "nije pregledan u ovom terminu (obim: prioritet su dali izbori u Srbiji i kupci)",
+   "napomena": "vecernji termin: nije pregledan (obim; prednost su dobili izbori, rat u Ukrajini/Iran i kupci)",
    "oblast": "srbija",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "FoNet",
-   "napomena": "nije pregledan u ovom terminu (obim: prioritet su dali izbori u Srbiji i kupci)",
+   "napomena": "vecernji termin: nije pregledan (obim; prednost su dobili izbori, rat u Ukrajini/Iran i kupci)",
    "oblast": "srbija",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "N1",
-   "napomena": "jutarnji blog o izborima unet u pokrivanje",
+   "napomena": "pretraga dala samo starije tekstove (istrazivanje, RIK broj biraca)",
    "oblast": "srbija",
-   "stanje": "procitan"
+   "stanje": "prazan"
   },
   {
    "izvor": "Nova",
-   "napomena": "jutarnji blog procitan preko Naslovi.net (original nova.rs nije otvaran)",
-   "oblast": "srbija",
-   "stanje": "procitan"
-  },
-  {
-   "izvor": "Danas",
-   "napomena": "pretraga je vratila starije tekstove; danasnji izborni tekst nije nadjen",
+   "napomena": "vecernji termin: nije pregledan (obim; prednost su dobili izbori, rat u Ukrajini/Iran i kupci)",
    "oblast": "srbija",
    "stanje": "nije_procitan"
   },
   {
+   "izvor": "Danas",
+   "napomena": "blog i presek do 10h procitani (sacuvane kopije iz jutra); nema novog podatka posle 10h",
+   "oblast": "srbija",
+   "stanje": "procitan"
+  },
+  {
    "izvor": "Radar",
-   "napomena": "nije pregledan u ovom terminu (obim: prioritet su dali izbori u Srbiji i kupci)",
+   "napomena": "vecernji termin: nije pregledan (obim; prednost su dobili izbori, rat u Ukrajini/Iran i kupci)",
    "oblast": "srbija",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "Vreme",
-   "napomena": "nije pregledan u ovom terminu (obim: prioritet su dali izbori u Srbiji i kupci)",
+   "napomena": "vecernji termin: nije pregledan (obim; prednost su dobili izbori, rat u Ukrajini/Iran i kupci)",
    "oblast": "srbija",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "Politika",
-   "napomena": "nije pregledan u ovom terminu (obim: prioritet su dali izbori u Srbiji i kupci)",
+   "napomena": "vecernji termin: nije pregledan (obim; prednost su dobili izbori, rat u Ukrajini/Iran i kupci)",
    "oblast": "srbija",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "Vecernje novosti",
-   "napomena": "pretraga je vratila tekstove sa ranijih izbora",
+   "napomena": "pretraga dala samo stare tekstove",
    "oblast": "srbija",
-   "stanje": "nije_procitan"
+   "stanje": "prazan"
   },
   {
    "izvor": "NIN",
-   "napomena": "nije pregledan u ovom terminu (obim: prioritet su dali izbori u Srbiji i kupci)",
+   "napomena": "vecernji termin: nije pregledan (obim; prednost su dobili izbori, rat u Ukrajini/Iran i kupci)",
    "oblast": "srbija",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "Blic",
-   "napomena": "nije pregledan u ovom terminu (obim: prioritet su dali izbori u Srbiji i kupci)",
+   "napomena": "vecernji termin: nije pregledan (obim; prednost su dobili izbori, rat u Ukrajini/Iran i kupci)",
    "oblast": "srbija",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "B92",
-   "napomena": "jutarnji blog o izborima unet u pokrivanje",
+   "napomena": "blog procitan u jutarnjoj kopiji; bez podataka o izlaznosti",
    "oblast": "srbija",
    "stanje": "procitan"
   },
   {
    "izvor": "Kurir",
-   "napomena": "jutarnji blog o izborima - glavni izvor zapisa",
+   "napomena": "pretraga dala samo starije tekstove; jutarnji tekst je vec u listi",
    "oblast": "srbija",
-   "stanje": "procitan"
+   "stanje": "prazan"
   },
   {
    "izvor": "Informer",
-   "napomena": "pretraga je vratila samo starije tekstove (bojkot, kampanja), danasnji tekst nije nadjen",
+   "napomena": "vecernji termin: nije pregledan (obim; prednost su dobili izbori, rat u Ukrajini/Iran i kupci)",
    "oblast": "srbija",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "Euronews Srbija",
-   "napomena": "nije pregledan u ovom terminu (obim: prioritet su dali izbori u Srbiji i kupci)",
+   "napomena": "vecernji termin: nije pregledan (obim; prednost su dobili izbori, rat u Ukrajini/Iran i kupci)",
    "oblast": "srbija",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "BIRN / Balkan Insight",
-   "napomena": "nije pregledan u ovom terminu (obim: prioritet su dali izbori u Srbiji i kupci)",
+   "napomena": "vecernji termin: nije pregledan (obim; prednost su dobili izbori, rat u Ukrajini/Iran i kupci)",
    "oblast": "srbija",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "KRIK",
-   "napomena": "nije pregledan u ovom terminu (obim: prioritet su dali izbori u Srbiji i kupci)",
+   "napomena": "vecernji termin: nije pregledan (obim; prednost su dobili izbori, rat u Ukrajini/Iran i kupci)",
    "oblast": "srbija",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "CINS",
-   "napomena": "nije pregledan u ovom terminu (obim: prioritet su dali izbori u Srbiji i kupci)",
+   "napomena": "vecernji termin: nije pregledan (obim; prednost su dobili izbori, rat u Ukrajini/Iran i kupci)",
    "oblast": "srbija",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "Insajder",
-   "napomena": "nije pregledan u ovom terminu (obim: prioritet su dali izbori u Srbiji i kupci)",
+   "napomena": "pretraga nije dala nov tekst",
    "oblast": "srbija",
-   "stanje": "nije_procitan"
+   "stanje": "prazan"
   },
   {
    "izvor": "BBC na srpskom",
-   "napomena": "nije pregledan u ovom terminu (obim: prioritet su dali izbori u Srbiji i kupci)",
+   "napomena": "vecernji termin: nije pregledan (obim; prednost su dobili izbori, rat u Ukrajini/Iran i kupci)",
    "oblast": "srbija",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "Radio Slobodna Evropa",
-   "napomena": "nije pregledan u ovom terminu (obim: prioritet su dali izbori u Srbiji i kupci)",
+   "napomena": "tekst o izbornom danu unet u pokrivanje",
    "oblast": "srbija",
-   "stanje": "nije_procitan"
+   "stanje": "procitan"
   },
   {
    "izvor": "021.rs",
-   "napomena": "nije pregledan u ovom terminu (obim: prioritet su dali izbori u Srbiji i kupci)",
+   "napomena": "pretraga dala samo tekstove od 24.12. koji su vec u listi",
    "oblast": "srbija",
-   "stanje": "nije_procitan"
+   "stanje": "prazan"
   },
   {
    "izvor": "Istinomer",
-   "napomena": "nije pregledan u ovom terminu (obim: prioritet su dali izbori u Srbiji i kupci)",
+   "napomena": "vecernji termin: nije pregledan (obim; prednost su dobili izbori, rat u Ukrajini/Iran i kupci)",
    "oblast": "srbija",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "TV Pink",
-   "napomena": "nije pregledan u ovom terminu (obim: prioritet su dali izbori u Srbiji i kupci)",
+   "napomena": "blog o izborima unet u pokrivanje",
    "oblast": "srbija",
-   "stanje": "nije_procitan"
+   "stanje": "procitan"
   },
   {
    "izvor": "Prva",
-   "napomena": "nije pregledan u ovom terminu (obim: prioritet su dali izbori u Srbiji i kupci)",
+   "napomena": "vecernji termin: nije pregledan (obim; prednost su dobili izbori, rat u Ukrajini/Iran i kupci)",
    "oblast": "srbija",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "Happy",
-   "napomena": "nije pregledan u ovom terminu (obim: prioritet su dali izbori u Srbiji i kupci)",
+   "napomena": "vecernji termin: nije pregledan (obim; prednost su dobili izbori, rat u Ukrajini/Iran i kupci)",
    "oblast": "srbija",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "Alo",
-   "napomena": "agencijski tekst o pocetku izbora unet u pokrivanje",
+   "napomena": "vecernji termin: nije pregledan (obim; prednost su dobili izbori, rat u Ukrajini/Iran i kupci)",
    "oblast": "srbija",
-   "stanje": "procitan"
+   "stanje": "nije_procitan"
   },
   {
    "izvor": "Telegraf",
-   "napomena": "jutarnji blog o izborima unet u pokrivanje",
+   "napomena": "tekst o izlaznosti do 14h procitan; isti podaci kao u zapisu",
    "oblast": "srbija",
    "stanje": "procitan"
   },
   {
    "izvor": "Vlada Srbije",
-   "napomena": "nije pregledan u ovom terminu (obim: prioritet su dali izbori u Srbiji i kupci)",
+   "napomena": "vecernji termin: nije pregledan (obim; prednost su dobili izbori, rat u Ukrajini/Iran i kupci)",
    "oblast": "srbija",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "Predsednik Republike",
-   "napomena": "nije pregledan u ovom terminu (obim: prioritet su dali izbori u Srbiji i kupci)",
+   "napomena": "vecernji termin: nije pregledan (obim; prednost su dobili izbori, rat u Ukrajini/Iran i kupci)",
    "oblast": "srbija",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "Narodna skupstina",
-   "napomena": "nije pregledan u ovom terminu (obim: prioritet su dali izbori u Srbiji i kupci)",
+   "napomena": "vecernji termin: nije pregledan (obim; prednost su dobili izbori, rat u Ukrajini/Iran i kupci)",
    "oblast": "srbija",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "RIK",
-   "napomena": "nije pregledan u ovom terminu (obim: prioritet su dali izbori u Srbiji i kupci)",
+   "napomena": "podaci RIK o izlaznosti procitani preko medija (Direktno, Srbija Danas, TV Pink)",
    "oblast": "srbija",
-   "stanje": "nije_procitan"
+   "stanje": "procitan"
   },
   {
    "izvor": "Reuters",
-   "napomena": "RTE tekst (agencijski) o izborima u Srbiji odbijen pri citanju (greska sajta)",
+   "napomena": "vecernji termin: nije pregledan (obim; prednost su dobili izbori, rat u Ukrajini/Iran i kupci)",
    "oblast": "svet",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "AP",
-   "napomena": "tekst AP o Kosovu (24.12) vec u listi; nista novije nije otvarano",
+   "napomena": "prenos u US News odbio automatsko citanje (robots)",
    "oblast": "svet",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "AFP",
-   "napomena": "preko Malay Mail i Taipei Times - dopuna zapisa o nastavku ruskih udara",
+   "napomena": "preko Malay Mail, uneto u pokrivanje",
    "oblast": "svet",
    "stanje": "procitan"
   },
   {
    "izvor": "BBC News",
-   "napomena": "nije pregledan u ovom terminu (obim: prioritet su dali izbori u Srbiji i kupci)",
+   "napomena": "vecernji termin: nije pregledan (obim; prednost su dobili izbori, rat u Ukrajini/Iran i kupci)",
    "oblast": "svet",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "Deutsche Welle",
-   "napomena": "nije pregledan u ovom terminu (obim: prioritet su dali izbori u Srbiji i kupci)",
+   "napomena": "vecernji termin: nije pregledan (obim; prednost su dobili izbori, rat u Ukrajini/Iran i kupci)",
    "oblast": "svet",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "France 24",
-   "napomena": "nije pregledan u ovom terminu (obim: prioritet su dali izbori u Srbiji i kupci)",
+   "napomena": "vecernji termin: nije pregledan (obim; prednost su dobili izbori, rat u Ukrajini/Iran i kupci)",
    "oblast": "svet",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "The Guardian",
-   "napomena": "nije pregledan u ovom terminu (obim: prioritet su dali izbori u Srbiji i kupci)",
+   "napomena": "vecernji termin: nije pregledan (obim; prednost su dobili izbori, rat u Ukrajini/Iran i kupci)",
    "oblast": "svet",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "Wall Street Journal",
-   "napomena": "nije pregledan u ovom terminu (obim: prioritet su dali izbori u Srbiji i kupci)",
+   "napomena": "vecernji termin: nije pregledan (obim; prednost su dobili izbori, rat u Ukrajini/Iran i kupci)",
    "oblast": "svet",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "Fox News",
-   "napomena": "nije pregledan u ovom terminu (obim: prioritet su dali izbori u Srbiji i kupci)",
+   "napomena": "vecernji termin: nije pregledan (obim; prednost su dobili izbori, rat u Ukrajini/Iran i kupci)",
    "oblast": "svet",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "Politico Europe",
-   "napomena": "nije pregledan u ovom terminu (obim: prioritet su dali izbori u Srbiji i kupci)",
+   "napomena": "vecernji termin: nije pregledan (obim; prednost su dobili izbori, rat u Ukrajini/Iran i kupci)",
    "oblast": "svet",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "Euronews",
-   "napomena": "nije pregledan u ovom terminu (obim: prioritet su dali izbori u Srbiji i kupci)",
+   "napomena": "vecernji termin: nije pregledan (obim; prednost su dobili izbori, rat u Ukrajini/Iran i kupci)",
    "oblast": "svet",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "Al Jazeera English",
-   "napomena": "nije pregledan u ovom terminu (obim: prioritet su dali izbori u Srbiji i kupci)",
+   "napomena": "pretraga dala samo starije tekstove",
    "oblast": "svet",
-   "stanje": "nije_procitan"
+   "stanje": "prazan"
   },
   {
    "izvor": "Xinhua",
-   "napomena": "nije pregledan u ovom terminu (obim: prioritet su dali izbori u Srbiji i kupci)",
+   "napomena": "vecernji termin: nije pregledan (obim; prednost su dobili izbori, rat u Ukrajini/Iran i kupci)",
    "oblast": "svet",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "TASS",
-   "napomena": "nije pregledan u ovom terminu (obim: prioritet su dali izbori u Srbiji i kupci)",
+   "napomena": "vecernji termin: nije pregledan (obim; prednost su dobili izbori, rat u Ukrajini/Iran i kupci)",
    "oblast": "svet",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "ISW",
-   "napomena": "nije pregledan u ovom terminu (obim: prioritet su dali izbori u Srbiji i kupci)",
+   "napomena": "pretraga nije dala procenu od 26/27.12; ranije procene vec u listi",
    "oblast": "geopolitika",
-   "stanje": "nije_procitan"
+   "stanje": "prazan"
   },
   {
    "izvor": "Chatham House",
-   "napomena": "nije pregledan u ovom terminu (obim: prioritet su dali izbori u Srbiji i kupci)",
+   "napomena": "vecernji termin: nije pregledan (obim; prednost su dobili izbori, rat u Ukrajini/Iran i kupci)",
    "oblast": "geopolitika",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "CSIS",
-   "napomena": "nije pregledan u ovom terminu (obim: prioritet su dali izbori u Srbiji i kupci)",
+   "napomena": "vecernji termin: nije pregledan (obim; prednost su dobili izbori, rat u Ukrajini/Iran i kupci)",
    "oblast": "geopolitika",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "ECFR",
-   "napomena": "nije pregledan u ovom terminu (obim: prioritet su dali izbori u Srbiji i kupci)",
+   "napomena": "vecernji termin: nije pregledan (obim; prednost su dobili izbori, rat u Ukrajini/Iran i kupci)",
    "oblast": "geopolitika",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "Carnegie Endowment",
-   "napomena": "nije pregledan u ovom terminu (obim: prioritet su dali izbori u Srbiji i kupci)",
+   "napomena": "vecernji termin: nije pregledan (obim; prednost su dobili izbori, rat u Ukrajini/Iran i kupci)",
    "oblast": "geopolitika",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "IISS",
-   "napomena": "nije pregledan u ovom terminu (obim: prioritet su dali izbori u Srbiji i kupci)",
+   "napomena": "vecernji termin: nije pregledan (obim; prednost su dobili izbori, rat u Ukrajini/Iran i kupci)",
    "oblast": "geopolitika",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "Security Council Report",
-   "napomena": "nije pregledan u ovom terminu (obim: prioritet su dali izbori u Srbiji i kupci)",
+   "napomena": "vecernji termin: nije pregledan (obim; prednost su dobili izbori, rat u Ukrajini/Iran i kupci)",
    "oblast": "geopolitika",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "Foreign Affairs",
-   "napomena": "nije pregledan u ovom terminu (obim: prioritet su dali izbori u Srbiji i kupci)",
+   "napomena": "vecernji termin: nije pregledan (obim; prednost su dobili izbori, rat u Ukrajini/Iran i kupci)",
    "oblast": "geopolitika",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "Foreign Policy",
-   "napomena": "nije pregledan u ovom terminu (obim: prioritet su dali izbori u Srbiji i kupci)",
+   "napomena": "vecernji termin: nije pregledan (obim; prednost su dobili izbori, rat u Ukrajini/Iran i kupci)",
    "oblast": "geopolitika",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "War on the Rocks",
-   "napomena": "nije pregledan u ovom terminu (obim: prioritet su dali izbori u Srbiji i kupci)",
+   "napomena": "vecernji termin: nije pregledan (obim; prednost su dobili izbori, rat u Ukrajini/Iran i kupci)",
    "oblast": "geopolitika",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "Responsible Statecraft",
-   "napomena": "nije pregledan u ovom terminu (obim: prioritet su dali izbori u Srbiji i kupci)",
+   "napomena": "vecernji termin: nije pregledan (obim; prednost su dobili izbori, rat u Ukrajini/Iran i kupci)",
    "oblast": "geopolitika",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "The Diplomat",
-   "napomena": "nije pregledan u ovom terminu (obim: prioritet su dali izbori u Srbiji i kupci)",
+   "napomena": "vecernji termin: nije pregledan (obim; prednost su dobili izbori, rat u Ukrajini/Iran i kupci)",
    "oblast": "geopolitika",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "European Western Balkans",
-   "napomena": "nije pregledan u ovom terminu (obim: prioritet su dali izbori u Srbiji i kupci)",
+   "napomena": "vecernji termin: nije pregledan (obim; prednost su dobili izbori, rat u Ukrajini/Iran i kupci)",
    "oblast": "geopolitika",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "Al Jazeera Balkans",
-   "napomena": "nije pregledan u ovom terminu (obim: prioritet su dali izbori u Srbiji i kupci)",
+   "napomena": "vecernji termin: nije pregledan (obim; prednost su dobili izbori, rat u Ukrajini/Iran i kupci)",
    "oblast": "geopolitika",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "NBS",
-   "napomena": "nije pregledan u ovom terminu (obim: prioritet su dali izbori u Srbiji i kupci)",
+   "napomena": "vecernji termin: nije pregledan (obim; prednost su dobili izbori, rat u Ukrajini/Iran i kupci)",
    "oblast": "ekonomija",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "RZS",
-   "napomena": "nije pregledan u ovom terminu (obim: prioritet su dali izbori u Srbiji i kupci)",
+   "napomena": "vecernji termin: nije pregledan (obim; prednost su dobili izbori, rat u Ukrajini/Iran i kupci)",
    "oblast": "ekonomija",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "Ministarstvo finansija",
-   "napomena": "nije pregledan u ovom terminu (obim: prioritet su dali izbori u Srbiji i kupci)",
+   "napomena": "vecernji termin: nije pregledan (obim; prednost su dobili izbori, rat u Ukrajini/Iran i kupci)",
    "oblast": "ekonomija",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "Fiskalni savet",
-   "napomena": "nije pregledan u ovom terminu (obim: prioritet su dali izbori u Srbiji i kupci)",
+   "napomena": "vecernji termin: nije pregledan (obim; prednost su dobili izbori, rat u Ukrajini/Iran i kupci)",
    "oblast": "ekonomija",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "ECB",
-   "napomena": "nije pregledan u ovom terminu (obim: prioritet su dali izbori u Srbiji i kupci)",
+   "napomena": "vecernji termin: nije pregledan (obim; prednost su dobili izbori, rat u Ukrajini/Iran i kupci)",
    "oblast": "ekonomija",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "Eurostat",
-   "napomena": "nije pregledan u ovom terminu (obim: prioritet su dali izbori u Srbiji i kupci)",
+   "napomena": "vecernji termin: nije pregledan (obim; prednost su dobili izbori, rat u Ukrajini/Iran i kupci)",
    "oblast": "ekonomija",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "Fed",
-   "napomena": "nije pregledan u ovom terminu (obim: prioritet su dali izbori u Srbiji i kupci)",
+   "napomena": "vecernji termin: nije pregledan (obim; prednost su dobili izbori, rat u Ukrajini/Iran i kupci)",
    "oblast": "ekonomija",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "BLS",
-   "napomena": "nije pregledan u ovom terminu (obim: prioritet su dali izbori u Srbiji i kupci)",
+   "napomena": "vecernji termin: nije pregledan (obim; prednost su dobili izbori, rat u Ukrajini/Iran i kupci)",
    "oblast": "ekonomija",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "BEA",
-   "napomena": "nije pregledan u ovom terminu (obim: prioritet su dali izbori u Srbiji i kupci)",
+   "napomena": "vecernji termin: nije pregledan (obim; prednost su dobili izbori, rat u Ukrajini/Iran i kupci)",
    "oblast": "ekonomija",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "MMF",
-   "napomena": "nije pregledan u ovom terminu (obim: prioritet su dali izbori u Srbiji i kupci)",
+   "napomena": "vecernji termin: nije pregledan (obim; prednost su dobili izbori, rat u Ukrajini/Iran i kupci)",
    "oblast": "ekonomija",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "Svetska banka",
-   "napomena": "nije pregledan u ovom terminu (obim: prioritet su dali izbori u Srbiji i kupci)",
+   "napomena": "vecernji termin: nije pregledan (obim; prednost su dobili izbori, rat u Ukrajini/Iran i kupci)",
    "oblast": "ekonomija",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "IEA",
-   "napomena": "nije pregledan u ovom terminu (obim: prioritet su dali izbori u Srbiji i kupci)",
+   "napomena": "vecernji termin: nije pregledan (obim; prednost su dobili izbori, rat u Ukrajini/Iran i kupci)",
    "oblast": "ekonomija",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "EIA",
-   "napomena": "nije pregledan u ovom terminu (obim: prioritet su dali izbori u Srbiji i kupci)",
+   "napomena": "vecernji termin: nije pregledan (obim; prednost su dobili izbori, rat u Ukrajini/Iran i kupci)",
    "oblast": "ekonomija",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "OPEC",
-   "napomena": "nije pregledan u ovom terminu (obim: prioritet su dali izbori u Srbiji i kupci)",
+   "napomena": "vecernji termin: nije pregledan (obim; prednost su dobili izbori, rat u Ukrajini/Iran i kupci)",
    "oblast": "ekonomija",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "Reuters Business",
-   "napomena": "nije pregledan u ovom terminu (obim: prioritet su dali izbori u Srbiji i kupci)",
+   "napomena": "pretraga o nafti dala tekst od 25.12 (The National) - Brent i dalje 90,80 USD, vec u listi",
    "oblast": "ekonomija",
-   "stanje": "nije_procitan"
+   "stanje": "prazan"
   },
   {
    "izvor": "Financial Times",
-   "napomena": "nije pregledan u ovom terminu (obim: prioritet su dali izbori u Srbiji i kupci)",
+   "napomena": "vecernji termin: nije pregledan (obim; prednost su dobili izbori, rat u Ukrajini/Iran i kupci)",
    "oblast": "ekonomija",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "Biznis.rs",
-   "napomena": "nije pregledan u ovom terminu (obim: prioritet su dali izbori u Srbiji i kupci)",
+   "napomena": "procitani tekstovi od 21.12 (budzet, pet tema) - stariji od 3 dana, nisu uneti",
    "oblast": "ekonomija",
-   "stanje": "nije_procitan"
+   "stanje": "prazan"
   },
   {
    "izvor": "Nova ekonomija",
-   "napomena": "nije pregledan u ovom terminu (obim: prioritet su dali izbori u Srbiji i kupci)",
+   "napomena": "vecernji termin: nije pregledan (obim; prednost su dobili izbori, rat u Ukrajini/Iran i kupci)",
    "oblast": "ekonomija",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "eKapija",
-   "napomena": "nije pregledan u ovom terminu (obim: prioritet su dali izbori u Srbiji i kupci)",
+   "napomena": "vecernji termin: nije pregledan (obim; prednost su dobili izbori, rat u Ukrajini/Iran i kupci)",
    "oblast": "ekonomija",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "Bloomberg Adria",
-   "napomena": "tekst o rizicima za 2027. unet",
+   "napomena": "vecernji termin: nije pregledan (obim; prednost su dobili izbori, rat u Ukrajini/Iran i kupci)",
    "oblast": "ekonomija",
-   "stanje": "procitan"
+   "stanje": "nije_procitan"
   },
   {
    "izvor": "Fastmarkets (papir i celuloza)",
-   "napomena": "pregledano pretragom, nema novog clanka koji vec nije u listi",
+   "napomena": "vecernji termin: nije pregledan (obim; prednost su dobili izbori, rat u Ukrajini/Iran i kupci)",
    "oblast": "ekonomija",
-   "stanje": "prazan"
+   "stanje": "nije_procitan"
   },
   {
    "izvor": "EUWID Pulp and Paper",
-   "napomena": "pregledano pretragom, nema novog clanka koji vec nije u listi",
+   "napomena": "vecernji termin: nije pregledan (obim; prednost su dobili izbori, rat u Ukrajini/Iran i kupci)",
    "oblast": "ekonomija",
-   "stanje": "prazan"
+   "stanje": "nije_procitan"
   },
   {
    "izvor": "PrintWeek",
-   "napomena": "nije pregledan u ovom terminu (obim: prioritet su dali izbori u Srbiji i kupci)",
+   "napomena": "vecernji termin: nije pregledan (obim; prednost su dobili izbori, rat u Ukrajini/Iran i kupci)",
    "oblast": "ekonomija",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "Lonely Planet",
-   "napomena": "februarski pregled vec u listi (od 24.11), nije ponovo unet",
+   "napomena": "vecernji termin: nije pregledan (obim; prednost su dobili izbori, rat u Ukrajini/Iran i kupci)",
    "oblast": "putovanja",
-   "stanje": "procitan"
+   "stanje": "nije_procitan"
   },
   {
    "izvor": "Conde Nast Traveler",
-   "napomena": "nije pregledan u ovom terminu (obim: prioritet su dali izbori u Srbiji i kupci)",
+   "napomena": "vecernji termin: nije pregledan (obim; prednost su dobili izbori, rat u Ukrajini/Iran i kupci)",
    "oblast": "putovanja",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "National Geographic Travel",
-   "napomena": "nije pregledan u ovom terminu (obim: prioritet su dali izbori u Srbiji i kupci)",
+   "napomena": "tekst o februaru procitan, ali je za 2026 (zastareo); nije unet",
    "oblast": "putovanja",
-   "stanje": "nije_procitan"
+   "stanje": "prazan"
   },
   {
    "izvor": "BBC Travel",
-   "napomena": "nije pregledan u ovom terminu (obim: prioritet su dali izbori u Srbiji i kupci)",
+   "napomena": "vecernji termin: nije pregledan (obim; prednost su dobili izbori, rat u Ukrajini/Iran i kupci)",
    "oblast": "putovanja",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "Guardian Travel",
-   "napomena": "nije pregledan u ovom terminu (obim: prioritet su dali izbori u Srbiji i kupci)",
+   "napomena": "vecernji termin: nije pregledan (obim; prednost su dobili izbori, rat u Ukrajini/Iran i kupci)",
    "oblast": "putovanja",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "Travel + Leisure",
-   "napomena": "nije pregledan u ovom terminu (obim: prioritet su dali izbori u Srbiji i kupci)",
+   "napomena": "vecernji termin: nije pregledan (obim; prednost su dobili izbori, rat u Ukrajini/Iran i kupci)",
    "oblast": "putovanja",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "Atlas Obscura",
-   "napomena": "nije pregledan u ovom terminu (obim: prioritet su dali izbori u Srbiji i kupci)",
+   "napomena": "vecernji termin: nije pregledan (obim; prednost su dobili izbori, rat u Ukrajini/Iran i kupci)",
    "oblast": "putovanja",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "The Points Guy",
-   "napomena": "nije pregledan u ovom terminu (obim: prioritet su dali izbori u Srbiji i kupci)",
+   "napomena": "vecernji termin: nije pregledan (obim; prednost su dobili izbori, rat u Ukrajini/Iran i kupci)",
    "oblast": "putovanja",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "Travel Magazine",
-   "napomena": "nije pregledan u ovom terminu (obim: prioritet su dali izbori u Srbiji i kupci)",
+   "napomena": "vecernji termin: nije pregledan (obim; prednost su dobili izbori, rat u Ukrajini/Iran i kupci)",
    "oblast": "putovanja",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "B92 Putovanja",
-   "napomena": "nije pregledan u ovom terminu (obim: prioritet su dali izbori u Srbiji i kupci)",
+   "napomena": "vecernji termin: nije pregledan (obim; prednost su dobili izbori, rat u Ukrajini/Iran i kupci)",
    "oblast": "putovanja",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "EX-YU Aviation News",
-   "napomena": "nije pregledan u ovom terminu (obim: prioritet su dali izbori u Srbiji i kupci)",
+   "napomena": "vecernji termin: nije pregledan (obim; prednost su dobili izbori, rat u Ukrajini/Iran i kupci)",
    "oblast": "putovanja",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "Tango Six",
-   "napomena": "nije pregledan u ovom terminu (obim: prioritet su dali izbori u Srbiji i kupci)",
+   "napomena": "vecernji termin: nije pregledan (obim; prednost su dobili izbori, rat u Ukrajini/Iran i kupci)",
    "oblast": "putovanja",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "YUTA",
-   "napomena": "nije pregledan u ovom terminu (obim: prioritet su dali izbori u Srbiji i kupci)",
+   "napomena": "vecernji termin: nije pregledan (obim; prednost su dobili izbori, rat u Ukrajini/Iran i kupci)",
    "oblast": "putovanja",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "MSP Srbije - putna upozorenja",
-   "napomena": "nije pregledan u ovom terminu (obim: prioritet su dali izbori u Srbiji i kupci)",
+   "napomena": "vecernji termin: nije pregledan (obim; prednost su dobili izbori, rat u Ukrajini/Iran i kupci)",
    "oblast": "putovanja",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "Jungle Tribe",
-   "napomena": "pregledano pretragom, nema novog clanka koji vec nije u listi",
+   "napomena": "Mauricijus Nova godina unet",
    "oblast": "ponude",
-   "stanje": "prazan"
+   "stanje": "procitan"
   },
   {
    "izvor": "GlobeTracker",
-   "napomena": "nije pregledan u ovom terminu (obim: prioritet su dali izbori u Srbiji i kupci)",
+   "napomena": "vecernji termin: nije pregledan (obim; prednost su dobili izbori, rat u Ukrajini/Iran i kupci)",
    "oblast": "ponude",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "Your Way",
-   "napomena": "nije pregledan u ovom terminu (obim: prioritet su dali izbori u Srbiji i kupci)",
+   "napomena": "vecernji termin: nije pregledan (obim; prednost su dobili izbori, rat u Ukrajini/Iran i kupci)",
    "oblast": "ponude",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "Kontiki",
-   "napomena": "nije pregledan u ovom terminu (obim: prioritet su dali izbori u Srbiji i kupci)",
+   "napomena": "vecernji termin: nije pregledan (obim; prednost su dobili izbori, rat u Ukrajini/Iran i kupci)",
    "oblast": "ponude",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "Filip Travel",
-   "napomena": "nije pregledan u ovom terminu (obim: prioritet su dali izbori u Srbiji i kupci)",
+   "napomena": "vecernji termin: nije pregledan (obim; prednost su dobili izbori, rat u Ukrajini/Iran i kupci)",
    "oblast": "ponude",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "Odeon World Travel",
-   "napomena": "nije pregledan u ovom terminu (obim: prioritet su dali izbori u Srbiji i kupci)",
+   "napomena": "vecernji termin: nije pregledan (obim; prednost su dobili izbori, rat u Ukrajini/Iran i kupci)",
    "oblast": "ponude",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "Fantast",
-   "napomena": "nije pregledan u ovom terminu (obim: prioritet su dali izbori u Srbiji i kupci)",
+   "napomena": "vecernji termin: nije pregledan (obim; prednost su dobili izbori, rat u Ukrajini/Iran i kupci)",
    "oblast": "ponude",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "Travelland",
-   "napomena": "nije pregledan u ovom terminu (obim: prioritet su dali izbori u Srbiji i kupci)",
+   "napomena": "vecernji termin: nije pregledan (obim; prednost su dobili izbori, rat u Ukrajini/Iran i kupci)",
    "oblast": "ponude",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "Big Blue",
-   "napomena": "nije pregledan u ovom terminu (obim: prioritet su dali izbori u Srbiji i kupci)",
+   "napomena": "vecernji termin: nije pregledan (obim; prednost su dobili izbori, rat u Ukrajini/Iran i kupci)",
    "oblast": "ponude",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "Argus Tours",
-   "napomena": "nije pregledan u ovom terminu (obim: prioritet su dali izbori u Srbiji i kupci)",
+   "napomena": "vecernji termin: nije pregledan (obim; prednost su dobili izbori, rat u Ukrajini/Iran i kupci)",
    "oblast": "ponude",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "Ponte Travel",
-   "napomena": "nije pregledan u ovom terminu (obim: prioritet su dali izbori u Srbiji i kupci)",
+   "napomena": "vecernji termin: nije pregledan (obim; prednost su dobili izbori, rat u Ukrajini/Iran i kupci)",
    "oblast": "ponude",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "Robinson Adventure Team",
-   "napomena": "nije pregledan u ovom terminu (obim: prioritet su dali izbori u Srbiji i kupci)",
+   "napomena": "vecernji termin: nije pregledan (obim; prednost su dobili izbori, rat u Ukrajini/Iran i kupci)",
    "oblast": "ponude",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "1A Travel",
-   "napomena": "nije pregledan u ovom terminu (obim: prioritet su dali izbori u Srbiji i kupci)",
+   "napomena": "vecernji termin: nije pregledan (obim; prednost su dobili izbori, rat u Ukrajini/Iran i kupci)",
    "oblast": "ponude",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "Viva Travel",
-   "napomena": "nije pregledan u ovom terminu (obim: prioritet su dali izbori u Srbiji i kupci)",
+   "napomena": "vecernji termin: nije pregledan (obim; prednost su dobili izbori, rat u Ukrajini/Iran i kupci)",
    "oblast": "ponude",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "Dreamland",
-   "napomena": "nije pregledan u ovom terminu (obim: prioritet su dali izbori u Srbiji i kupci)",
+   "napomena": "vecernji termin: nije pregledan (obim; prednost su dobili izbori, rat u Ukrajini/Iran i kupci)",
    "oblast": "ponude",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "Manga Trip",
-   "napomena": "Bali 16.01. unet",
-   "oblast": "ponude",
-   "stanje": "procitan"
-  },
-  {
-   "izvor": "Air Serbia",
-   "napomena": "nije pregledan u ovom terminu (obim: prioritet su dali izbori u Srbiji i kupci)",
+   "napomena": "vecernji termin: nije pregledan (obim; prednost su dobili izbori, rat u Ukrajini/Iran i kupci)",
    "oblast": "ponude",
    "stanje": "nije_procitan"
   },
   {
+   "izvor": "Air Serbia",
+   "napomena": "stranica sa kartom Beograd-Zanzibar se pojavila u pretrazi, bez roka i termina; nije uneta",
+   "oblast": "ponude",
+   "stanje": "prazan"
+  },
+  {
    "izvor": "Turkish Airlines",
-   "napomena": "nije pregledan u ovom terminu (obim: prioritet su dali izbori u Srbiji i kupci)",
+   "napomena": "vecernji termin: nije pregledan (obim; prednost su dobili izbori, rat u Ukrajini/Iran i kupci)",
    "oblast": "ponude",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "Qatar Airways",
-   "napomena": "nije pregledan u ovom terminu (obim: prioritet su dali izbori u Srbiji i kupci)",
+   "napomena": "vecernji termin: nije pregledan (obim; prednost su dobili izbori, rat u Ukrajini/Iran i kupci)",
    "oblast": "ponude",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "Emirates",
-   "napomena": "nije pregledan u ovom terminu (obim: prioritet su dali izbori u Srbiji i kupci)",
+   "napomena": "vecernji termin: nije pregledan (obim; prednost su dobili izbori, rat u Ukrajini/Iran i kupci)",
    "oblast": "ponude",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "flydubai",
-   "napomena": "nije pregledan u ovom terminu (obim: prioritet su dali izbori u Srbiji i kupci)",
+   "napomena": "vecernji termin: nije pregledan (obim; prednost su dobili izbori, rat u Ukrajini/Iran i kupci)",
    "oblast": "ponude",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "Etihad",
-   "napomena": "nije pregledan u ovom terminu (obim: prioritet su dali izbori u Srbiji i kupci)",
+   "napomena": "vecernji termin: nije pregledan (obim; prednost su dobili izbori, rat u Ukrajini/Iran i kupci)",
    "oblast": "ponude",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "Wizz Air",
-   "napomena": "nije pregledan u ovom terminu (obim: prioritet su dali izbori u Srbiji i kupci)",
+   "napomena": "vecernji termin: nije pregledan (obim; prednost su dobili izbori, rat u Ukrajini/Iran i kupci)",
    "oblast": "ponude",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "Harvard Business Review",
-   "napomena": "pregledano pretragom, nema novog clanka koji vec nije u listi",
+   "napomena": "pretraga nije dala nov tekst iz decembra 2026",
    "oblast": "razvoj",
    "stanje": "prazan"
   },
   {
    "izvor": "McKinsey Insights",
-   "napomena": "nije pregledan u ovom terminu (obim: prioritet su dali izbori u Srbiji i kupci)",
+   "napomena": "vecernji termin: nije pregledan (obim; prednost su dobili izbori, rat u Ukrajini/Iran i kupci)",
    "oblast": "razvoj",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "MIT Sloan Management Review",
-   "napomena": "nije pregledan u ovom terminu (obim: prioritet su dali izbori u Srbiji i kupci)",
+   "napomena": "vecernji termin: nije pregledan (obim; prednost su dobili izbori, rat u Ukrajini/Iran i kupci)",
    "oblast": "razvoj",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "Knowledge at Wharton",
-   "napomena": "nije pregledan u ovom terminu (obim: prioritet su dali izbori u Srbiji i kupci)",
+   "napomena": "vecernji termin: nije pregledan (obim; prednost su dobili izbori, rat u Ukrajini/Iran i kupci)",
    "oblast": "razvoj",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "Stanford GSB Insights",
-   "napomena": "nije pregledan u ovom terminu (obim: prioritet su dali izbori u Srbiji i kupci)",
+   "napomena": "vecernji termin: nije pregledan (obim; prednost su dobili izbori, rat u Ukrajini/Iran i kupci)",
    "oblast": "razvoj",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "Behavioral Scientist",
-   "napomena": "nije pregledan u ovom terminu (obim: prioritet su dali izbori u Srbiji i kupci)",
+   "napomena": "vecernji termin: nije pregledan (obim; prednost su dobili izbori, rat u Ukrajini/Iran i kupci)",
    "oblast": "razvoj",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "Greater Good",
-   "napomena": "nije pregledan u ovom terminu (obim: prioritet su dali izbori u Srbiji i kupci)",
+   "napomena": "vecernji termin: nije pregledan (obim; prednost su dobili izbori, rat u Ukrajini/Iran i kupci)",
    "oblast": "razvoj",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "Farnam Street",
-   "napomena": "epizoda Year In Review unet",
+   "napomena": "Brain Food 20.12 unet",
    "oblast": "razvoj",
    "stanje": "procitan"
   },
   {
    "izvor": "James Clear",
-   "napomena": "nije pregledan u ovom terminu (obim: prioritet su dali izbori u Srbiji i kupci)",
+   "napomena": "pretraga nije dala nov tekst posle 24.12",
    "oblast": "razvoj",
-   "stanje": "nije_procitan"
+   "stanje": "prazan"
   },
   {
    "izvor": "Cal Newport",
-   "napomena": "nije pregledan u ovom terminu (obim: prioritet su dali izbori u Srbiji i kupci)",
+   "napomena": "vecernji termin: nije pregledan (obim; prednost su dobili izbori, rat u Ukrajini/Iran i kupci)",
    "oblast": "razvoj",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "Big Think",
-   "napomena": "nije pregledan u ovom terminu (obim: prioritet su dali izbori u Srbiji i kupci)",
+   "napomena": "vecernji termin: nije pregledan (obim; prednost su dobili izbori, rat u Ukrajini/Iran i kupci)",
    "oblast": "razvoj",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "Psyche",
-   "napomena": "nije pregledan u ovom terminu (obim: prioritet su dali izbori u Srbiji i kupci)",
+   "napomena": "vecernji termin: nije pregledan (obim; prednost su dobili izbori, rat u Ukrajini/Iran i kupci)",
    "oblast": "razvoj",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "Harvard Program on Negotiation",
-   "napomena": "nije pregledan u ovom terminu (obim: prioritet su dali izbori u Srbiji i kupci)",
+   "napomena": "pretraga dala samo stranice sa oznakama, bez novog clanka",
    "oblast": "komunikacija",
-   "stanje": "nije_procitan"
+   "stanje": "prazan"
   },
   {
    "izvor": "Black Swan Group",
-   "napomena": "nije pregledan u ovom terminu (obim: prioritet su dali izbori u Srbiji i kupci)",
+   "napomena": "vecernji termin: nije pregledan (obim; prednost su dobili izbori, rat u Ukrajini/Iran i kupci)",
    "oblast": "komunikacija",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "Kellogg Insight",
-   "napomena": "nije pregledan u ovom terminu (obim: prioritet su dali izbori u Srbiji i kupci)",
+   "napomena": "vecernji termin: nije pregledan (obim; prednost su dobili izbori, rat u Ukrajini/Iran i kupci)",
    "oblast": "komunikacija",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "Think Fast Talk Smart (Stanford)",
-   "napomena": "nije pregledan u ovom terminu (obim: prioritet su dali izbori u Srbiji i kupci)",
+   "napomena": "vecernji termin: nije pregledan (obim; prednost su dobili izbori, rat u Ukrajini/Iran i kupci)",
    "oblast": "komunikacija",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "Center for Creative Leadership",
-   "napomena": "nije pregledan u ovom terminu (obim: prioritet su dali izbori u Srbiji i kupci)",
+   "napomena": "vecernji termin: nije pregledan (obim; prednost su dobili izbori, rat u Ukrajini/Iran i kupci)",
    "oblast": "komunikacija",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "Gallup Workplace",
-   "napomena": "nije pregledan u ovom terminu (obim: prioritet su dali izbori u Srbiji i kupci)",
+   "napomena": "vecernji termin: nije pregledan (obim; prednost su dobili izbori, rat u Ukrajini/Iran i kupci)",
    "oblast": "komunikacija",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "First Round Review",
-   "napomena": "nije pregledan u ovom terminu (obim: prioritet su dali izbori u Srbiji i kupci)",
+   "napomena": "vecernji termin: nije pregledan (obim; prednost su dobili izbori, rat u Ukrajini/Iran i kupci)",
    "oblast": "komunikacija",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "Radical Candor",
-   "napomena": "nije pregledan u ovom terminu (obim: prioritet su dali izbori u Srbiji i kupci)",
+   "napomena": "vecernji termin: nije pregledan (obim; prednost su dobili izbori, rat u Ukrajini/Iran i kupci)",
    "oblast": "komunikacija",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "Admired Leadership",
-   "napomena": "nije pregledan u ovom terminu (obim: prioritet su dali izbori u Srbiji i kupci)",
+   "napomena": "vecernji termin: nije pregledan (obim; prednost su dobili izbori, rat u Ukrajini/Iran i kupci)",
    "oblast": "komunikacija",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "Duarte",
-   "napomena": "nije pregledan u ovom terminu (obim: prioritet su dali izbori u Srbiji i kupci)",
+   "napomena": "vecernji termin: nije pregledan (obim; prednost su dobili izbori, rat u Ukrajini/Iran i kupci)",
    "oblast": "komunikacija",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "Six Minutes",
-   "napomena": "nije pregledan u ovom terminu (obim: prioritet su dali izbori u Srbiji i kupci)",
+   "napomena": "vecernji termin: nije pregledan (obim; prednost su dobili izbori, rat u Ukrajini/Iran i kupci)",
    "oblast": "komunikacija",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "Toastmasters Magazine",
-   "napomena": "nije pregledan u ovom terminu (obim: prioritet su dali izbori u Srbiji i kupci)",
+   "napomena": "vecernji termin: nije pregledan (obim; prednost su dobili izbori, rat u Ukrajini/Iran i kupci)",
    "oblast": "komunikacija",
    "stanje": "nije_procitan"
   },
   {
+   "izvor": "Direktno.rs",
+   "napomena": "van registra; izlaznost do 16h unet kao glavni izvor",
+   "oblast": "srbija",
+   "stanje": "procitan"
+  },
+  {
    "izvor": "Mondo",
-   "napomena": "van registra; jutarnji blog o izborima",
+   "napomena": "van registra; CRTA presek",
    "oblast": "srbija",
    "stanje": "procitan"
   },
   {
-   "izvor": "Novi list i tportal (Hina)",
-   "napomena": "van registra; tekst Hine od 25.12. o bojkotu SNS",
+   "izvor": "Srbija Danas",
+   "napomena": "van registra; izlaznost do 14h",
    "oblast": "srbija",
    "stanje": "procitan"
   },
   {
-   "izvor": "GSM Global News i Straits",
-   "napomena": "van registra; iranske tvrdnje o minama i americko poricanje",
-   "oblast": "geopolitika",
+   "izvor": "Newsmax Balkans",
+   "napomena": "van registra; blog izbornog dana",
+   "oblast": "srbija",
    "stanje": "procitan"
   },
   {
-   "izvor": "Japan Times (AFP)",
-   "napomena": "tekst o upozorenju Zelenskog odbijen pri citanju (greska sajta)",
+   "izvor": "Anadolu (preko A News)",
+   "napomena": "van registra",
+   "oblast": "svet",
+   "stanje": "procitan"
+  },
+  {
+   "izvor": "CNN (preko KRDO)",
+   "napomena": "van registra; sajt odbio automatsko citanje (robots)",
    "oblast": "svet",
    "stanje": "nije_procitan"
   },
   {
-   "izvor": "GlobalSecurity.org",
-   "napomena": "strana o ratu sa Iranom je zastarela verzija od 1.10.2026; nije uneto",
+   "izvor": "Mehr News",
+   "napomena": "van registra; sajt nedostupan za citanje (robots)",
    "oblast": "geopolitika",
    "stanje": "nije_procitan"
   },
   {
-   "izvor": "Danas (analiza ekonomije 2027)",
-   "napomena": "navedeno u napomeni zapisa Bloomberg Adria",
-   "oblast": "ekonomija",
+   "izvor": "Republic World",
+   "napomena": "van registra",
+   "oblast": "geopolitika",
    "stanje": "procitan"
   },
   {
-   "izvor": "Kurir Biznis",
-   "napomena": "van registra; januarske destinacije u Evropi",
+   "izvor": "The Nation (Pakistan)",
+   "napomena": "van registra; dopuna postojecem zapisu o Ormuzu",
+   "oblast": "geopolitika",
+   "stanje": "procitan"
+  },
+  {
+   "izvor": "IMD",
+   "napomena": "van registra; unet",
+   "oblast": "komunikacija",
+   "stanje": "procitan"
+  },
+  {
+   "izvor": "The Traveler",
+   "napomena": "van registra; unet",
    "oblast": "putovanja",
    "stanje": "procitan"
   },
   {
-   "izvor": "Weather2Travel",
-   "napomena": "van registra; delimicno procitano, iskorisceno samo za napomenu (Evora 6.2.)",
+   "izvor": "weather2travel",
+   "napomena": "van registra; tekst bez datuma objave, nije unet",
    "oblast": "putovanja",
-   "stanje": "procitan"
+   "stanje": "prazan"
   }
  ],
  "rezime": "",
  "tumacenja": [],
- "ukupno": 1214
+ "ukupno": 1116
 }
