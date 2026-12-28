@@ -19,25 +19,25 @@
   ]
  },
  "nove_po_oblasti": {
-  "ekonomija": 0,
-  "geopolitika": 1,
-  "komunikacija": 1,
-  "ponude": 0,
-  "putovanja": 0,
-  "razvoj": 0,
-  "srbija": 1,
-  "svet": 1
+  "ekonomija": 4,
+  "geopolitika": 3,
+  "komunikacija": 5,
+  "ponude": 1,
+  "putovanja": 2,
+  "razvoj": 6,
+  "srbija": 2,
+  "svet": 3
  },
- "osvezeno": "2026-12-27T18:00:00+01:00",
+ "osvezeno": "2026-12-28T08:30:00+01:00",
  "po_oblasti": {
-  "ekonomija": 196,
-  "geopolitika": 123,
-  "komunikacija": 105,
-  "ponude": 76,
-  "putovanja": 80,
-  "razvoj": 113,
-  "srbija": 198,
-  "svet": 225
+  "ekonomija": 198,
+  "geopolitika": 125,
+  "komunikacija": 110,
+  "ponude": 74,
+  "putovanja": 82,
+  "razvoj": 117,
+  "srbija": 196,
+  "svet": 224
  },
  "pocetak": "2026-11-27T15:00:00+01:00",
  "pokazatelji": [
@@ -55,980 +55,566 @@
   },
   {
    "datum": "25.12.2026.",
-   "izvor": "Kursna lista NBS br. 247 preko servisinfo.com i ukamati.com (strana NBS nije mogla da se procita)",
+   "izvor": "Kursna lista NBS br. 247 preko servisinfo.com i ukamati.com (strana NBS nije mogla da se procita); preneto, danas nije ponovo procitano",
    "naziv": "Srednji kurs EUR (NBS)",
    "vrednost": "117,7790 RSD"
   },
   {
-   "datum": "24.12.2026.",
-   "izvor": "Reuters cene poravnanja preko EnergyNow (procitano 26.12); 25.12. i 26.12. nije bilo trgovanja",
+   "datum": "28.12.2026.",
+   "izvor": "AP preko Yahoo Finance (procitano 28.12). Poslednje zvanicno zatvaranje pre praznika 24.12: 90,80 USD (The National, engine.online)",
    "naziv": "Nafta Brent",
-   "vrednost": "90,80 USD (zatvaranje 24.12, februarski ugovor)"
+   "vrednost": "88,24 USD (+0,1%, jutarnje trgovanje u Aziji 28.12; AP ne navodi ugovor)"
   },
   {
    "datum": "25.12.2026.",
-   "izvor": "Ministarstvo unutrasnje i spoljne trgovine preko B92 (Tanjug); mera smanjenja akciza vazi do 27.12., uredba o ogranicenju cena do 31.12. (Kurir Biznis, 24.12.)",
+   "izvor": "Ministarstvo unutrasnje i spoljne trgovine preko B92 (Tanjug); mera smanjenja akciza vazi do 27.12., uredba o ogranicenju cena do 31.12. (Kurir Biznis, 24.12.); preneto, danas nije ponovo procitano",
    "naziv": "Maksimalne cene goriva u Srbiji",
    "vrednost": "dizel 226 din/l, benzin 187 din/l (do 01.01.2027.)"
   },
   {
-   "datum": "17.12.2026.",
-   "izvor": "Biznis.rs i CNBC; preneto, danas nije ponovo procitano",
-   "naziv": "ECB depozitna stopa",
-   "vrednost": "2,75%"
+   "datum": "25.12.2026.",
+   "izvor": "RZS preko B92/Tanjug",
+   "naziv": "Prosecna neto zarada u Srbiji",
+   "vrednost": "119.724 din (oktobar; realno +3,6% mg)"
   }
  ],
  "pokrivenost": [
   {
    "izvor": "RTS",
-   "napomena": "vecernji termin: nije pregledan (obim; prednost su dobili izbori, rat u Ukrajini/Iran i kupci)",
+   "napomena": "Tekst o pobedi Saicicu (27.12. 20:00) u pokrivanju glavne teme.",
    "oblast": "srbija",
-   "stanje": "nije_procitan"
+   "stanje": "procitan"
   },
   {
    "izvor": "Tanjug",
-   "napomena": "preko TV Pink bloga, uneto u pokrivanje izlaznosti",
+   "napomena": "RIK delimicni rezultati (23:03) u pokrivanju; procitana i Kariceva cestitka (u napomeni).",
    "oblast": "srbija",
    "stanje": "procitan"
-  },
-  {
-   "izvor": "Beta",
-   "napomena": "vecernji termin: nije pregledan (obim; prednost su dobili izbori, rat u Ukrajini/Iran i kupci)",
-   "oblast": "srbija",
-   "stanje": "nije_procitan"
-  },
-  {
-   "izvor": "FoNet",
-   "napomena": "vecernji termin: nije pregledan (obim; prednost su dobili izbori, rat u Ukrajini/Iran i kupci)",
-   "oblast": "srbija",
-   "stanje": "nije_procitan"
   },
   {
    "izvor": "N1",
-   "napomena": "pretraga dala samo starije tekstove (istrazivanje, RIK broj biraca)",
-   "oblast": "srbija",
-   "stanje": "prazan"
-  },
-  {
-   "izvor": "Nova",
-   "napomena": "vecernji termin: nije pregledan (obim; prednost su dobili izbori, rat u Ukrajini/Iran i kupci)",
-   "oblast": "srbija",
-   "stanje": "nije_procitan"
-  },
-  {
-   "izvor": "Danas",
-   "napomena": "blog i presek do 10h procitani (sacuvane kopije iz jutra); nema novog podatka posle 10h",
+   "napomena": "Glavni link teme izbori (RIK 02:28). Procitan i tekst Latenta ankete od 22.12. (stariji od 3 dana, nije unet).",
    "oblast": "srbija",
    "stanje": "procitan"
   },
   {
-   "izvor": "Radar",
-   "napomena": "vecernji termin: nije pregledan (obim; prednost su dobili izbori, rat u Ukrajini/Iran i kupci)",
+   "izvor": "Nova",
+   "napomena": "Jutarnji pregled izbora 28.12. 07:09 u pokrivanju.",
    "oblast": "srbija",
-   "stanje": "nije_procitan"
+   "stanje": "procitan"
+  },
+  {
+   "izvor": "Danas",
+   "napomena": "Zivi blog izbora u pokrivanju.",
+   "oblast": "srbija",
+   "stanje": "procitan"
   },
   {
    "izvor": "Vreme",
-   "napomena": "vecernji termin: nije pregledan (obim; prednost su dobili izbori, rat u Ukrajini/Iran i kupci)",
-   "oblast": "srbija",
-   "stanje": "nije_procitan"
-  },
-  {
-   "izvor": "Politika",
-   "napomena": "vecernji termin: nije pregledan (obim; prednost su dobili izbori, rat u Ukrajini/Iran i kupci)",
-   "oblast": "srbija",
-   "stanje": "nije_procitan"
-  },
-  {
-   "izvor": "Vecernje novosti",
-   "napomena": "pretraga dala samo stare tekstove",
-   "oblast": "srbija",
-   "stanje": "prazan"
-  },
-  {
-   "izvor": "NIN",
-   "napomena": "vecernji termin: nije pregledan (obim; prednost su dobili izbori, rat u Ukrajini/Iran i kupci)",
-   "oblast": "srbija",
-   "stanje": "nije_procitan"
-  },
-  {
-   "izvor": "Blic",
-   "napomena": "vecernji termin: nije pregledan (obim; prednost su dobili izbori, rat u Ukrajini/Iran i kupci)",
-   "oblast": "srbija",
-   "stanje": "nije_procitan"
-  },
-  {
-   "izvor": "B92",
-   "napomena": "blog procitan u jutarnjoj kopiji; bez podataka o izlaznosti",
+   "napomena": "CRTA rezultati (izbori) i tekst o produzenju pritvora Vucicevicu.",
    "oblast": "srbija",
    "stanje": "procitan"
   },
   {
    "izvor": "Kurir",
-   "napomena": "pretraga dala samo starije tekstove; jutarnji tekst je vec u listi",
-   "oblast": "srbija",
-   "stanje": "prazan"
-  },
-  {
-   "izvor": "Informer",
-   "napomena": "vecernji termin: nije pregledan (obim; prednost su dobili izbori, rat u Ukrajini/Iran i kupci)",
-   "oblast": "srbija",
-   "stanje": "nije_procitan"
-  },
-  {
-   "izvor": "Euronews Srbija",
-   "napomena": "vecernji termin: nije pregledan (obim; prednost su dobili izbori, rat u Ukrajini/Iran i kupci)",
-   "oblast": "srbija",
-   "stanje": "nije_procitan"
-  },
-  {
-   "izvor": "BIRN / Balkan Insight",
-   "napomena": "vecernji termin: nije pregledan (obim; prednost su dobili izbori, rat u Ukrajini/Iran i kupci)",
-   "oblast": "srbija",
-   "stanje": "nije_procitan"
-  },
-  {
-   "izvor": "KRIK",
-   "napomena": "vecernji termin: nije pregledan (obim; prednost su dobili izbori, rat u Ukrajini/Iran i kupci)",
-   "oblast": "srbija",
-   "stanje": "nije_procitan"
-  },
-  {
-   "izvor": "CINS",
-   "napomena": "vecernji termin: nije pregledan (obim; prednost su dobili izbori, rat u Ukrajini/Iran i kupci)",
-   "oblast": "srbija",
-   "stanje": "nije_procitan"
-  },
-  {
-   "izvor": "Insajder",
-   "napomena": "pretraga nije dala nov tekst",
-   "oblast": "srbija",
-   "stanje": "prazan"
-  },
-  {
-   "izvor": "BBC na srpskom",
-   "napomena": "vecernji termin: nije pregledan (obim; prednost su dobili izbori, rat u Ukrajini/Iran i kupci)",
-   "oblast": "srbija",
-   "stanje": "nije_procitan"
-  },
-  {
-   "izvor": "Radio Slobodna Evropa",
-   "napomena": "tekst o izbornom danu unet u pokrivanje",
+   "napomena": "CRTA rezultati (izbori) i Vucicevic pritvor. Kurir uzivo blog vec postoji (vc4743763a2), nije ponovo unet.",
    "oblast": "srbija",
    "stanje": "procitan"
   },
   {
-   "izvor": "021.rs",
-   "napomena": "pretraga dala samo tekstove od 24.12. koji su vec u listi",
-   "oblast": "srbija",
-   "stanje": "prazan"
-  },
-  {
-   "izvor": "Istinomer",
-   "napomena": "vecernji termin: nije pregledan (obim; prednost su dobili izbori, rat u Ukrajini/Iran i kupci)",
-   "oblast": "srbija",
-   "stanje": "nije_procitan"
-  },
-  {
-   "izvor": "TV Pink",
-   "napomena": "blog o izborima unet u pokrivanje",
+   "izvor": "B92",
+   "napomena": "Izbori (21:17), Vucicevic pritvor (nova vest), Jovanovic izjava (dopuna vab878943fe).",
    "oblast": "srbija",
    "stanje": "procitan"
-  },
-  {
-   "izvor": "Prva",
-   "napomena": "vecernji termin: nije pregledan (obim; prednost su dobili izbori, rat u Ukrajini/Iran i kupci)",
-   "oblast": "srbija",
-   "stanje": "nije_procitan"
-  },
-  {
-   "izvor": "Happy",
-   "napomena": "vecernji termin: nije pregledan (obim; prednost su dobili izbori, rat u Ukrajini/Iran i kupci)",
-   "oblast": "srbija",
-   "stanje": "nije_procitan"
   },
   {
    "izvor": "Alo",
-   "napomena": "vecernji termin: nije pregledan (obim; prednost su dobili izbori, rat u Ukrajini/Iran i kupci)",
-   "oblast": "srbija",
-   "stanje": "nije_procitan"
-  },
-  {
-   "izvor": "Telegraf",
-   "napomena": "tekst o izlaznosti do 14h procitan; isti podaci kao u zapisu",
+   "napomena": "Prvi RIK rezultati (22:01) u pokrivanju.",
    "oblast": "srbija",
    "stanje": "procitan"
   },
   {
-   "izvor": "Vlada Srbije",
-   "napomena": "vecernji termin: nije pregledan (obim; prednost su dobili izbori, rat u Ukrajini/Iran i kupci)",
+   "izvor": "Telegraf",
+   "napomena": "Zivi blog izbora procitan (prvih 100.000 znakova od oko 450.000). Zaseban tekst o Vucicevom obracanju (politika.telegraf.rs/.../4459253) nije otvoren: zahtev za link odbijen (nije odobren).",
+   "oblast": "srbija",
+   "stanje": "procitan"
+  },
+  {
+   "izvor": "Informer",
+   "napomena": "Tekst o pritvoru Vucicevica u pokrivanju; tekst Informera o rezultatima izbora nije nadjen u pretrazi.",
+   "oblast": "srbija",
+   "stanje": "procitan"
+  },
+  {
+   "izvor": "Radio Slobodna Evropa",
+   "napomena": "Otvoren unos iz izbornog bloga 2026, ali odnosi se na parlamentarne izbore 25.10.; nista o predsednickim izborima nije nadjeno.",
+   "oblast": "srbija",
+   "stanje": "prazan"
+  },
+  {
+   "izvor": "Beta",
+   "napomena": "U pretrazi se pojavila samo Latenta anketa od 22.12. (starija od 3 dana); tekst o rezultatima nije nadjen, nije stiglo zbog obima.",
    "oblast": "srbija",
    "stanje": "nije_procitan"
   },
   {
-   "izvor": "Predsednik Republike",
-   "napomena": "vecernji termin: nije pregledan (obim; prednost su dobili izbori, rat u Ukrajini/Iran i kupci)",
+   "izvor": "021.rs",
+   "napomena": "U pretrazi se pojavio blog 'Radomir Saicic je novi predsednik Srbije' i 'Prvi rezultati izbora', ali nisu otvoreni zbog obima (tema vec pokrivena sa 10 izvora).",
    "oblast": "srbija",
    "stanje": "nije_procitan"
   },
   {
-   "izvor": "Narodna skupstina",
-   "napomena": "vecernji termin: nije pregledan (obim; prednost su dobili izbori, rat u Ukrajini/Iran i kupci)",
+   "izvor": "Vecernje novosti",
+   "napomena": "Pretrage vracale samo starije tekstove (2022, oktobar 2026); tekst o predsednickim izborima nije nadjen.",
+   "oblast": "srbija",
+   "stanje": "nije_procitan"
+  },
+  {
+   "izvor": "Politika, NIN, Blic, Euronews Srbija, TV Pink, Prva, Happy, Radar, FoNet",
+   "napomena": "Nisu se pojavili u rezultatima pretrage za izbore i ostale teme; nije stiglo zbog obima (ciljane pretrage po domenu nisu radjene, jedna pretraga sa ogranicenjem domena odbijena od proxy-ja).",
+   "oblast": "srbija",
+   "stanje": "nije_procitan"
+  },
+  {
+   "izvor": "BIRN / Balkan Insight, KRIK, CINS, Insajder, BBC na srpskom, Istinomer",
+   "napomena": "Nisu pretrazivani u ovom krugu zbog obima; fokus na izbornu noc.",
    "oblast": "srbija",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "RIK",
-   "napomena": "podaci RIK o izlaznosti procitani preko medija (Direktno, Srbija Danas, TV Pink)",
+   "napomena": "Sajt RIK nije otvoren direktno; RIK podaci preuzeti posredno preko N1 (02:28) i Tanjuga (23:03).",
+   "oblast": "srbija",
+   "stanje": "nije_procitan"
+  },
+  {
+   "izvor": "Vlada Srbije, Predsednik Republike, Narodna skupstina",
+   "napomena": "Nisu otvarani zbog obima.",
+   "oblast": "srbija",
+   "stanje": "nije_procitan"
+  },
+  {
+   "izvor": "naslovi.net",
+   "napomena": "van registra; koriscen samo da se nadje link Telegrafovog teksta, nista nije uneto sa njega.",
    "oblast": "srbija",
    "stanje": "procitan"
   },
   {
    "izvor": "Reuters",
-   "napomena": "vecernji termin: nije pregledan (obim; prednost su dobili izbori, rat u Ukrajini/Iran i kupci)",
-   "oblast": "svet",
-   "stanje": "nije_procitan"
-  },
-  {
-   "izvor": "AP",
-   "napomena": "prenos u US News odbio automatsko citanje (robots)",
-   "oblast": "svet",
-   "stanje": "nije_procitan"
-  },
-  {
-   "izvor": "AFP",
-   "napomena": "preko Malay Mail, uneto u pokrivanje",
+   "napomena": "Procitan preko Spokesman-Review (Ukrajina, dopuna v7ab1c43080). US News/Reuters o Kijevu i Hasini odbija preuzimanje (robots).",
    "oblast": "svet",
    "stanje": "procitan"
   },
   {
-   "izvor": "BBC News",
-   "napomena": "vecernji termin: nije pregledan (obim; prednost su dobili izbori, rat u Ukrajini/Iran i kupci)",
+   "izvor": "AP",
+   "napomena": "Procitan preko Al Jazeere koja navodi AP kao izvor (Ukrajina, dopuna). apnews.com nije direktno otvaran.",
    "oblast": "svet",
-   "stanje": "nije_procitan"
+   "stanje": "procitan"
   },
   {
-   "izvor": "Deutsche Welle",
-   "napomena": "vecernji termin: nije pregledan (obim; prednost su dobili izbori, rat u Ukrajini/Iran i kupci)",
+   "izvor": "AFP",
+   "napomena": "Procitan preko Gulf News (Hasina, pokrivanje).",
    "oblast": "svet",
-   "stanje": "nije_procitan"
+   "stanje": "procitan"
+  },
+  {
+   "izvor": "Euronews",
+   "napomena": "Uneta vest o ubistvu nacelnika generalstaba Hezbolaha.",
+   "oblast": "svet",
+   "stanje": "procitan"
+  },
+  {
+   "izvor": "Al Jazeera English",
+   "napomena": "Uneto: Hasina; pokrivanje za Hezbolah i Ukrajinu. Tekst od 25.12. 07:26 (pre primirja) nije unet - na granici roka i vec pokriven.",
+   "oblast": "svet",
+   "stanje": "procitan"
+  },
+  {
+   "izvor": "TASS",
+   "napomena": "Tri clanka procitana (primirje, Peskov, udar na Kovelj, Kijev-mostovi); dva u pokrivanju dopune za Ukrajinu.",
+   "oblast": "svet",
+   "stanje": "procitan"
   },
   {
    "izvor": "France 24",
-   "napomena": "vecernji termin: nije pregledan (obim; prednost su dobili izbori, rat u Ukrajini/Iran i kupci)",
+   "napomena": "Dnevnik uzivo o Hezbolahu nadjen, ali sajt odbija preuzimanje (robots).",
    "oblast": "svet",
    "stanje": "nije_procitan"
   },
   {
-   "izvor": "The Guardian",
-   "napomena": "vecernji termin: nije pregledan (obim; prednost su dobili izbori, rat u Ukrajini/Iran i kupci)",
+   "izvor": "BBC News, Deutsche Welle, The Guardian, Fox News, Politico Europe, Xinhua",
+   "napomena": "Pretrage nisu vratile njihove clanke iz perioda; sajtovi nisu direktno otvarani zbog obima. Za Xinhua pretraga vratila samo clanak od 14.12.",
    "oblast": "svet",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "Wall Street Journal",
-   "napomena": "vecernji termin: nije pregledan (obim; prednost su dobili izbori, rat u Ukrajini/Iran i kupci)",
-   "oblast": "svet",
-   "stanje": "nije_procitan"
-  },
-  {
-   "izvor": "Fox News",
-   "napomena": "vecernji termin: nije pregledan (obim; prednost su dobili izbori, rat u Ukrajini/Iran i kupci)",
-   "oblast": "svet",
-   "stanje": "nije_procitan"
-  },
-  {
-   "izvor": "Politico Europe",
-   "napomena": "vecernji termin: nije pregledan (obim; prednost su dobili izbori, rat u Ukrajini/Iran i kupci)",
-   "oblast": "svet",
-   "stanje": "nije_procitan"
-  },
-  {
-   "izvor": "Euronews",
-   "napomena": "vecernji termin: nije pregledan (obim; prednost su dobili izbori, rat u Ukrajini/Iran i kupci)",
-   "oblast": "svet",
-   "stanje": "nije_procitan"
-  },
-  {
-   "izvor": "Al Jazeera English",
-   "napomena": "pretraga dala samo starije tekstove",
-   "oblast": "svet",
-   "stanje": "prazan"
-  },
-  {
-   "izvor": "Xinhua",
-   "napomena": "vecernji termin: nije pregledan (obim; prednost su dobili izbori, rat u Ukrajini/Iran i kupci)",
-   "oblast": "svet",
-   "stanje": "nije_procitan"
-  },
-  {
-   "izvor": "TASS",
-   "napomena": "vecernji termin: nije pregledan (obim; prednost su dobili izbori, rat u Ukrajini/Iran i kupci)",
+   "napomena": "Paywall; nije pokusavano.",
    "oblast": "svet",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "ISW",
-   "napomena": "pretraga nije dala procenu od 26/27.12; ranije procene vec u listi",
+   "napomena": "Uneta procena od 26.12. (preko criticalthreats.org). Iran Update 24.12. i procena 24.12. su pre roka.",
    "oblast": "geopolitika",
-   "stanje": "prazan"
-  },
-  {
-   "izvor": "Chatham House",
-   "napomena": "vecernji termin: nije pregledan (obim; prednost su dobili izbori, rat u Ukrajini/Iran i kupci)",
-   "oblast": "geopolitika",
-   "stanje": "nije_procitan"
-  },
-  {
-   "izvor": "CSIS",
-   "napomena": "vecernji termin: nije pregledan (obim; prednost su dobili izbori, rat u Ukrajini/Iran i kupci)",
-   "oblast": "geopolitika",
-   "stanje": "nije_procitan"
-  },
-  {
-   "izvor": "ECFR",
-   "napomena": "vecernji termin: nije pregledan (obim; prednost su dobili izbori, rat u Ukrajini/Iran i kupci)",
-   "oblast": "geopolitika",
-   "stanje": "nije_procitan"
-  },
-  {
-   "izvor": "Carnegie Endowment",
-   "napomena": "vecernji termin: nije pregledan (obim; prednost su dobili izbori, rat u Ukrajini/Iran i kupci)",
-   "oblast": "geopolitika",
-   "stanje": "nije_procitan"
-  },
-  {
-   "izvor": "IISS",
-   "napomena": "vecernji termin: nije pregledan (obim; prednost su dobili izbori, rat u Ukrajini/Iran i kupci)",
-   "oblast": "geopolitika",
-   "stanje": "nije_procitan"
-  },
-  {
-   "izvor": "Security Council Report",
-   "napomena": "vecernji termin: nije pregledan (obim; prednost su dobili izbori, rat u Ukrajini/Iran i kupci)",
-   "oblast": "geopolitika",
-   "stanje": "nije_procitan"
-  },
-  {
-   "izvor": "Foreign Affairs",
-   "napomena": "vecernji termin: nije pregledan (obim; prednost su dobili izbori, rat u Ukrajini/Iran i kupci)",
-   "oblast": "geopolitika",
-   "stanje": "nije_procitan"
-  },
-  {
-   "izvor": "Foreign Policy",
-   "napomena": "vecernji termin: nije pregledan (obim; prednost su dobili izbori, rat u Ukrajini/Iran i kupci)",
-   "oblast": "geopolitika",
-   "stanje": "nije_procitan"
+   "stanje": "procitan"
   },
   {
    "izvor": "War on the Rocks",
-   "napomena": "vecernji termin: nije pregledan (obim; prednost su dobili izbori, rat u Ukrajini/Iran i kupci)",
+   "napomena": "Nadjen samo tekst od 18.12. (stariji od roka, za clanove).",
    "oblast": "geopolitika",
-   "stanje": "nije_procitan"
+   "stanje": "prazan"
   },
   {
    "izvor": "Responsible Statecraft",
-   "napomena": "vecernji termin: nije pregledan (obim; prednost su dobili izbori, rat u Ukrajini/Iran i kupci)",
+   "napomena": "Pretraga vratila tekstove iz februara i septembra 2026; nista novo.",
    "oblast": "geopolitika",
-   "stanje": "nije_procitan"
+   "stanje": "prazan"
   },
   {
-   "izvor": "The Diplomat",
-   "napomena": "vecernji termin: nije pregledan (obim; prednost su dobili izbori, rat u Ukrajini/Iran i kupci)",
+   "izvor": "ECFR",
+   "napomena": "Pretraga vratila samo starije tekstove (npr. 'Decision time for Europe', januar 2026).",
    "oblast": "geopolitika",
-   "stanje": "nije_procitan"
+   "stanje": "prazan"
   },
   {
    "izvor": "European Western Balkans",
-   "napomena": "vecernji termin: nije pregledan (obim; prednost su dobili izbori, rat u Ukrajini/Iran i kupci)",
+   "napomena": "Tekst od 25.12. 11:15 UTC o predsednickoj kampanji u Srbiji procitan samo u uvodu (ostatak iza clanarine); nije unet jer pripada oblasti srbija i izbori su vec odrzani.",
+   "oblast": "geopolitika",
+   "stanje": "procitan"
+  },
+  {
+   "izvor": "Chatham House, CSIS, Carnegie Endowment, IISS, Security Council Report, The Diplomat, Al Jazeera Balkans",
+   "napomena": "Samo pretraga - vratila iskljucivo starije tekstove ili nista iz perioda; sajtovi nisu direktno otvarani zbog obima, pa nije potvrdjeno da nema novog.",
    "oblast": "geopolitika",
    "stanje": "nije_procitan"
   },
   {
-   "izvor": "Al Jazeera Balkans",
-   "napomena": "vecernji termin: nije pregledan (obim; prednost su dobili izbori, rat u Ukrajini/Iran i kupci)",
+   "izvor": "Foreign Affairs, Foreign Policy",
+   "napomena": "Paywall; nije pokusavano.",
    "oblast": "geopolitika",
    "stanje": "nije_procitan"
   },
   {
-   "izvor": "NBS",
-   "napomena": "vecernji termin: nije pregledan (obim; prednost su dobili izbori, rat u Ukrajini/Iran i kupci)",
-   "oblast": "ekonomija",
-   "stanje": "nije_procitan"
+   "izvor": "Axios, Iran International, Jerusalem Post, Sabq, The Defense Post, Kyiv Independent, Breitbart, Townhall, India News Network, Gulf News, Spokesman-Review",
+   "napomena": "van registra; korisceni za nove zapise i pokrivanje.",
+   "oblast": "svet",
+   "stanje": "procitan"
   },
   {
-   "izvor": "RZS",
-   "napomena": "vecernji termin: nije pregledan (obim; prednost su dobili izbori, rat u Ukrajini/Iran i kupci)",
-   "oblast": "ekonomija",
-   "stanje": "nije_procitan"
-  },
-  {
-   "izvor": "Ministarstvo finansija",
-   "napomena": "vecernji termin: nije pregledan (obim; prednost su dobili izbori, rat u Ukrajini/Iran i kupci)",
-   "oblast": "ekonomija",
-   "stanje": "nije_procitan"
-  },
-  {
-   "izvor": "Fiskalni savet",
-   "napomena": "vecernji termin: nije pregledan (obim; prednost su dobili izbori, rat u Ukrajini/Iran i kupci)",
-   "oblast": "ekonomija",
-   "stanje": "nije_procitan"
-  },
-  {
-   "izvor": "ECB",
-   "napomena": "vecernji termin: nije pregledan (obim; prednost su dobili izbori, rat u Ukrajini/Iran i kupci)",
-   "oblast": "ekonomija",
-   "stanje": "nije_procitan"
-  },
-  {
-   "izvor": "Eurostat",
-   "napomena": "vecernji termin: nije pregledan (obim; prednost su dobili izbori, rat u Ukrajini/Iran i kupci)",
-   "oblast": "ekonomija",
-   "stanje": "nije_procitan"
-  },
-  {
-   "izvor": "Fed",
-   "napomena": "vecernji termin: nije pregledan (obim; prednost su dobili izbori, rat u Ukrajini/Iran i kupci)",
-   "oblast": "ekonomija",
-   "stanje": "nije_procitan"
-  },
-  {
-   "izvor": "BLS",
-   "napomena": "vecernji termin: nije pregledan (obim; prednost su dobili izbori, rat u Ukrajini/Iran i kupci)",
-   "oblast": "ekonomija",
-   "stanje": "nije_procitan"
-  },
-  {
-   "izvor": "BEA",
-   "napomena": "vecernji termin: nije pregledan (obim; prednost su dobili izbori, rat u Ukrajini/Iran i kupci)",
-   "oblast": "ekonomija",
-   "stanje": "nije_procitan"
-  },
-  {
-   "izvor": "MMF",
-   "napomena": "vecernji termin: nije pregledan (obim; prednost su dobili izbori, rat u Ukrajini/Iran i kupci)",
-   "oblast": "ekonomija",
-   "stanje": "nije_procitan"
-  },
-  {
-   "izvor": "Svetska banka",
-   "napomena": "vecernji termin: nije pregledan (obim; prednost su dobili izbori, rat u Ukrajini/Iran i kupci)",
-   "oblast": "ekonomija",
-   "stanje": "nije_procitan"
-  },
-  {
-   "izvor": "IEA",
-   "napomena": "vecernji termin: nije pregledan (obim; prednost su dobili izbori, rat u Ukrajini/Iran i kupci)",
-   "oblast": "ekonomija",
-   "stanje": "nije_procitan"
-  },
-  {
-   "izvor": "EIA",
-   "napomena": "vecernji termin: nije pregledan (obim; prednost su dobili izbori, rat u Ukrajini/Iran i kupci)",
-   "oblast": "ekonomija",
-   "stanje": "nije_procitan"
-  },
-  {
-   "izvor": "OPEC",
-   "napomena": "vecernji termin: nije pregledan (obim; prednost su dobili izbori, rat u Ukrajini/Iran i kupci)",
-   "oblast": "ekonomija",
-   "stanje": "nije_procitan"
-  },
-  {
-   "izvor": "Reuters Business",
-   "napomena": "pretraga o nafti dala tekst od 25.12 (The National) - Brent i dalje 90,80 USD, vec u listi",
-   "oblast": "ekonomija",
+   "izvor": "Times of Israel, Shafaq News, The Media Line, The Jewish Chronicle, Asharq Al-Awsat, Kurdistan24",
+   "napomena": "van registra; procitani, ali sadrzaj stariji od roka ili vec pokriven - nista uneto.",
+   "oblast": "svet",
    "stanje": "prazan"
-  },
-  {
-   "izvor": "Financial Times",
-   "napomena": "vecernji termin: nije pregledan (obim; prednost su dobili izbori, rat u Ukrajini/Iran i kupci)",
-   "oblast": "ekonomija",
-   "stanje": "nije_procitan"
   },
   {
    "izvor": "Biznis.rs",
-   "napomena": "procitani tekstovi od 21.12 (budzet, pet tema) - stariji od 3 dana, nisu uneti",
+   "napomena": "Lista vesti /vesti/srbija procitana (do 27.12. 17:02); unete 2 vesti (PDV/SiTAX, strajk u Boru). Clanci 'Nova godina donosi i nova poskupljenja' (26.12) i 'Nove osnovice za PIO od januara 2027' (26.12) nisu mogli da se otvore (WebFetch odbio adresu koja nije iz pretrage, pretraga ih nije vratila).",
    "oblast": "ekonomija",
-   "stanje": "prazan"
+   "stanje": "procitan"
   },
   {
-   "izvor": "Nova ekonomija",
-   "napomena": "vecernji termin: nije pregledan (obim; prednost su dobili izbori, rat u Ukrajini/Iran i kupci)",
+   "izvor": "RZS",
+   "napomena": "Podatak o zaradama za oktobar preko B92/Tanjug; sajt stat.gov.rs nije otvaran.",
    "oblast": "ekonomija",
-   "stanje": "nije_procitan"
+   "stanje": "procitan"
   },
   {
-   "izvor": "eKapija",
-   "napomena": "vecernji termin: nije pregledan (obim; prednost su dobili izbori, rat u Ukrajini/Iran i kupci)",
+   "izvor": "NBS",
+   "napomena": "Strana nbs.rs/scripts/kursnalista se ucitava bez podataka (lista se puni skriptom); webappcenter strana 'Zvanicni srednji kurs dinara' nije nadjena pretragom; strana napomena o kursu procitana (srednji kurs EUR objavljuje se do 18h i vazi od 8h narednog radnog dana). Novih saopstenja u periodu nije nadjeno pretragom.",
    "oblast": "ekonomija",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "Bloomberg Adria",
-   "napomena": "vecernji termin: nije pregledan (obim; prednost su dobili izbori, rat u Ukrajini/Iran i kupci)",
+   "napomena": "Rubrika Ekonomija/Srbija procitana; u periodu samo tekst o stranim turistima (25.12), nije unet kao usputan. Ostalo vec poznato ili starije.",
    "oblast": "ekonomija",
-   "stanje": "nije_procitan"
+   "stanje": "prazan"
   },
   {
-   "izvor": "Fastmarkets (papir i celuloza)",
-   "napomena": "vecernji termin: nije pregledan (obim; prednost su dobili izbori, rat u Ukrajini/Iran i kupci)",
+   "izvor": "Nova ekonomija",
+   "napomena": "Pretraga i otvoreni clanci (EDS/EPS 21.12, zajam Emiratima 03.12) stariji od perioda; nista novo od 25.12.",
    "oblast": "ekonomija",
-   "stanje": "nije_procitan"
+   "stanje": "prazan"
+  },
+  {
+   "izvor": "Fiskalni savet",
+   "napomena": "Pretragom nadjene samo izjave od 04.12. i 07.12. (N1); nista novo u periodu. Sajt fiskalnisavet.rs nije otvaran.",
+   "oblast": "ekonomija",
+   "stanje": "prazan"
   },
   {
    "izvor": "EUWID Pulp and Paper",
-   "napomena": "vecernji termin: nije pregledan (obim; prednost su dobili izbori, rat u Ukrajini/Iran i kupci)",
+   "napomena": "Lista vesti procitana: poslednje vesti 23.12. (SCA najavila povecanje cene NBSK celuloze; Mondi zatvaranje pogona u Bredi) - pre perioda i nisu unete. Clanci su vecinom iza placanja.",
+   "oblast": "ekonomija",
+   "stanje": "prazan"
+  },
+  {
+   "izvor": "Fastmarkets (papir i celuloza)",
+   "napomena": "Placanje; pretraga nije dala nijedan javni tekst iz perioda.",
    "oblast": "ekonomija",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "PrintWeek",
-   "napomena": "vecernji termin: nije pregledan (obim; prednost su dobili izbori, rat u Ukrajini/Iran i kupci)",
+   "napomena": "Samo pretraga; nadjeni tekstovi o cenama papira su stari ili bez datuma (otvoren jedan, bez datuma, nije unet).",
+   "oblast": "ekonomija",
+   "stanje": "prazan"
+  },
+  {
+   "izvor": "eKapija",
+   "napomena": "Naslovna strana vratila gresku (client_error).",
    "oblast": "ekonomija",
    "stanje": "nije_procitan"
   },
   {
-   "izvor": "Lonely Planet",
-   "napomena": "vecernji termin: nije pregledan (obim; prednost su dobili izbori, rat u Ukrajini/Iran i kupci)",
-   "oblast": "putovanja",
+   "izvor": "Financial Times",
+   "napomena": "Placanje.",
+   "oblast": "ekonomija",
    "stanje": "nije_procitan"
   },
   {
-   "izvor": "Conde Nast Traveler",
-   "napomena": "vecernji termin: nije pregledan (obim; prednost su dobili izbori, rat u Ukrajini/Iran i kupci)",
-   "oblast": "putovanja",
+   "izvor": "Reuters Business",
+   "napomena": "Nije direktno citan zbog obima; vesti o nafti procitane preko AP, FXStreet i The National (van registra).",
+   "oblast": "ekonomija",
+   "stanje": "nije_procitan"
+  },
+  {
+   "izvor": "Ministarstvo finansija",
+   "napomena": "Nije stiglo zbog obima; pretraga o privremenom finansiranju vratila samo vec poznate ili starije tekstove.",
+   "oblast": "ekonomija",
+   "stanje": "nije_procitan"
+  },
+  {
+   "izvor": "ECB, Eurostat, Fed, BLS, BEA, MMF, Svetska banka, IEA, EIA, OPEC",
+   "napomena": "Nije stiglo zbog obima (praznicni period, ocekivano malo objava); sajtovi nisu otvarani.",
+   "oblast": "ekonomija",
+   "stanje": "nije_procitan"
+  },
+  {
+   "izvor": "AP (Yahoo Finance), FXStreet, The National, engine.online",
+   "napomena": "van registra; nafta i trzista, 1 vest uneta, ostalo u napomeni i pokazateljima.",
+   "oblast": "ekonomija",
+   "stanje": "procitan"
+  },
+  {
+   "izvor": "B92",
+   "napomena": "van registra; vest o zaradama (RZS preko Tanjuga).",
+   "oblast": "ekonomija",
+   "stanje": "procitan"
+  },
+  {
+   "izvor": "servisinfo.com, ukamati.com",
+   "napomena": "van registra; servisinfo.com/biz/kursna-lista odbijen (dozvola za adresu nije odobrena na vreme); ukamati.com nije nadjen pretragom.",
+   "oblast": "ekonomija",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "National Geographic Travel",
-   "napomena": "tekst o februaru procitan, ali je za 2026 (zastareo); nije unet",
+   "napomena": "Uneto Best of the World 2027 (20.10.2026). Procitan i vodic 'Where to travel in January' - nije unet jer je objavljen 2023, poslednja izmena 04.12.2025 (stariji od 90 dana).",
    "oblast": "putovanja",
-   "stanje": "prazan"
+   "stanje": "procitan"
   },
   {
-   "izvor": "BBC Travel",
-   "napomena": "vecernji termin: nije pregledan (obim; prednost su dobili izbori, rat u Ukrajini/Iran i kupci)",
-   "oblast": "putovanja",
-   "stanje": "nije_procitan"
-  },
-  {
-   "izvor": "Guardian Travel",
-   "napomena": "vecernji termin: nije pregledan (obim; prednost su dobili izbori, rat u Ukrajini/Iran i kupci)",
-   "oblast": "putovanja",
-   "stanje": "nije_procitan"
-  },
-  {
-   "izvor": "Travel + Leisure",
-   "napomena": "vecernji termin: nije pregledan (obim; prednost su dobili izbori, rat u Ukrajini/Iran i kupci)",
-   "oblast": "putovanja",
-   "stanje": "nije_procitan"
-  },
-  {
-   "izvor": "Atlas Obscura",
-   "napomena": "vecernji termin: nije pregledan (obim; prednost su dobili izbori, rat u Ukrajini/Iran i kupci)",
+   "izvor": "Lonely Planet",
+   "napomena": "Clanak 'where-to-go-in-march-for-adventure' nije mogao da se otvori (greska na sajtu); ostali LP rezultati su za 2026 ili su vec u bazi (vf47d8f7e7d).",
    "oblast": "putovanja",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "The Points Guy",
-   "napomena": "vecernji termin: nije pregledan (obim; prednost su dobili izbori, rat u Ukrajini/Iran i kupci)",
+   "napomena": "Procitan vodic za mart - odnosi se na mart 2026 (objavljen 28.01.2026), nije unet; januar 2027 vec je u bazi (v0f50f2c76b).",
    "oblast": "putovanja",
-   "stanje": "nije_procitan"
-  },
-  {
-   "izvor": "Travel Magazine",
-   "napomena": "vecernji termin: nije pregledan (obim; prednost su dobili izbori, rat u Ukrajini/Iran i kupci)",
-   "oblast": "putovanja",
-   "stanje": "nije_procitan"
-  },
-  {
-   "izvor": "B92 Putovanja",
-   "napomena": "vecernji termin: nije pregledan (obim; prednost su dobili izbori, rat u Ukrajini/Iran i kupci)",
-   "oblast": "putovanja",
-   "stanje": "nije_procitan"
+   "stanje": "prazan"
   },
   {
    "izvor": "EX-YU Aviation News",
-   "napomena": "vecernji termin: nije pregledan (obim; prednost su dobili izbori, rat u Ukrajini/Iran i kupci)",
+   "napomena": "Pretraga je vratila samo clanke iz 2025; najnoviji relevantni (Air Serbia najsevernija destinacija, FlyOne Armenia) su vec u bazi. Nova linija od 25.12. nije nadjena.",
    "oblast": "putovanja",
-   "stanje": "nije_procitan"
+   "stanje": "prazan"
   },
   {
    "izvor": "Tango Six",
-   "napomena": "vecernji termin: nije pregledan (obim; prednost su dobili izbori, rat u Ukrajini/Iran i kupci)",
+   "napomena": "Pretraga po novim linijama iz Beograda za 2027 nije vratila nijedan tangosix.rs clanak; rezultati su bili o gradskom prevozu.",
    "oblast": "putovanja",
-   "stanje": "nije_procitan"
+   "stanje": "prazan"
   },
   {
-   "izvor": "YUTA",
-   "napomena": "vecernji termin: nije pregledan (obim; prednost su dobili izbori, rat u Ukrajini/Iran i kupci)",
+   "izvor": "B92 Putovanja",
+   "napomena": "Pretraga vratila samo indeksne strane i starije tekstove (2025); noviji B92 tekstovi vec su u bazi.",
+   "oblast": "putovanja",
+   "stanje": "prazan"
+  },
+  {
+   "izvor": "Conde Nast Traveler, BBC Travel, Guardian Travel, Travel + Leisure, Atlas Obscura, Travel Magazine, YUTA",
+   "napomena": "Nisu se pojavili u rezultatima 6 pretraga; zbog ogranicenja broja pretraga nisu ciljano pretrazeni.",
    "oblast": "putovanja",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "MSP Srbije - putna upozorenja",
-   "napomena": "vecernji termin: nije pregledan (obim; prednost su dobili izbori, rat u Ukrajini/Iran i kupci)",
+   "napomena": "Nije pretrazivano - po zadatku pravila putovanja i upozorenja nisu u fokusu; nije uocen dogadjaj koji direktno pogadja putovanje iz Srbije.",
    "oblast": "putovanja",
    "stanje": "nije_procitan"
   },
   {
-   "izvor": "Jungle Tribe",
-   "napomena": "Mauricijus Nova godina unet",
+   "izvor": "Jetpac Global",
+   "napomena": "van registra; uneta lista za januar 2027.",
+   "oblast": "putovanja",
+   "stanje": "procitan"
+  },
+  {
+   "izvor": "Air Serbia",
+   "napomena": "Procitana promo akcija za 100+ destinacija (05.10.2026) - rezervacije su bile 5-11.10.2026, istekla; bez cena. Vest o 6 novih linija vec u bazi (v87cf9233d6). Nema nove egzoticne ponude.",
+   "oblast": "ponude",
+   "stanje": "prazan"
+  },
+  {
+   "izvor": "Travelland",
+   "napomena": "Uneta Hurgada iz PR clanka na Kurir.rs (23.12.2026); Dubai iz istog clanka vec postoji (vaa4f804f6f). Kipar i Malta nisu egzoticne destinacije.",
    "oblast": "ponude",
    "stanje": "procitan"
   },
   {
-   "izvor": "GlobeTracker",
-   "napomena": "vecernji termin: nije pregledan (obim; prednost su dobili izbori, rat u Ukrajini/Iran i kupci)",
-   "oblast": "ponude",
-   "stanje": "nije_procitan"
-  },
-  {
-   "izvor": "Your Way",
-   "napomena": "vecernji termin: nije pregledan (obim; prednost su dobili izbori, rat u Ukrajini/Iran i kupci)",
-   "oblast": "ponude",
-   "stanje": "nije_procitan"
-  },
-  {
-   "izvor": "Kontiki",
-   "napomena": "vecernji termin: nije pregledan (obim; prednost su dobili izbori, rat u Ukrajini/Iran i kupci)",
-   "oblast": "ponude",
-   "stanje": "nije_procitan"
-  },
-  {
-   "izvor": "Filip Travel",
-   "napomena": "vecernji termin: nije pregledan (obim; prednost su dobili izbori, rat u Ukrajini/Iran i kupci)",
-   "oblast": "ponude",
-   "stanje": "nije_procitan"
-  },
-  {
-   "izvor": "Odeon World Travel",
-   "napomena": "vecernji termin: nije pregledan (obim; prednost su dobili izbori, rat u Ukrajini/Iran i kupci)",
-   "oblast": "ponude",
-   "stanje": "nije_procitan"
-  },
-  {
-   "izvor": "Fantast",
-   "napomena": "vecernji termin: nije pregledan (obim; prednost su dobili izbori, rat u Ukrajini/Iran i kupci)",
-   "oblast": "ponude",
-   "stanje": "nije_procitan"
-  },
-  {
-   "izvor": "Travelland",
-   "napomena": "vecernji termin: nije pregledan (obim; prednost su dobili izbori, rat u Ukrajini/Iran i kupci)",
-   "oblast": "ponude",
-   "stanje": "nije_procitan"
-  },
-  {
-   "izvor": "Big Blue",
-   "napomena": "vecernji termin: nije pregledan (obim; prednost su dobili izbori, rat u Ukrajini/Iran i kupci)",
-   "oblast": "ponude",
-   "stanje": "nije_procitan"
-  },
-  {
-   "izvor": "Argus Tours",
-   "napomena": "vecernji termin: nije pregledan (obim; prednost su dobili izbori, rat u Ukrajini/Iran i kupci)",
-   "oblast": "ponude",
-   "stanje": "nije_procitan"
-  },
-  {
-   "izvor": "Ponte Travel",
-   "napomena": "vecernji termin: nije pregledan (obim; prednost su dobili izbori, rat u Ukrajini/Iran i kupci)",
-   "oblast": "ponude",
-   "stanje": "nije_procitan"
-  },
-  {
-   "izvor": "Robinson Adventure Team",
-   "napomena": "vecernji termin: nije pregledan (obim; prednost su dobili izbori, rat u Ukrajini/Iran i kupci)",
-   "oblast": "ponude",
-   "stanje": "nije_procitan"
-  },
-  {
-   "izvor": "1A Travel",
-   "napomena": "vecernji termin: nije pregledan (obim; prednost su dobili izbori, rat u Ukrajini/Iran i kupci)",
-   "oblast": "ponude",
-   "stanje": "nije_procitan"
-  },
-  {
-   "izvor": "Viva Travel",
-   "napomena": "vecernji termin: nije pregledan (obim; prednost su dobili izbori, rat u Ukrajini/Iran i kupci)",
-   "oblast": "ponude",
-   "stanje": "nije_procitan"
-  },
-  {
-   "izvor": "Dreamland",
-   "napomena": "vecernji termin: nije pregledan (obim; prednost su dobili izbori, rat u Ukrajini/Iran i kupci)",
-   "oblast": "ponude",
-   "stanje": "nije_procitan"
-  },
-  {
-   "izvor": "Manga Trip",
-   "napomena": "vecernji termin: nije pregledan (obim; prednost su dobili izbori, rat u Ukrajini/Iran i kupci)",
-   "oblast": "ponude",
-   "stanje": "nije_procitan"
-  },
-  {
-   "izvor": "Air Serbia",
-   "napomena": "stranica sa kartom Beograd-Zanzibar se pojavila u pretrazi, bez roka i termina; nije uneta",
+   "izvor": "Jungle Tribe, GlobeTracker, Your Way, Dreamland, Manga Trip, Big Blue, Odeon World Travel",
+   "napomena": "U pretragama su se pojavili samo vec poznati programi (npr. MR5-301226 = vc6b831558f) ili stari PDF cenovnici (Dreamland 2025/2026); nova ponuda nije nadjena.",
    "oblast": "ponude",
    "stanje": "prazan"
   },
   {
-   "izvor": "Turkish Airlines",
-   "napomena": "vecernji termin: nije pregledan (obim; prednost su dobili izbori, rat u Ukrajini/Iran i kupci)",
+   "izvor": "Kontiki, Filip Travel, Fantast, Argus Tours, Ponte Travel, Robinson Adventure Team, 1A Travel, Viva Travel",
+   "napomena": "Ciljane pretrage (kontiki.rs; filiptravel/argus/fantast) nisu vratile stranice ovih agencija, a WebFetch prima samo adrese iz rezultata pretrage; ostali nisu stigli zbog ogranicenja na 5 pretraga.",
    "oblast": "ponude",
    "stanje": "nije_procitan"
   },
   {
-   "izvor": "Qatar Airways",
-   "napomena": "vecernji termin: nije pregledan (obim; prednost su dobili izbori, rat u Ukrajini/Iran i kupci)",
+   "izvor": "Turkish Airlines, Qatar Airways, Emirates, flydubai, Etihad, Wizz Air",
+   "napomena": "U pretrazi promocija pojavila se samo Turkish Airlines strana za letove Turska-Srbija (obrnuti smer, nije relevantno); ostali nisu ciljano pretrazeni zbog ogranicenja broja pretraga. Wizz Air se pominje samo kao prevoznik u Travelland ponudi.",
    "oblast": "ponude",
-   "stanje": "nije_procitan"
-  },
-  {
-   "izvor": "Emirates",
-   "napomena": "vecernji termin: nije pregledan (obim; prednost su dobili izbori, rat u Ukrajini/Iran i kupci)",
-   "oblast": "ponude",
-   "stanje": "nije_procitan"
-  },
-  {
-   "izvor": "flydubai",
-   "napomena": "vecernji termin: nije pregledan (obim; prednost su dobili izbori, rat u Ukrajini/Iran i kupci)",
-   "oblast": "ponude",
-   "stanje": "nije_procitan"
-  },
-  {
-   "izvor": "Etihad",
-   "napomena": "vecernji termin: nije pregledan (obim; prednost su dobili izbori, rat u Ukrajini/Iran i kupci)",
-   "oblast": "ponude",
-   "stanje": "nije_procitan"
-  },
-  {
-   "izvor": "Wizz Air",
-   "napomena": "vecernji termin: nije pregledan (obim; prednost su dobili izbori, rat u Ukrajini/Iran i kupci)",
-   "oblast": "ponude",
-   "stanje": "nije_procitan"
-  },
-  {
-   "izvor": "Harvard Business Review",
-   "napomena": "pretraga nije dala nov tekst iz decembra 2026",
-   "oblast": "razvoj",
-   "stanje": "prazan"
-  },
-  {
-   "izvor": "McKinsey Insights",
-   "napomena": "vecernji termin: nije pregledan (obim; prednost su dobili izbori, rat u Ukrajini/Iran i kupci)",
-   "oblast": "razvoj",
-   "stanje": "nije_procitan"
-  },
-  {
-   "izvor": "MIT Sloan Management Review",
-   "napomena": "vecernji termin: nije pregledan (obim; prednost su dobili izbori, rat u Ukrajini/Iran i kupci)",
-   "oblast": "razvoj",
-   "stanje": "nije_procitan"
-  },
-  {
-   "izvor": "Knowledge at Wharton",
-   "napomena": "vecernji termin: nije pregledan (obim; prednost su dobili izbori, rat u Ukrajini/Iran i kupci)",
-   "oblast": "razvoj",
-   "stanje": "nije_procitan"
-  },
-  {
-   "izvor": "Stanford GSB Insights",
-   "napomena": "vecernji termin: nije pregledan (obim; prednost su dobili izbori, rat u Ukrajini/Iran i kupci)",
-   "oblast": "razvoj",
-   "stanje": "nije_procitan"
-  },
-  {
-   "izvor": "Behavioral Scientist",
-   "napomena": "vecernji termin: nije pregledan (obim; prednost su dobili izbori, rat u Ukrajini/Iran i kupci)",
-   "oblast": "razvoj",
-   "stanje": "nije_procitan"
-  },
-  {
-   "izvor": "Greater Good",
-   "napomena": "vecernji termin: nije pregledan (obim; prednost su dobili izbori, rat u Ukrajini/Iran i kupci)",
-   "oblast": "razvoj",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "Farnam Street",
-   "napomena": "Brain Food 20.12 unet",
+   "napomena": "Brain Food 27.12. unet.",
    "oblast": "razvoj",
    "stanje": "procitan"
   },
   {
-   "izvor": "James Clear",
-   "napomena": "pretraga nije dala nov tekst posle 24.12",
+   "izvor": "Greater Good",
+   "napomena": "RSS pregledan; unet clanak od 23.12. Ostalo novo (podkast Awe-Makers 24.12., top podkasti 2026, porodica 21.12.) nije uneto kao manje relevantno.",
+   "oblast": "razvoj",
+   "stanje": "procitan"
+  },
+  {
+   "izvor": "Psyche",
+   "napomena": "Naslovna pregledana; procitan 'The best way to exercise self-control...' ali strana nema datum objave, pa nije uneto.",
+   "oblast": "razvoj",
+   "stanje": "prazan"
+  },
+  {
+   "izvor": "Big Think",
+   "napomena": "Lista Mind and Behavior pregledana; clanci bez datuma na strani (npr. 'One reason we're getting worse at talking with each other'), nista nije otvarano ni uneto.",
    "oblast": "razvoj",
    "stanje": "prazan"
   },
   {
    "izvor": "Cal Newport",
-   "napomena": "vecernji termin: nije pregledan (obim; prednost su dobili izbori, rat u Ukrajini/Iran i kupci)",
+   "napomena": "Dostupna samo zastarela kopija liste (Goodreads, 9.12.); nije bilo moguce proveriti nove tekstove.",
    "oblast": "razvoj",
    "stanje": "nije_procitan"
   },
   {
-   "izvor": "Big Think",
-   "napomena": "vecernji termin: nije pregledan (obim; prednost su dobili izbori, rat u Ukrajini/Iran i kupci)",
+   "izvor": "Knowledge at Wharton",
+   "napomena": "Dostupna samo kopija liste od 18.12. (najnovije 8.12, vec poznato); nove objave nisu proverene.",
    "oblast": "razvoj",
    "stanje": "nije_procitan"
   },
   {
-   "izvor": "Psyche",
-   "napomena": "vecernji termin: nije pregledan (obim; prednost su dobili izbori, rat u Ukrajini/Iran i kupci)",
+   "izvor": "Harvard Business Review",
+   "napomena": "Pretraga nije dala nove hbr.org/2026/12 clanke posle 21.12; feed agregator (tagteam) preusmerava i nije citljiv. HBR IdeaCast obradjen preko Apple Podcasts (uneta epizoda 22.12).",
    "oblast": "razvoj",
    "stanje": "nije_procitan"
   },
   {
-   "izvor": "Harvard Program on Negotiation",
-   "napomena": "pretraga dala samo stranice sa oznakama, bez novog clanka",
-   "oblast": "komunikacija",
-   "stanje": "prazan"
-  },
-  {
-   "izvor": "Black Swan Group",
-   "napomena": "vecernji termin: nije pregledan (obim; prednost su dobili izbori, rat u Ukrajini/Iran i kupci)",
-   "oblast": "komunikacija",
+   "izvor": "McKinsey Insights, MIT Sloan Management Review, Stanford GSB Insights, Behavioral Scientist, James Clear",
+   "napomena": "Nije stiglo zbog obima (James Clear 3-2-1 izlazi sredom, poslednji 24.12. vec poznat).",
+   "oblast": "razvoj",
    "stanje": "nije_procitan"
   },
   {
-   "izvor": "Kellogg Insight",
-   "napomena": "vecernji termin: nije pregledan (obim; prednost su dobili izbori, rat u Ukrajini/Iran i kupci)",
-   "oblast": "komunikacija",
-   "stanje": "nije_procitan"
+   "izvor": "Forbes Australia",
+   "napomena": "van registra; unet clanak o praznicnom iskljucivanju lidera.",
+   "oblast": "razvoj",
+   "stanje": "procitan"
   },
   {
-   "izvor": "Think Fast Talk Smart (Stanford)",
-   "napomena": "vecernji termin: nije pregledan (obim; prednost su dobili izbori, rat u Ukrajini/Iran i kupci)",
-   "oblast": "komunikacija",
-   "stanje": "nije_procitan"
+   "izvor": "Fast Company",
+   "napomena": "van registra; procitan '18 ways leaders turn year-end reflection into a better next year' (7.12.), nije unet jer je sadrzajno slican Forbes tekstu i manje konkretan.",
+   "oblast": "razvoj",
+   "stanje": "procitan"
   },
   {
-   "izvor": "Center for Creative Leadership",
-   "napomena": "vecernji termin: nije pregledan (obim; prednost su dobili izbori, rat u Ukrajini/Iran i kupci)",
-   "oblast": "komunikacija",
-   "stanje": "nije_procitan"
-  },
-  {
-   "izvor": "Gallup Workplace",
-   "napomena": "vecernji termin: nije pregledan (obim; prednost su dobili izbori, rat u Ukrajini/Iran i kupci)",
-   "oblast": "komunikacija",
-   "stanje": "nije_procitan"
-  },
-  {
-   "izvor": "First Round Review",
-   "napomena": "vecernji termin: nije pregledan (obim; prednost su dobili izbori, rat u Ukrajini/Iran i kupci)",
-   "oblast": "komunikacija",
-   "stanje": "nije_procitan"
-  },
-  {
-   "izvor": "Radical Candor",
-   "napomena": "vecernji termin: nije pregledan (obim; prednost su dobili izbori, rat u Ukrajini/Iran i kupci)",
-   "oblast": "komunikacija",
-   "stanje": "nije_procitan"
+   "izvor": "HBR IdeaCast, The Diary Of A CEO, Huberman Lab, Tim Ferriss Show",
+   "napomena": "van registra (podkasti); uneti IdeaCast 22.12. i DOAC Rick Rubin 18.12. Huberman (Gul Dolen, psihodelici, 21.12.) procitan opis, nije unet kao van teme licnog razvoja; Tim Ferriss bez nove epizode posle 17.12. (#894 o zdravlju mozga, nije uneta).",
+   "oblast": "razvoj",
+   "stanje": "procitan"
   },
   {
    "izvor": "Admired Leadership",
-   "napomena": "vecernji termin: nije pregledan (obim; prednost su dobili izbori, rat u Ukrajini/Iran i kupci)",
-   "oblast": "komunikacija",
-   "stanje": "nije_procitan"
-  },
-  {
-   "izvor": "Duarte",
-   "napomena": "vecernji termin: nije pregledan (obim; prednost su dobili izbori, rat u Ukrajini/Iran i kupci)",
-   "oblast": "komunikacija",
-   "stanje": "nije_procitan"
-  },
-  {
-   "izvor": "Six Minutes",
-   "napomena": "vecernji termin: nije pregledan (obim; prednost su dobili izbori, rat u Ukrajini/Iran i kupci)",
-   "oblast": "komunikacija",
-   "stanje": "nije_procitan"
-  },
-  {
-   "izvor": "Toastmasters Magazine",
-   "napomena": "vecernji termin: nije pregledan (obim; prednost su dobili izbori, rat u Ukrajini/Iran i kupci)",
-   "oblast": "komunikacija",
-   "stanje": "nije_procitan"
-  },
-  {
-   "izvor": "Direktno.rs",
-   "napomena": "van registra; izlaznost do 16h unet kao glavni izvor",
-   "oblast": "srbija",
-   "stanje": "procitan"
-  },
-  {
-   "izvor": "Mondo",
-   "napomena": "van registra; CRTA presek",
-   "oblast": "srbija",
-   "stanje": "procitan"
-  },
-  {
-   "izvor": "Srbija Danas",
-   "napomena": "van registra; izlaznost do 14h",
-   "oblast": "srbija",
-   "stanje": "procitan"
-  },
-  {
-   "izvor": "Newsmax Balkans",
-   "napomena": "van registra; blog izbornog dana",
-   "oblast": "srbija",
-   "stanje": "procitan"
-  },
-  {
-   "izvor": "Anadolu (preko A News)",
-   "napomena": "van registra",
-   "oblast": "svet",
-   "stanje": "procitan"
-  },
-  {
-   "izvor": "CNN (preko KRDO)",
-   "napomena": "van registra; sajt odbio automatsko citanje (robots)",
-   "oblast": "svet",
-   "stanje": "nije_procitan"
-  },
-  {
-   "izvor": "Mehr News",
-   "napomena": "van registra; sajt nedostupan za citanje (robots)",
-   "oblast": "geopolitika",
-   "stanje": "nije_procitan"
-  },
-  {
-   "izvor": "Republic World",
-   "napomena": "van registra",
-   "oblast": "geopolitika",
-   "stanje": "procitan"
-  },
-  {
-   "izvor": "The Nation (Pakistan)",
-   "napomena": "van registra; dopuna postojecem zapisu o Ormuzu",
-   "oblast": "geopolitika",
-   "stanje": "procitan"
-  },
-  {
-   "izvor": "IMD",
-   "napomena": "van registra; unet",
+   "napomena": "Arhiva pregledana; uneti tekstovi od 27.12. i 28.12. Neuneti novi: 'Sometimes You Need a Physical Metaphor...' (26.12.), 'Shake Up the Team's Snow Globe...' (25.12.), 'Because Everyone Else Is Doing It' (24.12.), 'Split the Work in a Crisis' (21.12.) - nisu otvarani.",
    "oblast": "komunikacija",
    "stanje": "procitan"
   },
   {
-   "izvor": "The Traveler",
-   "napomena": "van registra; unet",
-   "oblast": "putovanja",
+   "izvor": "Harvard Program on Negotiation",
+   "napomena": "Uneto 'How to Negotiate in Cross-Cultural Situations' (24.12.). 'A Negotiation Preparation Checklist' je ponovo istaknut tekst od 5.5.2026, nije unet. Ostali decembarski (Distributive Negotiation, Michael Scott, Learning from Feedback) nisu otvarani.",
+   "oblast": "komunikacija",
    "stanje": "procitan"
   },
   {
-   "izvor": "weather2travel",
-   "napomena": "van registra; tekst bez datuma objave, nije unet",
-   "oblast": "putovanja",
+   "izvor": "Black Swan Group",
+   "napomena": "Lista newslettera pregledana; najnoviji tekst (22.12.) vec poznat.",
+   "oblast": "komunikacija",
    "stanje": "prazan"
+  },
+  {
+   "izvor": "Think Fast Talk Smart (Stanford)",
+   "napomena": "Stranica na gsb.stanford.edu zastarela (prebaceno na fastersmarter.io); Apple lista dostupna samo kao kopija od 21.12; poznate epizode do 352 (24.12.).",
+   "oblast": "komunikacija",
+   "stanje": "prazan"
+  },
+  {
+   "izvor": "Gallup Workplace",
+   "napomena": "Na listi je 'Managers Communicate Less Than They Think' (20.12., https://www.gallup.com/workplace/717773/communicate-less-think.aspx) - verovatno originalni izvor za vfa2de253b3, ali strana nije mogla da se otvori (zahtev za dozvolu nije odobren na vreme), pa dopuna nije uneta.",
+   "oblast": "komunikacija",
+   "stanje": "nije_procitan"
+  },
+  {
+   "izvor": "Coaching for Leaders",
+   "napomena": "van registra (podkast); uneta epizoda od 28.12.",
+   "oblast": "komunikacija",
+   "stanje": "procitan"
+  },
+  {
+   "izvor": "Radical Candor",
+   "napomena": "Procitan 'A Radical Candor Year-End Reflection for Leaders' - objavljen 19.12.2025 (azuriran 4/2026), prestar.",
+   "oblast": "komunikacija",
+   "stanje": "prazan"
+  },
+  {
+   "izvor": "Kellogg Insight, Center for Creative Leadership, First Round Review, Duarte, Six Minutes, Toastmasters Magazine",
+   "napomena": "Nije stiglo zbog obima; pretraga za Kellogg nije dala upotrebljive liste.",
+   "oblast": "komunikacija",
+   "stanje": "nije_procitan"
+  },
+  {
+   "izvor": "McKinsey Author Talks",
+   "napomena": "van registra; koriscen kao izvor za predlog knjige (Abrahams).",
+   "oblast": "komunikacija",
+   "stanje": "procitan"
   }
  ],
  "rezime": "",
  "tumacenja": [],
- "ukupno": 1116
+ "ukupno": 1126
 }
