@@ -19,25 +19,25 @@
   ]
  },
  "nove_po_oblasti": {
-  "ekonomija": 4,
+  "ekonomija": 0,
   "geopolitika": 0,
-  "komunikacija": 3,
-  "ponude": 2,
-  "putovanja": 2,
-  "razvoj": 2,
-  "srbija": 7,
-  "svet": 3
+  "komunikacija": 0,
+  "ponude": 1,
+  "putovanja": 0,
+  "razvoj": 1,
+  "srbija": 0,
+  "svet": 1
  },
- "osvezeno": "2026-12-28T18:00:00+01:00",
+ "osvezeno": "2026-12-29T08:30:00+01:00",
  "po_oblasti": {
-  "ekonomija": 197,
-  "geopolitika": 120,
-  "komunikacija": 110,
-  "ponude": 75,
-  "putovanja": 82,
-  "razvoj": 115,
-  "srbija": 193,
-  "svet": 220
+  "ekonomija": 192,
+  "geopolitika": 119,
+  "komunikacija": 108,
+  "ponude": 74,
+  "putovanja": 80,
+  "razvoj": 114,
+  "srbija": 188,
+  "svet": 215
  },
  "pocetak": "2026-11-27T15:00:00+01:00",
  "pokazatelji": [
@@ -80,565 +80,901 @@
  ],
  "pokrivenost": [
   {
-   "izvor": "RTS",
-   "napomena": "Tekst o izbornim rokovima (Marinkovic) u dopuni; Vucicevo obracanje od 27.12. u pokrivanju SNS reakcija. Naslovna rts.rs odbijena (zahtev za dozvolu nije odobren na vreme).",
-   "oblast": "srbija",
-   "stanje": "procitan"
-  },
-  {
-   "izvor": "Tanjug",
-   "napomena": "RIK 07:08, ODIHR 17:00, Balac 08:57, Patrijarh 12:45, Cacilend 16:28, Jerkovic 27.12. Naslovna tanjug.rs odbijena (dozvola nije odobrena na vreme).",
-   "oblast": "srbija",
-   "stanje": "procitan"
-  },
-  {
-   "izvor": "Beta",
-   "napomena": "Balac (09:40) i RIK rokovi (09:35); ostali Beta tekstovi procitani preko N1 (ODIHR, Kina, Plenkovic).",
-   "oblast": "srbija",
-   "stanje": "procitan"
-  },
-  {
-   "izvor": "FoNet",
-   "napomena": "Posredno: FoNet tekstovi na Danasu (RIK rezultati, Nova/Radar), N1 (Nova/Radar) i Novoj (ODIHR); sajt fonet.rs nije otvaran.",
-   "oblast": "srbija",
-   "stanje": "procitan"
-  },
-  {
    "izvor": "N1",
-   "napomena": "ODIHR (Beta), Balac, Kosta, Kina, Plenkovic, Nova/Radar. Naslovna n1info.rs vracena iz kesa od 27.12. uvece, bez novih vesti.",
+   "napomena": "Procitan tekst od 27.12. 20:59 (dopuna). Lista n1info.rs/vesti odbijena (PROVENANCE_REQUIRED: dozvola za citanje nove adrese nije odobrena u ovom terminu (niko nije prisutan da odobri)).",
    "oblast": "srbija",
    "stanje": "procitan"
   },
   {
    "izvor": "Nova",
-   "napomena": "ODIHR (FoNet, 17:42). Naslovna nova.rs odbijena (dozvola nije odobrena na vreme).",
+   "napomena": "Procitan tekst od 27.12. 20:54 (dopuna); drugi clanak odbijen (PROVENANCE_REQUIRED: dozvola za citanje nove adrese nije odobrena u ovom terminu (niko nije prisutan da odobri)).",
+   "oblast": "srbija",
+   "stanje": "procitan"
+  },
+  {
+   "izvor": "B92",
+   "napomena": "Procitan pregled cestitki 27.12. 22:53; lista b92.net/info/politika odbijena (PROVENANCE_REQUIRED: dozvola za citanje nove adrese nije odobrena u ovom terminu (niko nije prisutan da odobri)).",
+   "oblast": "srbija",
+   "stanje": "procitan"
+  },
+  {
+   "izvor": "Vecernje novosti",
+   "napomena": "Procitana lista novosti.rs/srbija (naslovi 28.12); dva politicka clanka odbijena (PROVENANCE_REQUIRED: dozvola za citanje nove adrese nije odobrena u ovom terminu (niko nije prisutan da odobri)).",
    "oblast": "srbija",
    "stanje": "procitan"
   },
   {
    "izvor": "Danas",
-   "napomena": "Naslovna procitana (lista 28.12.); ODIHR, Cacilend, RIK rezultati, Nova/Radar. Neotvoreni zbog obima: Sider, BBC o izlaznosti, ruski mediji o Saicicu, Kosovo (Hadziu), Baucal, rektor, GSP Beograd, oruzari Kragujevac.",
-   "oblast": "srbija",
-   "stanje": "procitan"
-  },
-  {
-   "izvor": "Radar",
-   "napomena": "Radar nije pretrazivan zasebno; pominje se samo kroz Vreme (dokumenta o Telekomu) i odbor (Nova/Radar).",
+   "napomena": "Naslovna/rubrika odbijena: PROVENANCE_REQUIRED: dozvola za citanje nove adrese nije odobrena u ovom terminu (niko nije prisutan da odobri).",
    "oblast": "srbija",
    "stanje": "nije_procitan"
   },
   {
-   "izvor": "Vreme",
-   "napomena": "Najvise procitanih tekstova: Vucic/Bakic, Djukanovic, CRTA, Novi Pazar, Dacic/Cacilend, Informer.",
-   "oblast": "srbija",
-   "stanje": "procitan"
-  },
-  {
-   "izvor": "Politika",
-   "napomena": "Djukanovicev autorski tekst u Politici trazen pretragom sa ogranicenjem na politika.rs - nije nadjen; nista nije otvoreno.",
+   "izvor": "Informer",
+   "napomena": "Naslovna/rubrika odbijena: PROVENANCE_REQUIRED: dozvola za citanje nove adrese nije odobrena u ovom terminu (niko nije prisutan da odobri).",
    "oblast": "srbija",
    "stanje": "nije_procitan"
   },
   {
-   "izvor": "Vecernje novosti",
-   "napomena": "Balac (08:51) i Zelenski (17:45). Tekst 'Saicic dobio skoro 560.000 manje...' i ostali naslovi iz bocne liste (Hadziu, REM krivicna prijava, Brnabic pretnje, Forum pravnika) nisu otvoreni - dozvola za link iz liste nije odobrena.",
+   "izvor": "Kurir",
+   "napomena": "Naslovna/rubrika odbijena: PROVENANCE_REQUIRED: dozvola za citanje nove adrese nije odobrena u ovom terminu (niko nije prisutan da odobri).",
    "oblast": "srbija",
-   "stanje": "procitan"
+   "stanje": "nije_procitan"
   },
   {
-   "izvor": "NIN",
-   "napomena": "Nije pretrazivan zbog obima.",
+   "izvor": "RTS",
+   "napomena": "Naslovna/rubrika odbijena: PROVENANCE_REQUIRED: dozvola za citanje nove adrese nije odobrena u ovom terminu (niko nije prisutan da odobri).",
+   "oblast": "srbija",
+   "stanje": "nije_procitan"
+  },
+  {
+   "izvor": "Tanjug",
+   "napomena": "Naslovna/rubrika odbijena: PROVENANCE_REQUIRED: dozvola za citanje nove adrese nije odobrena u ovom terminu (niko nije prisutan da odobri).",
    "oblast": "srbija",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "Blic",
-   "napomena": "Nije pretrazivan zbog obima.",
-   "oblast": "srbija",
-   "stanje": "nije_procitan"
-  },
-  {
-   "izvor": "B92",
-   "napomena": "Analiza (DW) o pobedi i niskoj izlaznosti (10:24).",
-   "oblast": "srbija",
-   "stanje": "procitan"
-  },
-  {
-   "izvor": "Kurir",
-   "napomena": "ODIHR (16:31) i javno slusanje o Cacilendu (15:37). Naslovna kurir.rs odbijena (dozvola nije odobrena).",
-   "oblast": "srbija",
-   "stanje": "procitan"
-  },
-  {
-   "izvor": "Informer",
-   "napomena": "Naslovna (lista 28.12.) i tekstovi: Vucic X, Brnabic, Vulin, Informer TV (2). Neotvoreni: Djukanovic, Antic, Krstic, Canak, Brnabic o Balacu (link iz liste nije dozvoljen).",
-   "oblast": "srbija",
-   "stanje": "procitan"
-  },
-  {
-   "izvor": "Alo",
-   "napomena": "Pretraga sa ogranicenjem na alo.rs vratila samo starije tekstove; nista od 28.12. nije nadjeno ni otvoreno.",
+   "napomena": "Naslovna/rubrika odbijena: PROVENANCE_REQUIRED: dozvola za citanje nove adrese nije odobrena u ovom terminu (niko nije prisutan da odobri).",
    "oblast": "srbija",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "Telegraf",
-   "napomena": "Nije pretrazivan zbog obima.",
+   "napomena": "Naslovna/rubrika odbijena: PROVENANCE_REQUIRED: dozvola za citanje nove adrese nije odobrena u ovom terminu (niko nije prisutan da odobri).",
    "oblast": "srbija",
    "stanje": "nije_procitan"
   },
   {
-   "izvor": "Euronews Srbija",
-   "napomena": "Nije pretrazivan zbog obima.",
-   "oblast": "srbija",
-   "stanje": "nije_procitan"
-  },
-  {
-   "izvor": "TV Pink, Prva, Happy",
-   "napomena": "Nisu pretrazivani zbog obima.",
-   "oblast": "srbija",
-   "stanje": "nije_procitan"
-  },
-  {
-   "izvor": "021.rs",
-   "napomena": "Micin o hapsenju Balaca (11:44). Bocna lista 021 bila iz kesa od 28.12. 05:35 (samo 27.12.); linkovi iz liste nisu dozvoljeni.",
-   "oblast": "srbija",
-   "stanje": "procitan"
-  },
-  {
-   "izvor": "BBC na srpskom",
-   "napomena": "Tekst o izlaznosti vidjen u listi Danasa (14:45), nije otvoren zbog obima.",
-   "oblast": "srbija",
-   "stanje": "nije_procitan"
-  },
-  {
-   "izvor": "BIRN / Balkan Insight, KRIK, CINS, Insajder, Istinomer",
-   "napomena": "Nisu pretrazivani zbog obima.",
-   "oblast": "srbija",
-   "stanje": "nije_procitan"
-  },
-  {
-   "izvor": "Radio Slobodna Evropa",
-   "napomena": "Nije pretrazivan u ovom krugu.",
-   "oblast": "srbija",
-   "stanje": "nije_procitan"
-  },
-  {
-   "izvor": "RIK",
-   "napomena": "Sajt RIK nije otvaran; podaci RIK preko Tanjuga i Danasa/FoNeta. Preliminarni izvestaj najavljen za oko 20h, posle ovog osvezavanja.",
-   "oblast": "srbija",
-   "stanje": "nije_procitan"
-  },
-  {
-   "izvor": "Vlada Srbije, Predsednik Republike, Narodna skupstina",
-   "napomena": "Nisu otvarani zbog obima.",
+   "izvor": "Politika",
+   "napomena": "Naslovna/rubrika odbijena: PROVENANCE_REQUIRED: dozvola za citanje nove adrese nije odobrena u ovom terminu (niko nije prisutan da odobri).",
    "oblast": "srbija",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "Reuters",
-   "napomena": "Procitan posredno preko Dawn live bloga (iranski odgovor na poruku SAD, tanker kod Hasaba, Brent) - dopuna v66c972d507. StreetInsider Reuters lista vratila samo vesti od 23-24.12.",
+   "napomena": "Posredno: Reuters tekstovi na Al-Monitoru (27.12) i Khaleej Timesu (18.12, star); direktno nije otvaran.",
    "oblast": "svet",
    "stanje": "procitan"
-  },
-  {
-   "izvor": "AFP",
-   "napomena": "Samo posredno: unosi u Dawn live blogu o Libanu navode AFP; nista posebno uneto.",
-   "oblast": "svet",
-   "stanje": "procitan"
-  },
-  {
-   "izvor": "TASS",
-   "napomena": "Clanak od 24.12. (Peskov o oborenom objektu u Finskoj) u pokrivanju zapisa o Kh-101; tass.com/world/2210315 je iz oktobra.",
-   "oblast": "svet",
-   "stanje": "procitan"
-  },
-  {
-   "izvor": "AP, BBC News, Deutsche Welle, France 24, The Guardian, Fox News, Politico Europe, Euronews, Xinhua",
-   "napomena": "Pretrage nisu vratile njihove clanke objavljene posle 25.12. 18:00 (indeks pretrage kasni nekoliko dana); sajtovi nisu direktno otvarani jer adrese nisu bile u rezultatima.",
-   "oblast": "svet",
-   "stanje": "nije_procitan"
   },
   {
    "izvor": "Al Jazeera English",
-   "napomena": "Direktno nije procitan nijedan tekst iz perioda; pretraga vratila live blogove do 23.12. Njegovi navodi vidjeni su samo kroz Dawn live blog.",
+   "napomena": "Lista odbijena: PROVENANCE_REQUIRED: dozvola za citanje nove adrese nije odobrena u ovom terminu (niko nije prisutan da odobri).",
    "oblast": "svet",
    "stanje": "nije_procitan"
   },
   {
-   "izvor": "Wall Street Journal",
-   "napomena": "Paywall; nije pokusavano.",
+   "izvor": "Interfax (van registra)",
+   "napomena": "Tri teksta o Kubi i jedan o Iranu.",
    "oblast": "svet",
-   "stanje": "nije_procitan"
+   "stanje": "procitan"
   },
   {
    "izvor": "ISW",
-   "napomena": "Pretraga vratila procene do 24.12.; procene od 27. i 28.12. nisu nadjene.",
+   "napomena": "Najnovija dostupna procena je od 26.12. (vec u listi); procene za 27. i 28.12. nisu nadjene.",
    "oblast": "geopolitika",
-   "stanje": "nije_procitan"
-  },
-  {
-   "izvor": "Chatham House, CSIS, ECFR, Carnegie Endowment, IISS, Security Council Report, War on the Rocks, Responsible Statecraft, The Diplomat, European Western Balkans, Al Jazeera Balkans",
-   "napomena": "Nisu pregledani u ovom terminu zbog obima; prioritet su bile vesti posle 28.12. 08:30.",
-   "oblast": "geopolitika",
-   "stanje": "nije_procitan"
-  },
-  {
-   "izvor": "Foreign Affairs, Foreign Policy",
-   "napomena": "Paywall; nije pokusavano.",
-   "oblast": "geopolitika",
-   "stanje": "nije_procitan"
-  },
-  {
-   "izvor": "Kyiv Independent, Yle, United24 Media, Dawn",
-   "napomena": "van registra; korisceni za nove zapise, pokrivanje i dopunu.",
-   "oblast": "svet",
-   "stanje": "procitan"
-  },
-  {
-   "izvor": "Iran International",
-   "napomena": "van registra; procitani tekstovi od 25-27.12. (nuklearna fatva, budzet za vojsku, Izrael-Hezbolah) imali su samo uvod, telo clanka nije bilo dostupno - nista uneto.",
-   "oblast": "svet",
-   "stanje": "procitan"
-  },
-  {
-   "izvor": "Times of Israel, Qatar Tribune, Shafaq News, Asharq Al-Awsat, Anadolu, bluewin (Keystone-SDA), NV, kurs.com.ua, StreetInsider, RFE/RL",
-   "napomena": "van registra; otvoreni clanci stariji od roka (oktobar - 24.12.) - nista uneto.",
-   "oblast": "svet",
    "stanje": "prazan"
-  },
-  {
-   "izvor": "i24NEWS, ThePrint",
-   "napomena": "van registra; stranica zahteva JavaScript / Cloudflare provera.",
-   "oblast": "svet",
-   "stanje": "nije_procitan"
   },
   {
    "izvor": "NBS",
-   "napomena": "nbs.rs/scripts/kursnalista se ucitava bez podataka, nbs.rs/kursnaListaModul/srednjiKurs.faces vraca binarni sadrzaj; webappcenter strana nije nadjena pretragom. Srednji kurs EUR za 28.12. procitan preko Kurir Biznis i Vecernjih novosti. Novih saopstenja NBS nije trazeno posebno.",
+   "napomena": "Posredno preko Vecernjih novosti (srednji kurs EUR za 28.12. 117,6486); kursna lista za 29.12. nije nadjena; strana NBS odbijena (PROVENANCE_REQUIRED: dozvola za citanje nove adrese nije odobrena u ovom terminu (niko nije prisutan da odobri)).",
    "oblast": "ekonomija",
-   "stanje": "nije_procitan"
+   "stanje": "procitan"
   },
   {
-   "izvor": "servisinfo.com, ukamati.com",
-   "napomena": "WebFetch odbio obe adrese (servisinfo.com/biz/kursna-lista, ukamati.com/rs/kursna-lista) - adrese nisu iz rezultata pretrage, zahtev za dozvolu nije odobren na vreme; pretraga ih nije vratila.",
+   "izvor": "Fastmarkets (papir i celuloza)",
+   "napomena": "Preko Packaging Dive (21.12) - starije od 3 dana, nije uneto.",
    "oblast": "ekonomija",
-   "stanje": "nije_procitan"
+   "stanje": "prazan"
   },
   {
    "izvor": "Biznis.rs",
-   "napomena": "Liste /vesti/srbija i /category/vesti procitane (do 28.12. 15:37). Clanci iz perioda (npr. 'Javni sektor u Srbiji zaposljava 610.000 ljudi, visak je bar 10 odsto', 'Nova godina donosi i nova poskupljenja', GSP pred blokadom, Telekom - tuzilastvo, Gorenje - ceski regulator) nisu mogli da se otvore: WebFetch odbija adrese koje nisu iz pretrage, a pretraga ih nije vratila. Nista nije uneto.",
-   "oblast": "ekonomija",
-   "stanje": "prazan"
-  },
-  {
-   "izvor": "B92",
-   "napomena": "Van registra (agencijski tekstovi Tanjuga). Lista biz/svet procitana; uneta 4 zapisa (AERS, ruski TNG + gasna skladista, pad evra, Tramp/Fed).",
-   "oblast": "ekonomija",
-   "stanje": "procitan"
-  },
-  {
-   "izvor": "Kurir Biznis, Vecernje novosti",
-   "napomena": "Van registra. Kursna lista za 28.12. (samo srednji kurs EUR i USD, bez kupovnog/prodajnog i broja liste); Kurir tekst o padu evra unet.",
-   "oblast": "ekonomija",
-   "stanje": "procitan"
-  },
-  {
-   "izvor": "Trading Economics",
-   "napomena": "Van registra. Strana Brent procitana za pokazatelj; tri vesti od 28.12. ('Brent Pulls Back on Moday', 'Brent Steadies on Monday', 'Brent Crude Steadies With Middle East Supply in Focus') nisu otvorene - adrese nisu iz pretrage, pretraga ih nije vratila.",
-   "oblast": "ekonomija",
-   "stanje": "procitan"
-  },
-  {
-   "izvor": "EUWID Pulp and Paper",
-   "napomena": "Lista /topic/pulp procitana: poslednja vest 23.12. (SCA najavila povecanje cene NBSK), nista novo posle 25.12.",
-   "oblast": "ekonomija",
-   "stanje": "prazan"
-  },
-  {
-   "izvor": "Fastmarkets (papir i celuloza), PrintWeek",
-   "napomena": "Samo pretraga o cenama papira/celuloze za januar 2027; nije nadjen nijedan javni tekst iz perioda. Fastmarkets je vecinom iza placanja.",
-   "oblast": "ekonomija",
-   "stanje": "prazan"
-  },
-  {
-   "izvor": "Nova ekonomija, Bloomberg Adria, eKapija",
-   "napomena": "Pretrage nisu vratile tekstove iz perioda (vracale samo stare arhive); rubrike nisu otvorene zbog obima.",
+   "napomena": "Naslovna odbijena: PROVENANCE_REQUIRED: dozvola za citanje nove adrese nije odobrena u ovom terminu (niko nije prisutan da odobri).",
    "oblast": "ekonomija",
    "stanje": "nije_procitan"
-  },
-  {
-   "izvor": "Fiskalni savet, Ministarstvo finansija, RZS",
-   "napomena": "Nije stiglo zbog obima; posebne pretrage nisu radjene (praznicni period).",
-   "oblast": "ekonomija",
-   "stanje": "nije_procitan"
-  },
-  {
-   "izvor": "Reuters Business, Financial Times",
-   "napomena": "Reuters nije direktno citan (pretraga vratila samo starije tekstove preko Euronext, 21.12); FT iza placanja.",
-   "oblast": "ekonomija",
-   "stanje": "nije_procitan"
-  },
-  {
-   "izvor": "ECB, Eurostat, Fed, BLS, BEA, MMF, Svetska banka, IEA, EIA, OPEC",
-   "napomena": "Nije stiglo zbog obima; u praznicnom periodu nisu ocekivane nove objave. Podaci ECB i IEA preneti samo kroz medijske tekstove.",
-   "oblast": "ekonomija",
-   "stanje": "nije_procitan"
-  },
-  {
-   "izvor": "Lonely Planet",
-   "napomena": "Uneta dva teksta: februar (24.11.2026) i zima (29.10.2026). Clanak 'where-to-go-in-march-for-adventure' ponovo nije mogao da se otvori (greska na sajtu); 'where-to-go-in-march-for-the-journey' je za mart 2025, nije unet.",
-   "oblast": "putovanja",
-   "stanje": "procitan"
   },
   {
    "izvor": "National Geographic Travel",
-   "napomena": "Procitan 'Where to travel in March' - objavljen 25.02.2026 i odnosi se na mart 2026, nije unet. Best of the World 2027 vec u bazi.",
+   "napomena": "Uneta lista Best of the World 2027; tekst Where to travel in February je iz 2026, nije unet.",
    "oblast": "putovanja",
-   "stanje": "prazan"
+   "stanje": "procitan"
   },
   {
-   "izvor": "Conde Nast Traveler, BBC Travel, Guardian Travel, Travel + Leisure, Atlas Obscura",
-   "napomena": "Ciljane pretrage (mart 2027, Guardian winter sun, BBC februar 2027, Atlas Obscura zima 2027) nisu vratile nove clanke ovih izvora za sezonu jan-mar 2027 (Atlas Obscura samo stari itinerari); nijedan clanak nije otvoren.",
-   "oblast": "putovanja",
-   "stanje": "nije_procitan"
-  },
-  {
-   "izvor": "The Points Guy",
-   "napomena": "U pretrazi se pojavio samo vodic za mart (raniji, za 2026 po prethodnom osvezavanju); januar 2027 vec u bazi.",
-   "oblast": "putovanja",
-   "stanje": "prazan"
-  },
-  {
-   "izvor": "YUTA",
-   "napomena": "Sajt nije otvaran; procitan Informer tekst (22.12.2026) u kome direktor YUTA govori o cenama praznicnih putovanja - nije pregled destinacija prema sezoni, nije unet.",
-   "oblast": "putovanja",
-   "stanje": "prazan"
-  },
-  {
-   "izvor": "Travel Magazine, B92 Putovanja, EX-YU Aviation News, Tango Six",
-   "napomena": "Nisu ciljano pretrazeni u ovom terminu (ogranicenje broja pretraga); u jutarnjem osvezavanju B92, EX-YU i Tango Six bili su bez novog.",
-   "oblast": "putovanja",
-   "stanje": "nije_procitan"
-  },
-  {
-   "izvor": "MSP Srbije - putna upozorenja",
-   "napomena": "Nije pretrazivano - pravila i upozorenja nisu u fokusu oblasti; nije uocen dogadjaj koji direktno pogadja putovanje iz Srbije.",
-   "oblast": "putovanja",
-   "stanje": "nije_procitan"
-  },
-  {
-   "izvor": "Weather2Travel, Time Out, Informer",
-   "napomena": "Van registra. Weather2Travel '11 places ... 2027' (azurirano 28.12.2026) - jedini dogadjaj jan-mar je otvaranje EPK u Evori 6.2.2027, vec u napomeni v3ea5edf9ca; Time Out winter sun je iz januara 2026; Informer (22.12.2026) o cenama praznicnih putovanja. Nista nije uneto.",
+   "izvor": "Lonely Planet",
+   "napomena": "Clanak za februar vec u listi.",
    "oblast": "putovanja",
    "stanje": "prazan"
   },
   {
    "izvor": "Jungle Tribe",
-   "napomena": "Unete dve nove ponude: Maldivi Mafusi (polasci jan-mar 2027) i Indija Holi festival (17.03.2027). Ostali rezultati pretrage (Sri Lanka akcija, Jordan, Maroko promo, Tajland, Mauricijus, Indokina) vec su u ponude_vazece.",
+   "napomena": "Mauricijus Nova godina uneto; Singapur-Bali-KL (25.12) je vec krenuo.",
    "oblast": "ponude",
    "stanje": "procitan"
   },
   {
-   "izvor": "Odeon World Travel",
-   "napomena": "Procitana strana Daleke destinacije: bez cena; Maroko 31.03.2027 vec postoji (v3f88458ad0), nova Kina tura 08.05.2027 - strana ture nije otvorena (zahtev za dozvolu za URL nije odobren na vreme), nije uneta. Ostale destinacije 'program u pripremi'.",
-   "oblast": "ponude",
-   "stanje": "procitan"
-  },
-  {
-   "izvor": "Fantast",
-   "napomena": "Pretraga vratila samo naslovnu, novogodisnja putovanja i evropske gradove - bez egzoticnih ponuda; strane nisu otvarane.",
+   "izvor": "Travelland",
+   "napomena": "Kurir 23.12: Hurgada i Dubai vec u listi; Kipar i Malta nisu egzoticne.",
    "oblast": "ponude",
    "stanje": "prazan"
-  },
-  {
-   "izvor": "Air Serbia",
-   "napomena": "Pretraga vratila samo stare promo akcije (100+ destinacija iz oktobra 2026, istekla; februarske akcije iz ranijih godina) i opste strane sa cenama 'od'; nema nove egzoticne ponude.",
-   "oblast": "ponude",
-   "stanje": "prazan"
-  },
-  {
-   "izvor": "Kontiki, Filip Travel, Argus Tours, Big Blue",
-   "napomena": "Ciljane pretrage nisu vratile njihove egzoticne ponude za 2027 (Kontiki - samo Contiki tour operator; Argus - samo stari PDF programi za Grcku/Egipat 2026; Big Blue - samo stari PDF Moskva; Filip Travel - nijedan rezultat).",
-   "oblast": "ponude",
-   "stanje": "prazan"
-  },
-  {
-   "izvor": "GlobeTracker, Your Way, Manga Trip, Dreamland, Travelland, Ponte Travel, Robinson Adventure Team, 1A Travel, Viva Travel",
-   "napomena": "Nisu ciljano pretrazeni u ovom terminu (ogranicenje broja pretraga); vecina vazecih ponuda GlobeTracker, Your Way, Manga Trip, Dreamland i Travelland vec je u ponude_vazece iz ranijih osvezavanja.",
-   "oblast": "ponude",
-   "stanje": "nije_procitan"
-  },
-  {
-   "izvor": "Turkish Airlines, Qatar Airways, Emirates, flydubai, Etihad, Wizz Air",
-   "napomena": "Nisu ciljano pretrazeni zbog ogranicenja broja pretraga; Qatar Airways se pominje samo kao prevoznik u ponudama Jungle Tribe.",
-   "oblast": "ponude",
-   "stanje": "nije_procitan"
   },
   {
    "izvor": "Harvard Business Review",
-   "napomena": "Pretrage ne daju nove hbr.org/2026/12 clanke posle 21.12; tagteam agregator preusmerava na cyber.harvard.edu i nije citljiv. HBR IdeaCast (Apple) pregledan: najnovija epizoda 'Best of IdeaCast: The Right Way to Form New Habits' vec poznata.",
+   "napomena": "HBR IdeaCast: na strani kanala nove epizode do 17.12, strane epizoda nisu otvorene pa nisu unete.",
+   "oblast": "razvoj",
+   "stanje": "prazan"
+  },
+  {
+   "izvor": "Huberman Lab (van registra)",
+   "napomena": "Epizoda od 28.12. uneta.",
+   "oblast": "razvoj",
+   "stanje": "procitan"
+  },
+  {
+   "izvor": "Tim Ferriss (van registra)",
+   "napomena": "Strana epizode od 17.12. odbijena: PROVENANCE_REQUIRED: dozvola za citanje nove adrese nije odobrena u ovom terminu (niko nije prisutan da odobri).",
    "oblast": "razvoj",
    "stanje": "nije_procitan"
-  },
-  {
-   "izvor": "McKinsey Insights",
-   "napomena": "Uneto 'A new way to forecast and shape the future' (14.12.), nadjeno preko Weekend Read 18.12. Procitan i 'Five McKinsey insights that changed how we think about business in 2026' (3.12.), nije unet (makroekonomski/AI pregled, van teme).",
-   "oblast": "razvoj",
-   "stanje": "procitan"
-  },
-  {
-   "izvor": "MIT Sloan Management Review",
-   "napomena": "Ideas Made to Matter (leadership) pregledan: najnovije 7.12. vec poznato. Lista sloanreview.mit.edu/topic/leadership nema datume.",
-   "oblast": "razvoj",
-   "stanje": "prazan"
-  },
-  {
-   "izvor": "Knowledge at Wharton",
-   "napomena": "Dostupne samo kesirane kopije: podkasti do 18.12. (AI u zdravstvu, moda, sport, berza - van teme); lista clanaka zastarela. Novi clanci posle 18.12. nisu provereni.",
-   "oblast": "razvoj",
-   "stanje": "nije_procitan"
-  },
-  {
-   "izvor": "Stanford GSB Insights",
-   "napomena": "Newsroom pregledan: Insights do 16.12. vec poznati. Quartz tekst o Stanford istrazivanju ('Bosses Can Lose More Than They Gain by Making Staff Compete', 15.12.) preko stanford.io nije otvoren - zahtev za dozvolu nije odobren na vreme.",
-   "oblast": "razvoj",
-   "stanje": "prazan"
-  },
-  {
-   "izvor": "Behavioral Scientist",
-   "napomena": "Pretraga vraca samo oglase za posao; dostupna samo strana About bez clanaka.",
-   "oblast": "razvoj",
-   "stanje": "nije_procitan"
-  },
-  {
-   "izvor": "Greater Good",
-   "napomena": "RSS pregledan: nista posle 24.12. (Awe-Makers podkast); sve ostalo vec poznato ili ranije odbaceno.",
-   "oblast": "razvoj",
-   "stanje": "prazan"
-  },
-  {
-   "izvor": "Farnam Street",
-   "napomena": "Brain Food 27.12. vec poznat; lista fs.blog/blog bez datuma, nista novo prepoznato.",
-   "oblast": "razvoj",
-   "stanje": "prazan"
-  },
-  {
-   "izvor": "James Clear",
-   "napomena": "Poslednji 3-2-1 (24.12.) vec poznat; sledeci tek 31.12.",
-   "oblast": "razvoj",
-   "stanje": "prazan"
-  },
-  {
-   "izvor": "Cal Newport",
-   "napomena": "Blog pregledan (kopija od 28.12. 06:19 UTC): poslednji tekst 14.12. vec poznat.",
-   "oblast": "razvoj",
-   "stanje": "prazan"
-  },
-  {
-   "izvor": "Big Think",
-   "napomena": "Mini Philosophy i Decision Making liste bez datuma. Najnoviji 'Why do some people crave meaning and others don't care?' nije otvoren - zahtev za dozvolu nije odobren na vreme.",
-   "oblast": "razvoj",
-   "stanje": "prazan"
-  },
-  {
-   "izvor": "Psyche",
-   "napomena": "Naslovna pregledana; procitan 'There is a transformative power in learning how to pause' ali strana nema datum objave, pa nije uneto.",
-   "oblast": "razvoj",
-   "stanje": "prazan"
-  },
-  {
-   "izvor": "The Tim Ferriss Show, Huberman Lab, The Diary Of A CEO",
-   "napomena": "van registra (podkasti). Uneta Ferriss #892 Jason Fried (3.12.). Huberman 28.12. ('Improve Fascia...') van teme licnog razvoja; DOAC 21.-25.12. (biznis ideje, roditeljstvo, religija) nije uneto.",
-   "oblast": "razvoj",
-   "stanje": "procitan"
-  },
-  {
-   "izvor": "Deseret News",
-   "napomena": "van registra; procitan tekst o novogodisnjim odlukama (21.12.), nije unet jer je opsti savetodavni tekst bez novog istrazivanja.",
-   "oblast": "razvoj",
-   "stanje": "procitan"
-  },
-  {
-   "izvor": "Fast Company",
-   "napomena": "van registra; '5 tips for an annual review to kick off 2027' je od 23.11. - stariji od 30 dana, nije unet.",
-   "oblast": "razvoj",
-   "stanje": "procitan"
-  },
-  {
-   "izvor": "Harvard Program on Negotiation",
-   "napomena": "Uneto 'Maximizing Attention in Negotiation' (28.12. 05:00 EST). 'Right of First Refusal' procitan - objavljen 8.9.2026, prestar. 'When to Make the First Offer', 'Positional Bargaining Pitfalls' nisu otvarani (verovatno ponovo istaknuti stari tekstovi).",
-   "oblast": "komunikacija",
-   "stanje": "procitan"
   },
   {
    "izvor": "Black Swan Group",
-   "napomena": "Lista newslettera (negotiation tactics) bez datuma; nijedan prepoznat kao noviji od poznatog teksta od 22.12.",
+   "napomena": "Najnoviji tekst (15.12) vec u listi.",
+   "oblast": "komunikacija",
+   "stanje": "prazan"
+  },
+  {
+   "izvor": "Harvard Program on Negotiation",
+   "napomena": "Novi tekst '10 Negotiation Training Skills' ima dva razlicita datuma (23.12. i 24.09.), nije unet.",
    "oblast": "komunikacija",
    "stanje": "prazan"
   },
   {
    "izvor": "Kellogg Insight",
-   "napomena": "Lista pregledana: decembarski tekstovi poznati ili van teme. Procitan 'New Tech Can Disrupt. It Can Also Offer a Career Lifeline.' (1.12.), nije unet - ekonomija rada, ne komunikacija.",
+   "napomena": "Otvoreni tekst je iz avgusta 2026, nije unet.",
    "oblast": "komunikacija",
    "stanje": "prazan"
+  },
+  {
+   "izvor": "Beta",
+   "napomena": "Nije pregledan u ovom terminu: dozvola za citanje novih adresa nije bila odobrena (vecina pokusaja odbijena sa PROVENANCE_REQUIRED), pa izvor nije otvaran.",
+   "oblast": "srbija",
+   "stanje": "nije_procitan"
+  },
+  {
+   "izvor": "FoNet",
+   "napomena": "Nije pregledan u ovom terminu: dozvola za citanje novih adresa nije bila odobrena (vecina pokusaja odbijena sa PROVENANCE_REQUIRED), pa izvor nije otvaran.",
+   "oblast": "srbija",
+   "stanje": "nije_procitan"
+  },
+  {
+   "izvor": "Radar",
+   "napomena": "Nije pregledan u ovom terminu: dozvola za citanje novih adresa nije bila odobrena (vecina pokusaja odbijena sa PROVENANCE_REQUIRED), pa izvor nije otvaran.",
+   "oblast": "srbija",
+   "stanje": "nije_procitan"
+  },
+  {
+   "izvor": "Vreme",
+   "napomena": "Nije pregledan u ovom terminu: dozvola za citanje novih adresa nije bila odobrena (vecina pokusaja odbijena sa PROVENANCE_REQUIRED), pa izvor nije otvaran.",
+   "oblast": "srbija",
+   "stanje": "nije_procitan"
+  },
+  {
+   "izvor": "NIN",
+   "napomena": "Nije pregledan u ovom terminu: dozvola za citanje novih adresa nije bila odobrena (vecina pokusaja odbijena sa PROVENANCE_REQUIRED), pa izvor nije otvaran.",
+   "oblast": "srbija",
+   "stanje": "nije_procitan"
+  },
+  {
+   "izvor": "Euronews Srbija",
+   "napomena": "Nije pregledan u ovom terminu: dozvola za citanje novih adresa nije bila odobrena (vecina pokusaja odbijena sa PROVENANCE_REQUIRED), pa izvor nije otvaran.",
+   "oblast": "srbija",
+   "stanje": "nije_procitan"
+  },
+  {
+   "izvor": "BIRN / Balkan Insight",
+   "napomena": "Nije pregledan u ovom terminu: dozvola za citanje novih adresa nije bila odobrena (vecina pokusaja odbijena sa PROVENANCE_REQUIRED), pa izvor nije otvaran.",
+   "oblast": "srbija",
+   "stanje": "nije_procitan"
+  },
+  {
+   "izvor": "KRIK",
+   "napomena": "Nije pregledan u ovom terminu: dozvola za citanje novih adresa nije bila odobrena (vecina pokusaja odbijena sa PROVENANCE_REQUIRED), pa izvor nije otvaran.",
+   "oblast": "srbija",
+   "stanje": "nije_procitan"
+  },
+  {
+   "izvor": "CINS",
+   "napomena": "Nije pregledan u ovom terminu: dozvola za citanje novih adresa nije bila odobrena (vecina pokusaja odbijena sa PROVENANCE_REQUIRED), pa izvor nije otvaran.",
+   "oblast": "srbija",
+   "stanje": "nije_procitan"
+  },
+  {
+   "izvor": "Insajder",
+   "napomena": "Nije pregledan u ovom terminu: dozvola za citanje novih adresa nije bila odobrena (vecina pokusaja odbijena sa PROVENANCE_REQUIRED), pa izvor nije otvaran.",
+   "oblast": "srbija",
+   "stanje": "nije_procitan"
+  },
+  {
+   "izvor": "BBC na srpskom",
+   "napomena": "Nije pregledan u ovom terminu: dozvola za citanje novih adresa nije bila odobrena (vecina pokusaja odbijena sa PROVENANCE_REQUIRED), pa izvor nije otvaran.",
+   "oblast": "srbija",
+   "stanje": "nije_procitan"
+  },
+  {
+   "izvor": "Radio Slobodna Evropa",
+   "napomena": "Nije pregledan u ovom terminu: dozvola za citanje novih adresa nije bila odobrena (vecina pokusaja odbijena sa PROVENANCE_REQUIRED), pa izvor nije otvaran.",
+   "oblast": "srbija",
+   "stanje": "nije_procitan"
+  },
+  {
+   "izvor": "021.rs",
+   "napomena": "Nije pregledan u ovom terminu: dozvola za citanje novih adresa nije bila odobrena (vecina pokusaja odbijena sa PROVENANCE_REQUIRED), pa izvor nije otvaran.",
+   "oblast": "srbija",
+   "stanje": "nije_procitan"
+  },
+  {
+   "izvor": "Istinomer",
+   "napomena": "Nije pregledan u ovom terminu: dozvola za citanje novih adresa nije bila odobrena (vecina pokusaja odbijena sa PROVENANCE_REQUIRED), pa izvor nije otvaran.",
+   "oblast": "srbija",
+   "stanje": "nije_procitan"
+  },
+  {
+   "izvor": "TV Pink",
+   "napomena": "Nije pregledan u ovom terminu: dozvola za citanje novih adresa nije bila odobrena (vecina pokusaja odbijena sa PROVENANCE_REQUIRED), pa izvor nije otvaran.",
+   "oblast": "srbija",
+   "stanje": "nije_procitan"
+  },
+  {
+   "izvor": "Prva",
+   "napomena": "Nije pregledan u ovom terminu: dozvola za citanje novih adresa nije bila odobrena (vecina pokusaja odbijena sa PROVENANCE_REQUIRED), pa izvor nije otvaran.",
+   "oblast": "srbija",
+   "stanje": "nije_procitan"
+  },
+  {
+   "izvor": "Happy",
+   "napomena": "Nije pregledan u ovom terminu: dozvola za citanje novih adresa nije bila odobrena (vecina pokusaja odbijena sa PROVENANCE_REQUIRED), pa izvor nije otvaran.",
+   "oblast": "srbija",
+   "stanje": "nije_procitan"
+  },
+  {
+   "izvor": "Alo",
+   "napomena": "Nije pregledan u ovom terminu: dozvola za citanje novih adresa nije bila odobrena (vecina pokusaja odbijena sa PROVENANCE_REQUIRED), pa izvor nije otvaran.",
+   "oblast": "srbija",
+   "stanje": "nije_procitan"
+  },
+  {
+   "izvor": "Vlada Srbije",
+   "napomena": "Nije pregledan u ovom terminu: dozvola za citanje novih adresa nije bila odobrena (vecina pokusaja odbijena sa PROVENANCE_REQUIRED), pa izvor nije otvaran.",
+   "oblast": "srbija",
+   "stanje": "nije_procitan"
+  },
+  {
+   "izvor": "Predsednik Republike",
+   "napomena": "Nije pregledan u ovom terminu: dozvola za citanje novih adresa nije bila odobrena (vecina pokusaja odbijena sa PROVENANCE_REQUIRED), pa izvor nije otvaran.",
+   "oblast": "srbija",
+   "stanje": "nije_procitan"
+  },
+  {
+   "izvor": "Narodna skupstina",
+   "napomena": "Nije pregledan u ovom terminu: dozvola za citanje novih adresa nije bila odobrena (vecina pokusaja odbijena sa PROVENANCE_REQUIRED), pa izvor nije otvaran.",
+   "oblast": "srbija",
+   "stanje": "nije_procitan"
+  },
+  {
+   "izvor": "RIK",
+   "napomena": "Nije pregledan u ovom terminu: dozvola za citanje novih adresa nije bila odobrena (vecina pokusaja odbijena sa PROVENANCE_REQUIRED), pa izvor nije otvaran.",
+   "oblast": "srbija",
+   "stanje": "nije_procitan"
+  },
+  {
+   "izvor": "AP",
+   "napomena": "Nije pregledan u ovom terminu: dozvola za citanje novih adresa nije bila odobrena (vecina pokusaja odbijena sa PROVENANCE_REQUIRED), pa izvor nije otvaran.",
+   "oblast": "svet",
+   "stanje": "nije_procitan"
+  },
+  {
+   "izvor": "AFP",
+   "napomena": "Nije pregledan u ovom terminu: dozvola za citanje novih adresa nije bila odobrena (vecina pokusaja odbijena sa PROVENANCE_REQUIRED), pa izvor nije otvaran.",
+   "oblast": "svet",
+   "stanje": "nije_procitan"
+  },
+  {
+   "izvor": "BBC News",
+   "napomena": "Nije pregledan u ovom terminu: dozvola za citanje novih adresa nije bila odobrena (vecina pokusaja odbijena sa PROVENANCE_REQUIRED), pa izvor nije otvaran.",
+   "oblast": "svet",
+   "stanje": "nije_procitan"
+  },
+  {
+   "izvor": "Deutsche Welle",
+   "napomena": "Nije pregledan u ovom terminu: dozvola za citanje novih adresa nije bila odobrena (vecina pokusaja odbijena sa PROVENANCE_REQUIRED), pa izvor nije otvaran.",
+   "oblast": "svet",
+   "stanje": "nije_procitan"
+  },
+  {
+   "izvor": "France 24",
+   "napomena": "Nije pregledan u ovom terminu: dozvola za citanje novih adresa nije bila odobrena (vecina pokusaja odbijena sa PROVENANCE_REQUIRED), pa izvor nije otvaran.",
+   "oblast": "svet",
+   "stanje": "nije_procitan"
+  },
+  {
+   "izvor": "The Guardian",
+   "napomena": "Nije pregledan u ovom terminu: dozvola za citanje novih adresa nije bila odobrena (vecina pokusaja odbijena sa PROVENANCE_REQUIRED), pa izvor nije otvaran.",
+   "oblast": "svet",
+   "stanje": "nije_procitan"
+  },
+  {
+   "izvor": "Wall Street Journal",
+   "napomena": "Nije pregledan u ovom terminu: dozvola za citanje novih adresa nije bila odobrena (vecina pokusaja odbijena sa PROVENANCE_REQUIRED), pa izvor nije otvaran.",
+   "oblast": "svet",
+   "stanje": "nije_procitan"
+  },
+  {
+   "izvor": "Fox News",
+   "napomena": "Nije pregledan u ovom terminu: dozvola za citanje novih adresa nije bila odobrena (vecina pokusaja odbijena sa PROVENANCE_REQUIRED), pa izvor nije otvaran.",
+   "oblast": "svet",
+   "stanje": "nije_procitan"
+  },
+  {
+   "izvor": "Politico Europe",
+   "napomena": "Nije pregledan u ovom terminu: dozvola za citanje novih adresa nije bila odobrena (vecina pokusaja odbijena sa PROVENANCE_REQUIRED), pa izvor nije otvaran.",
+   "oblast": "svet",
+   "stanje": "nije_procitan"
+  },
+  {
+   "izvor": "Euronews",
+   "napomena": "Nije pregledan u ovom terminu: dozvola za citanje novih adresa nije bila odobrena (vecina pokusaja odbijena sa PROVENANCE_REQUIRED), pa izvor nije otvaran.",
+   "oblast": "svet",
+   "stanje": "nije_procitan"
+  },
+  {
+   "izvor": "Xinhua",
+   "napomena": "Nije pregledan u ovom terminu: dozvola za citanje novih adresa nije bila odobrena (vecina pokusaja odbijena sa PROVENANCE_REQUIRED), pa izvor nije otvaran.",
+   "oblast": "svet",
+   "stanje": "nije_procitan"
+  },
+  {
+   "izvor": "TASS",
+   "napomena": "Nije pregledan u ovom terminu: dozvola za citanje novih adresa nije bila odobrena (vecina pokusaja odbijena sa PROVENANCE_REQUIRED), pa izvor nije otvaran.",
+   "oblast": "svet",
+   "stanje": "nije_procitan"
+  },
+  {
+   "izvor": "Chatham House",
+   "napomena": "Nije pregledan u ovom terminu: dozvola za citanje novih adresa nije bila odobrena (vecina pokusaja odbijena sa PROVENANCE_REQUIRED), pa izvor nije otvaran.",
+   "oblast": "geopolitika",
+   "stanje": "nije_procitan"
+  },
+  {
+   "izvor": "CSIS",
+   "napomena": "Nije pregledan u ovom terminu: dozvola za citanje novih adresa nije bila odobrena (vecina pokusaja odbijena sa PROVENANCE_REQUIRED), pa izvor nije otvaran.",
+   "oblast": "geopolitika",
+   "stanje": "nije_procitan"
+  },
+  {
+   "izvor": "ECFR",
+   "napomena": "Nije pregledan u ovom terminu: dozvola za citanje novih adresa nije bila odobrena (vecina pokusaja odbijena sa PROVENANCE_REQUIRED), pa izvor nije otvaran.",
+   "oblast": "geopolitika",
+   "stanje": "nije_procitan"
+  },
+  {
+   "izvor": "Carnegie Endowment",
+   "napomena": "Nije pregledan u ovom terminu: dozvola za citanje novih adresa nije bila odobrena (vecina pokusaja odbijena sa PROVENANCE_REQUIRED), pa izvor nije otvaran.",
+   "oblast": "geopolitika",
+   "stanje": "nije_procitan"
+  },
+  {
+   "izvor": "IISS",
+   "napomena": "Nije pregledan u ovom terminu: dozvola za citanje novih adresa nije bila odobrena (vecina pokusaja odbijena sa PROVENANCE_REQUIRED), pa izvor nije otvaran.",
+   "oblast": "geopolitika",
+   "stanje": "nije_procitan"
+  },
+  {
+   "izvor": "Security Council Report",
+   "napomena": "Nije pregledan u ovom terminu: dozvola za citanje novih adresa nije bila odobrena (vecina pokusaja odbijena sa PROVENANCE_REQUIRED), pa izvor nije otvaran.",
+   "oblast": "geopolitika",
+   "stanje": "nije_procitan"
+  },
+  {
+   "izvor": "Foreign Affairs",
+   "napomena": "Nije pregledan u ovom terminu: dozvola za citanje novih adresa nije bila odobrena (vecina pokusaja odbijena sa PROVENANCE_REQUIRED), pa izvor nije otvaran.",
+   "oblast": "geopolitika",
+   "stanje": "nije_procitan"
+  },
+  {
+   "izvor": "Foreign Policy",
+   "napomena": "Nije pregledan u ovom terminu: dozvola za citanje novih adresa nije bila odobrena (vecina pokusaja odbijena sa PROVENANCE_REQUIRED), pa izvor nije otvaran.",
+   "oblast": "geopolitika",
+   "stanje": "nije_procitan"
+  },
+  {
+   "izvor": "War on the Rocks",
+   "napomena": "Nije pregledan u ovom terminu: dozvola za citanje novih adresa nije bila odobrena (vecina pokusaja odbijena sa PROVENANCE_REQUIRED), pa izvor nije otvaran.",
+   "oblast": "geopolitika",
+   "stanje": "nije_procitan"
+  },
+  {
+   "izvor": "Responsible Statecraft",
+   "napomena": "Nije pregledan u ovom terminu: dozvola za citanje novih adresa nije bila odobrena (vecina pokusaja odbijena sa PROVENANCE_REQUIRED), pa izvor nije otvaran.",
+   "oblast": "geopolitika",
+   "stanje": "nije_procitan"
+  },
+  {
+   "izvor": "The Diplomat",
+   "napomena": "Nije pregledan u ovom terminu: dozvola za citanje novih adresa nije bila odobrena (vecina pokusaja odbijena sa PROVENANCE_REQUIRED), pa izvor nije otvaran.",
+   "oblast": "geopolitika",
+   "stanje": "nije_procitan"
+  },
+  {
+   "izvor": "European Western Balkans",
+   "napomena": "Nije pregledan u ovom terminu: dozvola za citanje novih adresa nije bila odobrena (vecina pokusaja odbijena sa PROVENANCE_REQUIRED), pa izvor nije otvaran.",
+   "oblast": "geopolitika",
+   "stanje": "nije_procitan"
+  },
+  {
+   "izvor": "Al Jazeera Balkans",
+   "napomena": "Nije pregledan u ovom terminu: dozvola za citanje novih adresa nije bila odobrena (vecina pokusaja odbijena sa PROVENANCE_REQUIRED), pa izvor nije otvaran.",
+   "oblast": "geopolitika",
+   "stanje": "nije_procitan"
+  },
+  {
+   "izvor": "RZS",
+   "napomena": "Nije pregledan u ovom terminu: dozvola za citanje novih adresa nije bila odobrena (vecina pokusaja odbijena sa PROVENANCE_REQUIRED), pa izvor nije otvaran.",
+   "oblast": "ekonomija",
+   "stanje": "nije_procitan"
+  },
+  {
+   "izvor": "Ministarstvo finansija",
+   "napomena": "Nije pregledan u ovom terminu: dozvola za citanje novih adresa nije bila odobrena (vecina pokusaja odbijena sa PROVENANCE_REQUIRED), pa izvor nije otvaran.",
+   "oblast": "ekonomija",
+   "stanje": "nije_procitan"
+  },
+  {
+   "izvor": "Fiskalni savet",
+   "napomena": "Nije pregledan u ovom terminu: dozvola za citanje novih adresa nije bila odobrena (vecina pokusaja odbijena sa PROVENANCE_REQUIRED), pa izvor nije otvaran.",
+   "oblast": "ekonomija",
+   "stanje": "nije_procitan"
+  },
+  {
+   "izvor": "ECB",
+   "napomena": "Nije pregledan u ovom terminu: dozvola za citanje novih adresa nije bila odobrena (vecina pokusaja odbijena sa PROVENANCE_REQUIRED), pa izvor nije otvaran.",
+   "oblast": "ekonomija",
+   "stanje": "nije_procitan"
+  },
+  {
+   "izvor": "Eurostat",
+   "napomena": "Nije pregledan u ovom terminu: dozvola za citanje novih adresa nije bila odobrena (vecina pokusaja odbijena sa PROVENANCE_REQUIRED), pa izvor nije otvaran.",
+   "oblast": "ekonomija",
+   "stanje": "nije_procitan"
+  },
+  {
+   "izvor": "Fed",
+   "napomena": "Nije pregledan u ovom terminu: dozvola za citanje novih adresa nije bila odobrena (vecina pokusaja odbijena sa PROVENANCE_REQUIRED), pa izvor nije otvaran.",
+   "oblast": "ekonomija",
+   "stanje": "nije_procitan"
+  },
+  {
+   "izvor": "BLS",
+   "napomena": "Nije pregledan u ovom terminu: dozvola za citanje novih adresa nije bila odobrena (vecina pokusaja odbijena sa PROVENANCE_REQUIRED), pa izvor nije otvaran.",
+   "oblast": "ekonomija",
+   "stanje": "nije_procitan"
+  },
+  {
+   "izvor": "BEA",
+   "napomena": "Nije pregledan u ovom terminu: dozvola za citanje novih adresa nije bila odobrena (vecina pokusaja odbijena sa PROVENANCE_REQUIRED), pa izvor nije otvaran.",
+   "oblast": "ekonomija",
+   "stanje": "nije_procitan"
+  },
+  {
+   "izvor": "MMF",
+   "napomena": "Nije pregledan u ovom terminu: dozvola za citanje novih adresa nije bila odobrena (vecina pokusaja odbijena sa PROVENANCE_REQUIRED), pa izvor nije otvaran.",
+   "oblast": "ekonomija",
+   "stanje": "nije_procitan"
+  },
+  {
+   "izvor": "Svetska banka",
+   "napomena": "Nije pregledan u ovom terminu: dozvola za citanje novih adresa nije bila odobrena (vecina pokusaja odbijena sa PROVENANCE_REQUIRED), pa izvor nije otvaran.",
+   "oblast": "ekonomija",
+   "stanje": "nije_procitan"
+  },
+  {
+   "izvor": "IEA",
+   "napomena": "Nije pregledan u ovom terminu: dozvola za citanje novih adresa nije bila odobrena (vecina pokusaja odbijena sa PROVENANCE_REQUIRED), pa izvor nije otvaran.",
+   "oblast": "ekonomija",
+   "stanje": "nije_procitan"
+  },
+  {
+   "izvor": "EIA",
+   "napomena": "Nije pregledan u ovom terminu: dozvola za citanje novih adresa nije bila odobrena (vecina pokusaja odbijena sa PROVENANCE_REQUIRED), pa izvor nije otvaran.",
+   "oblast": "ekonomija",
+   "stanje": "nije_procitan"
+  },
+  {
+   "izvor": "OPEC",
+   "napomena": "Nije pregledan u ovom terminu: dozvola za citanje novih adresa nije bila odobrena (vecina pokusaja odbijena sa PROVENANCE_REQUIRED), pa izvor nije otvaran.",
+   "oblast": "ekonomija",
+   "stanje": "nije_procitan"
+  },
+  {
+   "izvor": "Reuters Business",
+   "napomena": "Nije pregledan u ovom terminu: dozvola za citanje novih adresa nije bila odobrena (vecina pokusaja odbijena sa PROVENANCE_REQUIRED), pa izvor nije otvaran.",
+   "oblast": "ekonomija",
+   "stanje": "nije_procitan"
+  },
+  {
+   "izvor": "Financial Times",
+   "napomena": "Nije pregledan u ovom terminu: dozvola za citanje novih adresa nije bila odobrena (vecina pokusaja odbijena sa PROVENANCE_REQUIRED), pa izvor nije otvaran.",
+   "oblast": "ekonomija",
+   "stanje": "nije_procitan"
+  },
+  {
+   "izvor": "Nova ekonomija",
+   "napomena": "Nije pregledan u ovom terminu: dozvola za citanje novih adresa nije bila odobrena (vecina pokusaja odbijena sa PROVENANCE_REQUIRED), pa izvor nije otvaran.",
+   "oblast": "ekonomija",
+   "stanje": "nije_procitan"
+  },
+  {
+   "izvor": "eKapija",
+   "napomena": "Nije pregledan u ovom terminu: dozvola za citanje novih adresa nije bila odobrena (vecina pokusaja odbijena sa PROVENANCE_REQUIRED), pa izvor nije otvaran.",
+   "oblast": "ekonomija",
+   "stanje": "nije_procitan"
+  },
+  {
+   "izvor": "Bloomberg Adria",
+   "napomena": "Nije pregledan u ovom terminu: dozvola za citanje novih adresa nije bila odobrena (vecina pokusaja odbijena sa PROVENANCE_REQUIRED), pa izvor nije otvaran.",
+   "oblast": "ekonomija",
+   "stanje": "nije_procitan"
+  },
+  {
+   "izvor": "EUWID Pulp and Paper",
+   "napomena": "Nije pregledan u ovom terminu: dozvola za citanje novih adresa nije bila odobrena (vecina pokusaja odbijena sa PROVENANCE_REQUIRED), pa izvor nije otvaran.",
+   "oblast": "ekonomija",
+   "stanje": "nije_procitan"
+  },
+  {
+   "izvor": "PrintWeek",
+   "napomena": "Nije pregledan u ovom terminu: dozvola za citanje novih adresa nije bila odobrena (vecina pokusaja odbijena sa PROVENANCE_REQUIRED), pa izvor nije otvaran.",
+   "oblast": "ekonomija",
+   "stanje": "nije_procitan"
+  },
+  {
+   "izvor": "Conde Nast Traveler",
+   "napomena": "Nije pregledan u ovom terminu: dozvola za citanje novih adresa nije bila odobrena (vecina pokusaja odbijena sa PROVENANCE_REQUIRED), pa izvor nije otvaran.",
+   "oblast": "putovanja",
+   "stanje": "nije_procitan"
+  },
+  {
+   "izvor": "BBC Travel",
+   "napomena": "Nije pregledan u ovom terminu: dozvola za citanje novih adresa nije bila odobrena (vecina pokusaja odbijena sa PROVENANCE_REQUIRED), pa izvor nije otvaran.",
+   "oblast": "putovanja",
+   "stanje": "nije_procitan"
+  },
+  {
+   "izvor": "Guardian Travel",
+   "napomena": "Nije pregledan u ovom terminu: dozvola za citanje novih adresa nije bila odobrena (vecina pokusaja odbijena sa PROVENANCE_REQUIRED), pa izvor nije otvaran.",
+   "oblast": "putovanja",
+   "stanje": "nije_procitan"
+  },
+  {
+   "izvor": "Travel + Leisure",
+   "napomena": "Nije pregledan u ovom terminu: dozvola za citanje novih adresa nije bila odobrena (vecina pokusaja odbijena sa PROVENANCE_REQUIRED), pa izvor nije otvaran.",
+   "oblast": "putovanja",
+   "stanje": "nije_procitan"
+  },
+  {
+   "izvor": "Atlas Obscura",
+   "napomena": "Nije pregledan u ovom terminu: dozvola za citanje novih adresa nije bila odobrena (vecina pokusaja odbijena sa PROVENANCE_REQUIRED), pa izvor nije otvaran.",
+   "oblast": "putovanja",
+   "stanje": "nije_procitan"
+  },
+  {
+   "izvor": "The Points Guy",
+   "napomena": "Nije pregledan u ovom terminu: dozvola za citanje novih adresa nije bila odobrena (vecina pokusaja odbijena sa PROVENANCE_REQUIRED), pa izvor nije otvaran.",
+   "oblast": "putovanja",
+   "stanje": "nije_procitan"
+  },
+  {
+   "izvor": "Travel Magazine",
+   "napomena": "Nije pregledan u ovom terminu: dozvola za citanje novih adresa nije bila odobrena (vecina pokusaja odbijena sa PROVENANCE_REQUIRED), pa izvor nije otvaran.",
+   "oblast": "putovanja",
+   "stanje": "nije_procitan"
+  },
+  {
+   "izvor": "B92 Putovanja",
+   "napomena": "Nije pregledan u ovom terminu: dozvola za citanje novih adresa nije bila odobrena (vecina pokusaja odbijena sa PROVENANCE_REQUIRED), pa izvor nije otvaran.",
+   "oblast": "putovanja",
+   "stanje": "nije_procitan"
+  },
+  {
+   "izvor": "EX-YU Aviation News",
+   "napomena": "Nije pregledan u ovom terminu: dozvola za citanje novih adresa nije bila odobrena (vecina pokusaja odbijena sa PROVENANCE_REQUIRED), pa izvor nije otvaran.",
+   "oblast": "putovanja",
+   "stanje": "nije_procitan"
+  },
+  {
+   "izvor": "Tango Six",
+   "napomena": "Nije pregledan u ovom terminu: dozvola za citanje novih adresa nije bila odobrena (vecina pokusaja odbijena sa PROVENANCE_REQUIRED), pa izvor nije otvaran.",
+   "oblast": "putovanja",
+   "stanje": "nije_procitan"
+  },
+  {
+   "izvor": "YUTA",
+   "napomena": "Nije pregledan u ovom terminu: dozvola za citanje novih adresa nije bila odobrena (vecina pokusaja odbijena sa PROVENANCE_REQUIRED), pa izvor nije otvaran.",
+   "oblast": "putovanja",
+   "stanje": "nije_procitan"
+  },
+  {
+   "izvor": "MSP Srbije - putna upozorenja",
+   "napomena": "Nije pregledan u ovom terminu: dozvola za citanje novih adresa nije bila odobrena (vecina pokusaja odbijena sa PROVENANCE_REQUIRED), pa izvor nije otvaran.",
+   "oblast": "putovanja",
+   "stanje": "nije_procitan"
+  },
+  {
+   "izvor": "GlobeTracker",
+   "napomena": "Nije pregledan u ovom terminu: dozvola za citanje novih adresa nije bila odobrena (vecina pokusaja odbijena sa PROVENANCE_REQUIRED), pa izvor nije otvaran.",
+   "oblast": "ponude",
+   "stanje": "nije_procitan"
+  },
+  {
+   "izvor": "Your Way",
+   "napomena": "Nije pregledan u ovom terminu: dozvola za citanje novih adresa nije bila odobrena (vecina pokusaja odbijena sa PROVENANCE_REQUIRED), pa izvor nije otvaran.",
+   "oblast": "ponude",
+   "stanje": "nije_procitan"
+  },
+  {
+   "izvor": "Kontiki",
+   "napomena": "Nije pregledan u ovom terminu: dozvola za citanje novih adresa nije bila odobrena (vecina pokusaja odbijena sa PROVENANCE_REQUIRED), pa izvor nije otvaran.",
+   "oblast": "ponude",
+   "stanje": "nije_procitan"
+  },
+  {
+   "izvor": "Filip Travel",
+   "napomena": "Nije pregledan u ovom terminu: dozvola za citanje novih adresa nije bila odobrena (vecina pokusaja odbijena sa PROVENANCE_REQUIRED), pa izvor nije otvaran.",
+   "oblast": "ponude",
+   "stanje": "nije_procitan"
+  },
+  {
+   "izvor": "Odeon World Travel",
+   "napomena": "Nije pregledan u ovom terminu: dozvola za citanje novih adresa nije bila odobrena (vecina pokusaja odbijena sa PROVENANCE_REQUIRED), pa izvor nije otvaran.",
+   "oblast": "ponude",
+   "stanje": "nije_procitan"
+  },
+  {
+   "izvor": "Fantast",
+   "napomena": "Nije pregledan u ovom terminu: dozvola za citanje novih adresa nije bila odobrena (vecina pokusaja odbijena sa PROVENANCE_REQUIRED), pa izvor nije otvaran.",
+   "oblast": "ponude",
+   "stanje": "nije_procitan"
+  },
+  {
+   "izvor": "Big Blue",
+   "napomena": "Nije pregledan u ovom terminu: dozvola za citanje novih adresa nije bila odobrena (vecina pokusaja odbijena sa PROVENANCE_REQUIRED), pa izvor nije otvaran.",
+   "oblast": "ponude",
+   "stanje": "nije_procitan"
+  },
+  {
+   "izvor": "Argus Tours",
+   "napomena": "Nije pregledan u ovom terminu: dozvola za citanje novih adresa nije bila odobrena (vecina pokusaja odbijena sa PROVENANCE_REQUIRED), pa izvor nije otvaran.",
+   "oblast": "ponude",
+   "stanje": "nije_procitan"
+  },
+  {
+   "izvor": "Ponte Travel",
+   "napomena": "Nije pregledan u ovom terminu: dozvola za citanje novih adresa nije bila odobrena (vecina pokusaja odbijena sa PROVENANCE_REQUIRED), pa izvor nije otvaran.",
+   "oblast": "ponude",
+   "stanje": "nije_procitan"
+  },
+  {
+   "izvor": "Robinson Adventure Team",
+   "napomena": "Nije pregledan u ovom terminu: dozvola za citanje novih adresa nije bila odobrena (vecina pokusaja odbijena sa PROVENANCE_REQUIRED), pa izvor nije otvaran.",
+   "oblast": "ponude",
+   "stanje": "nije_procitan"
+  },
+  {
+   "izvor": "1A Travel",
+   "napomena": "Nije pregledan u ovom terminu: dozvola za citanje novih adresa nije bila odobrena (vecina pokusaja odbijena sa PROVENANCE_REQUIRED), pa izvor nije otvaran.",
+   "oblast": "ponude",
+   "stanje": "nije_procitan"
+  },
+  {
+   "izvor": "Viva Travel",
+   "napomena": "Nije pregledan u ovom terminu: dozvola za citanje novih adresa nije bila odobrena (vecina pokusaja odbijena sa PROVENANCE_REQUIRED), pa izvor nije otvaran.",
+   "oblast": "ponude",
+   "stanje": "nije_procitan"
+  },
+  {
+   "izvor": "Dreamland",
+   "napomena": "Nije pregledan u ovom terminu: dozvola za citanje novih adresa nije bila odobrena (vecina pokusaja odbijena sa PROVENANCE_REQUIRED), pa izvor nije otvaran.",
+   "oblast": "ponude",
+   "stanje": "nije_procitan"
+  },
+  {
+   "izvor": "Manga Trip",
+   "napomena": "Nije pregledan u ovom terminu: dozvola za citanje novih adresa nije bila odobrena (vecina pokusaja odbijena sa PROVENANCE_REQUIRED), pa izvor nije otvaran.",
+   "oblast": "ponude",
+   "stanje": "nije_procitan"
+  },
+  {
+   "izvor": "Air Serbia",
+   "napomena": "Nije pregledan u ovom terminu: dozvola za citanje novih adresa nije bila odobrena (vecina pokusaja odbijena sa PROVENANCE_REQUIRED), pa izvor nije otvaran.",
+   "oblast": "ponude",
+   "stanje": "nije_procitan"
+  },
+  {
+   "izvor": "Turkish Airlines",
+   "napomena": "Nije pregledan u ovom terminu: dozvola za citanje novih adresa nije bila odobrena (vecina pokusaja odbijena sa PROVENANCE_REQUIRED), pa izvor nije otvaran.",
+   "oblast": "ponude",
+   "stanje": "nije_procitan"
+  },
+  {
+   "izvor": "Qatar Airways",
+   "napomena": "Nije pregledan u ovom terminu: dozvola za citanje novih adresa nije bila odobrena (vecina pokusaja odbijena sa PROVENANCE_REQUIRED), pa izvor nije otvaran.",
+   "oblast": "ponude",
+   "stanje": "nije_procitan"
+  },
+  {
+   "izvor": "Emirates",
+   "napomena": "Nije pregledan u ovom terminu: dozvola za citanje novih adresa nije bila odobrena (vecina pokusaja odbijena sa PROVENANCE_REQUIRED), pa izvor nije otvaran.",
+   "oblast": "ponude",
+   "stanje": "nije_procitan"
+  },
+  {
+   "izvor": "flydubai",
+   "napomena": "Nije pregledan u ovom terminu: dozvola za citanje novih adresa nije bila odobrena (vecina pokusaja odbijena sa PROVENANCE_REQUIRED), pa izvor nije otvaran.",
+   "oblast": "ponude",
+   "stanje": "nije_procitan"
+  },
+  {
+   "izvor": "Etihad",
+   "napomena": "Nije pregledan u ovom terminu: dozvola za citanje novih adresa nije bila odobrena (vecina pokusaja odbijena sa PROVENANCE_REQUIRED), pa izvor nije otvaran.",
+   "oblast": "ponude",
+   "stanje": "nije_procitan"
+  },
+  {
+   "izvor": "Wizz Air",
+   "napomena": "Nije pregledan u ovom terminu: dozvola za citanje novih adresa nije bila odobrena (vecina pokusaja odbijena sa PROVENANCE_REQUIRED), pa izvor nije otvaran.",
+   "oblast": "ponude",
+   "stanje": "nije_procitan"
+  },
+  {
+   "izvor": "McKinsey Insights",
+   "napomena": "Nije pregledan u ovom terminu: dozvola za citanje novih adresa nije bila odobrena (vecina pokusaja odbijena sa PROVENANCE_REQUIRED), pa izvor nije otvaran.",
+   "oblast": "razvoj",
+   "stanje": "nije_procitan"
+  },
+  {
+   "izvor": "MIT Sloan Management Review",
+   "napomena": "Nije pregledan u ovom terminu: dozvola za citanje novih adresa nije bila odobrena (vecina pokusaja odbijena sa PROVENANCE_REQUIRED), pa izvor nije otvaran.",
+   "oblast": "razvoj",
+   "stanje": "nije_procitan"
+  },
+  {
+   "izvor": "Knowledge at Wharton",
+   "napomena": "Nije pregledan u ovom terminu: dozvola za citanje novih adresa nije bila odobrena (vecina pokusaja odbijena sa PROVENANCE_REQUIRED), pa izvor nije otvaran.",
+   "oblast": "razvoj",
+   "stanje": "nije_procitan"
+  },
+  {
+   "izvor": "Stanford GSB Insights",
+   "napomena": "Nije pregledan u ovom terminu: dozvola za citanje novih adresa nije bila odobrena (vecina pokusaja odbijena sa PROVENANCE_REQUIRED), pa izvor nije otvaran.",
+   "oblast": "razvoj",
+   "stanje": "nije_procitan"
+  },
+  {
+   "izvor": "Behavioral Scientist",
+   "napomena": "Nije pregledan u ovom terminu: dozvola za citanje novih adresa nije bila odobrena (vecina pokusaja odbijena sa PROVENANCE_REQUIRED), pa izvor nije otvaran.",
+   "oblast": "razvoj",
+   "stanje": "nije_procitan"
+  },
+  {
+   "izvor": "Greater Good",
+   "napomena": "Nije pregledan u ovom terminu: dozvola za citanje novih adresa nije bila odobrena (vecina pokusaja odbijena sa PROVENANCE_REQUIRED), pa izvor nije otvaran.",
+   "oblast": "razvoj",
+   "stanje": "nije_procitan"
+  },
+  {
+   "izvor": "Farnam Street",
+   "napomena": "Nije pregledan u ovom terminu: dozvola za citanje novih adresa nije bila odobrena (vecina pokusaja odbijena sa PROVENANCE_REQUIRED), pa izvor nije otvaran.",
+   "oblast": "razvoj",
+   "stanje": "nije_procitan"
+  },
+  {
+   "izvor": "James Clear",
+   "napomena": "Nije pregledan u ovom terminu: dozvola za citanje novih adresa nije bila odobrena (vecina pokusaja odbijena sa PROVENANCE_REQUIRED), pa izvor nije otvaran.",
+   "oblast": "razvoj",
+   "stanje": "nije_procitan"
+  },
+  {
+   "izvor": "Cal Newport",
+   "napomena": "Nije pregledan u ovom terminu: dozvola za citanje novih adresa nije bila odobrena (vecina pokusaja odbijena sa PROVENANCE_REQUIRED), pa izvor nije otvaran.",
+   "oblast": "razvoj",
+   "stanje": "nije_procitan"
+  },
+  {
+   "izvor": "Big Think",
+   "napomena": "Nije pregledan u ovom terminu: dozvola za citanje novih adresa nije bila odobrena (vecina pokusaja odbijena sa PROVENANCE_REQUIRED), pa izvor nije otvaran.",
+   "oblast": "razvoj",
+   "stanje": "nije_procitan"
+  },
+  {
+   "izvor": "Psyche",
+   "napomena": "Nije pregledan u ovom terminu: dozvola za citanje novih adresa nije bila odobrena (vecina pokusaja odbijena sa PROVENANCE_REQUIRED), pa izvor nije otvaran.",
+   "oblast": "razvoj",
+   "stanje": "nije_procitan"
   },
   {
    "izvor": "Think Fast Talk Smart (Stanford)",
-   "napomena": "Uneta epizoda 353 sa Garrom Reynoldsom (28.12.).",
+   "napomena": "Nije pregledan u ovom terminu: dozvola za citanje novih adresa nije bila odobrena (vecina pokusaja odbijena sa PROVENANCE_REQUIRED), pa izvor nije otvaran.",
    "oblast": "komunikacija",
-   "stanje": "procitan"
+   "stanje": "nije_procitan"
   },
   {
    "izvor": "Center for Creative Leadership",
-   "napomena": "Newsroom pregledan, stavke bez datuma i nagrade/saopstenja; pretraga nije dala decembarske clanke.",
+   "napomena": "Nije pregledan u ovom terminu: dozvola za citanje novih adresa nije bila odobrena (vecina pokusaja odbijena sa PROVENANCE_REQUIRED), pa izvor nije otvaran.",
    "oblast": "komunikacija",
-   "stanje": "prazan"
+   "stanje": "nije_procitan"
   },
   {
    "izvor": "Gallup Workplace",
-   "napomena": "Lista pregledana: najnovije 'Managers Communicate Less Than They Think' (20.12.) - verovatno originalni izvor za vfa2de253b3, ali strana ponovo nije otvorena (zahtev za dozvolu nije odobren na vreme), pa dopuna nije uneta. Ostalo poznato ili starije.",
+   "napomena": "Nije pregledan u ovom terminu: dozvola za citanje novih adresa nije bila odobrena (vecina pokusaja odbijena sa PROVENANCE_REQUIRED), pa izvor nije otvaran.",
    "oblast": "komunikacija",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "First Round Review",
-   "napomena": "Podkast In Depth pregledan: poslednja epizoda 10.12. (AI startap), van teme; pretraga nije dala nove clanke.",
+   "napomena": "Nije pregledan u ovom terminu: dozvola za citanje novih adresa nije bila odobrena (vecina pokusaja odbijena sa PROVENANCE_REQUIRED), pa izvor nije otvaran.",
    "oblast": "komunikacija",
-   "stanje": "prazan"
+   "stanje": "nije_procitan"
   },
   {
    "izvor": "Radical Candor",
-   "napomena": "Lista epizoda na Megaphone bez datuma; najnovija 'Why In-Person Work Still Matters' nije mogla da se datira, nije uneta. Ostale poznate.",
+   "napomena": "Nije pregledan u ovom terminu: dozvola za citanje novih adresa nije bila odobrena (vecina pokusaja odbijena sa PROVENANCE_REQUIRED), pa izvor nije otvaran.",
    "oblast": "komunikacija",
-   "stanje": "prazan"
+   "stanje": "nije_procitan"
   },
   {
    "izvor": "Admired Leadership",
-   "napomena": "Arhiva pregledana; uneti 'Sometimes You Need a Physical Metaphor...' (26.12., komunikacija) i 'Shake Up the Team's Snow Globe...' (25.12., razvoj). Neotvoreni: 'Because Everyone Else Is Doing It' (24.12.), 'Split the Work in a Crisis' (21.12.), 'Keeping a Recognition List' (20.12.).",
+   "napomena": "Nije pregledan u ovom terminu: dozvola za citanje novih adresa nije bila odobrena (vecina pokusaja odbijena sa PROVENANCE_REQUIRED), pa izvor nije otvaran.",
    "oblast": "komunikacija",
-   "stanje": "procitan"
+   "stanje": "nije_procitan"
   },
   {
    "izvor": "Duarte",
-   "napomena": "Lista blogova (Goodreads kopija od 17.12.): poslednji tekstovi 24.11., stariji od 30 dana.",
+   "napomena": "Nije pregledan u ovom terminu: dozvola za citanje novih adresa nije bila odobrena (vecina pokusaja odbijena sa PROVENANCE_REQUIRED), pa izvor nije otvaran.",
    "oblast": "komunikacija",
-   "stanje": "prazan"
+   "stanje": "nije_procitan"
   },
   {
    "izvor": "Six Minutes",
-   "napomena": "Pretraga ne vraca strane sa sajta; nije bilo upotrebljivog linka.",
+   "napomena": "Nije pregledan u ovom terminu: dozvola za citanje novih adresa nije bila odobrena (vecina pokusaja odbijena sa PROVENANCE_REQUIRED), pa izvor nije otvaran.",
    "oblast": "komunikacija",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "Toastmasters Magazine",
-   "napomena": "Dostupna samo kesirana kopija strane casopisa od 27.10. (izdanje oktobar 2026); decembarsko izdanje nije provereno.",
+   "napomena": "Nije pregledan u ovom terminu: dozvola za citanje novih adresa nije bila odobrena (vecina pokusaja odbijena sa PROVENANCE_REQUIRED), pa izvor nije otvaran.",
    "oblast": "komunikacija",
    "stanje": "nije_procitan"
   }
  ],
  "rezime": "",
  "tumacenja": [],
- "ukupno": 1112
+ "ukupno": 1090
 }

@@ -1,5 +1,5 @@
 {
- "izracunato": "2026-12-28T18:00:00+01:00",
+ "izracunato": "2026-12-29T08:30:00+01:00",
  "prag_izvora": 30,
  "izvori_merenje": {
   "021.rs": {
@@ -1452,6 +1452,22 @@
     "imenovan": 1
    }
   },
+  "Al-Monitor (Reuters; van registra)": {
+   "citira": {
+    "svet:Iran": 1,
+    "svet:anonimni": 1,
+    "svet:zapadne_vlade": 1
+   },
+   "komentar": 0,
+   "n": 1,
+   "naslov_jaci": 0,
+   "oblasti": {
+    "svet": 1
+   },
+   "osnov": {
+    "anoniman": 1
+   }
+  },
   "Al-Monitor (van registra)": {
    "citira": {
     "svet:anonimni": 1,
@@ -1931,6 +1947,31 @@
    },
    "ton_SNS": {
     "ne_odnosi_se": 1
+   }
+  },
+  "B92 (N1)": {
+   "citira": {
+    "srbija:EU_strani": 1,
+    "srbija:SL": 1,
+    "srbija:SNS": 1,
+    "srbija:institucije": 1,
+    "srbija:ostale_stranke": 1
+   },
+   "komentar": 0,
+   "n": 1,
+   "naslov_jaci": 0,
+   "obe_strane": 1,
+   "oblasti": {
+    "srbija": 1
+   },
+   "osnov": {
+    "imenovan": 1
+   },
+   "ton_SL": {
+    "neutralan": 1
+   },
+   "ton_SNS": {
+    "neutralan": 1
    }
   },
   "B92 (RTS)": {
@@ -4166,6 +4207,27 @@
     "dokument": 1
    }
   },
+  "Interfax (van registra)": {
+   "citira": {
+    "svet:Kina": 1,
+    "svet:Rusija": 1,
+    "svet:anonimni": 2,
+    "svet:medjunarodne_org": 1,
+    "svet:niko": 1,
+    "svet:strucnjaci": 1,
+    "svet:zapadne_vlade": 2
+   },
+   "komentar": 0,
+   "n": 4,
+   "naslov_jaci": 1,
+   "oblasti": {
+    "svet": 4
+   },
+   "osnov": {
+    "anoniman": 1,
+    "imenovan": 3
+   }
+  },
   "International Business Times UK": {
    "citira": {
     "svet:Rusija": 1,
@@ -5222,30 +5284,32 @@
    "citira": {
     "srbija:EU_strani": 10,
     "srbija:SL": 9,
-    "srbija:SNS": 15,
+    "srbija:SNS": 16,
     "srbija:institucije": 28,
     "srbija:niko": 2,
     "srbija:ostale_stranke": 17,
     "srbija:strucnjaci": 13
    },
    "komentar": 5,
-   "n": 66,
-   "naslov_jaci": 4,
+   "n": 67,
+   "naslov_jaci": 5,
    "obe_strane": 2,
    "oblasti": {
-    "srbija": 66
+    "srbija": 67
    },
    "osnov": {
     "anoniman": 5,
     "dokument": 8,
-    "imenovan": 35
+    "imenovan": 36
    },
    "ton_SL": {
+    "kritican": 1,
     "ne_odnosi_se": 35,
     "neutralan": 13
    },
    "ton_SNS": {
     "kritican": 7,
+    "naklonjen": 1,
     "ne_odnosi_se": 31,
     "neutralan": 10
    }
@@ -5508,6 +5572,17 @@
     "ne_odnosi_se": 1
    }
   },
+  "National Geographic Travel": {
+   "citira": {
+    "putovanja:niko": 1
+   },
+   "komentar": 0,
+   "n": 1,
+   "naslov_jaci": 0,
+   "oblasti": {
+    "putovanja": 1
+   }
+  },
   "National Security Journal": {
    "citira": {
     "geopolitika:Iran": 1,
@@ -5611,30 +5686,32 @@
    "citira": {
     "srbija:EU_strani": 2,
     "srbija:SL": 14,
-    "srbija:SNS": 6,
+    "srbija:SNS": 7,
     "srbija:institucije": 12,
     "srbija:niko": 2,
     "srbija:ostale_stranke": 5,
     "srbija:strucnjaci": 8
    },
    "komentar": 3,
-   "n": 29,
+   "n": 30,
    "naslov_jaci": 6,
    "obe_strane": 2,
    "oblasti": {
-    "srbija": 29
+    "srbija": 30
    },
    "osnov": {
     "anoniman": 4,
     "dokument": 1,
-    "imenovan": 18
+    "imenovan": 19
    },
    "ton_SL": {
+    "kritican": 1,
     "ne_odnosi_se": 9,
     "neutralan": 14
    },
    "ton_SNS": {
     "kritican": 2,
+    "naklonjen": 1,
     "ne_odnosi_se": 17,
     "neutralan": 4
    }
@@ -30968,6 +31045,18 @@
     "ton_SL": {},
     "ton_SNS": {}
    },
+   "Al-Monitor (Reuters; van registra)": {
+    "komentar": 0,
+    "n": 1,
+    "n_srbija": 0,
+    "naslov_jaci": 0,
+    "obe_strane": 0,
+    "osnov": {
+     "anoniman": 1
+    },
+    "ton_SL": {},
+    "ton_SNS": {}
+   },
    "Al-Monitor (van registra)": {
     "komentar": 0,
     "n": 1,
@@ -31320,6 +31409,22 @@
     },
     "ton_SNS": {
      "ne_odnosi_se": 1
+    }
+   },
+   "B92 (N1)": {
+    "komentar": 0,
+    "n": 1,
+    "n_srbija": 1,
+    "naslov_jaci": 0,
+    "obe_strane": 1,
+    "osnov": {
+     "imenovan": 1
+    },
+    "ton_SL": {
+     "neutralan": 1
+    },
+    "ton_SNS": {
+     "neutralan": 1
     }
    },
    "B92 (RTS)": {
@@ -32997,6 +33102,19 @@
     "ton_SL": {},
     "ton_SNS": {}
    },
+   "Interfax (van registra)": {
+    "komentar": 0,
+    "n": 4,
+    "n_srbija": 0,
+    "naslov_jaci": 1,
+    "obe_strane": 0,
+    "osnov": {
+     "anoniman": 1,
+     "imenovan": 3
+    },
+    "ton_SL": {},
+    "ton_SNS": {}
+   },
    "International Business Times UK": {
     "komentar": 0,
     "n": 1,
@@ -33791,21 +33909,23 @@
    },
    "N1": {
     "komentar": 5,
-    "n": 66,
-    "n_srbija": 66,
-    "naslov_jaci": 4,
+    "n": 67,
+    "n_srbija": 67,
+    "naslov_jaci": 5,
     "obe_strane": 2,
     "osnov": {
      "anoniman": 5,
      "dokument": 8,
-     "imenovan": 35
+     "imenovan": 36
     },
     "ton_SL": {
+     "kritican": 1,
      "ne_odnosi_se": 35,
      "neutralan": 13
     },
     "ton_SNS": {
      "kritican": 7,
+     "naklonjen": 1,
      "ne_odnosi_se": 31,
      "neutralan": 10
     }
@@ -34007,6 +34127,16 @@
      "ne_odnosi_se": 1
     }
    },
+   "National Geographic Travel": {
+    "komentar": 0,
+    "n": 1,
+    "n_srbija": 0,
+    "naslov_jaci": 0,
+    "obe_strane": 0,
+    "osnov": {},
+    "ton_SL": {},
+    "ton_SNS": {}
+   },
    "National Security Journal": {
     "komentar": 1,
     "n": 1,
@@ -34084,21 +34214,23 @@
    },
    "Nova": {
     "komentar": 3,
-    "n": 29,
-    "n_srbija": 29,
+    "n": 30,
+    "n_srbija": 30,
     "naslov_jaci": 6,
     "obe_strane": 2,
     "osnov": {
      "anoniman": 4,
      "dokument": 1,
-     "imenovan": 18
+     "imenovan": 19
     },
     "ton_SL": {
+     "kritican": 1,
      "ne_odnosi_se": 9,
      "neutralan": 14
     },
     "ton_SNS": {
      "kritican": 2,
+     "naklonjen": 1,
      "ne_odnosi_se": 17,
      "neutralan": 4
     }
@@ -37045,6 +37177,31 @@
     "kritican": 3,
     "ne_odnosi_se": 7,
     "neutralan": 2
+   }
+  },
+  "Nova": {
+   "datum": "2026-12-29T08:30:00+01:00",
+   "komentar": 3,
+   "n": 30,
+   "n_srbija": 30,
+   "naslov_jaci": 6,
+   "nedelja": "2026-W53",
+   "obe_strane": 2,
+   "osnov": {
+    "anoniman": 4,
+    "dokument": 1,
+    "imenovan": 19
+   },
+   "ton_SL": {
+    "kritican": 1,
+    "ne_odnosi_se": 9,
+    "neutralan": 14
+   },
+   "ton_SNS": {
+    "kritican": 2,
+    "naklonjen": 1,
+    "ne_odnosi_se": 17,
+    "neutralan": 4
    }
   },
   "RTS": {
