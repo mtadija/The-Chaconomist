@@ -19,25 +19,25 @@
   ]
  },
  "nove_po_oblasti": {
-  "ekonomija": 0,
-  "geopolitika": 0,
+  "ekonomija": 1,
+  "geopolitika": 1,
   "komunikacija": 0,
-  "ponude": 1,
+  "ponude": 0,
   "putovanja": 0,
-  "razvoj": 1,
-  "srbija": 0,
+  "razvoj": 0,
+  "srbija": 2,
   "svet": 1
  },
- "osvezeno": "2026-12-29T08:30:00+01:00",
+ "osvezeno": "2026-12-29T18:00:00+01:00",
  "po_oblasti": {
-  "ekonomija": 192,
-  "geopolitika": 119,
-  "komunikacija": 108,
+  "ekonomija": 188,
+  "geopolitika": 118,
+  "komunikacija": 105,
   "ponude": 74,
-  "putovanja": 80,
-  "razvoj": 114,
-  "srbija": 188,
-  "svet": 215
+  "putovanja": 78,
+  "razvoj": 111,
+  "srbija": 181,
+  "svet": 210
  },
  "pocetak": "2026-11-27T15:00:00+01:00",
  "pokazatelji": [
@@ -54,16 +54,16 @@
    "vrednost": "4,6% (novembar)"
   },
   {
-   "datum": "28.12.2026.",
-   "izvor": "NBS preko Kurir Biznis (28.12. 9:05) i Vecernje novosti (26.12. 09:07 i 28.12. 07:52); strana NBS nije mogla da se procita",
+   "datum": "29.12.2026.",
+   "izvor": "NBS, strana Zvanicni srednji kurs dinara (procitano 29.12.)",
    "naziv": "Srednji kurs EUR (NBS)",
-   "vrednost": "117,6486 RSD (vazi za 28.12.; +0,1% u odnosu na petak)"
+   "vrednost": "117,4920 RSD (lista br. 249, vazi za 29.12.; USD 110,1143)"
   },
   {
-   "datum": "28.12.2026.",
-   "izvor": "Trading Economics, strana Brent (procitano 28.12, vreme kotacije nije navedeno). AP je ujutru 28.12. u Aziji naveo 88,24 USD bez oznake ugovora, pa nivoi nisu direktno uporedivi",
+   "datum": "29.12.2026.",
+   "izvor": "Gulf News live blog, trzisni izvestaj (procitano 29.12.)",
    "naziv": "Nafta Brent",
-   "vrednost": "89,75 USD (-1,05 USD, -1,15% u odnosu na zatvaranje 24.12. od 90,80)"
+   "vrednost": "90,56 USD (+0,41 u 01:05 GMT 29.12; zatvaranje 28.12: 90,15)"
   },
   {
    "datum": "28.12.2026.",
@@ -80,901 +80,955 @@
  ],
  "pokrivenost": [
   {
-   "izvor": "N1",
-   "napomena": "Procitan tekst od 27.12. 20:59 (dopuna). Lista n1info.rs/vesti odbijena (PROVENANCE_REQUIRED: dozvola za citanje nove adrese nije odobrena u ovom terminu (niko nije prisutan da odobri)).",
-   "oblast": "srbija",
-   "stanje": "procitan"
-  },
-  {
-   "izvor": "Nova",
-   "napomena": "Procitan tekst od 27.12. 20:54 (dopuna); drugi clanak odbijen (PROVENANCE_REQUIRED: dozvola za citanje nove adrese nije odobrena u ovom terminu (niko nije prisutan da odobri)).",
-   "oblast": "srbija",
-   "stanje": "procitan"
-  },
-  {
-   "izvor": "B92",
-   "napomena": "Procitan pregled cestitki 27.12. 22:53; lista b92.net/info/politika odbijena (PROVENANCE_REQUIRED: dozvola za citanje nove adrese nije odobrena u ovom terminu (niko nije prisutan da odobri)).",
-   "oblast": "srbija",
-   "stanje": "procitan"
-  },
-  {
-   "izvor": "Vecernje novosti",
-   "napomena": "Procitana lista novosti.rs/srbija (naslovi 28.12); dva politicka clanka odbijena (PROVENANCE_REQUIRED: dozvola za citanje nove adrese nije odobrena u ovom terminu (niko nije prisutan da odobri)).",
-   "oblast": "srbija",
-   "stanje": "procitan"
-  },
-  {
-   "izvor": "Danas",
-   "napomena": "Naslovna/rubrika odbijena: PROVENANCE_REQUIRED: dozvola za citanje nove adrese nije odobrena u ovom terminu (niko nije prisutan da odobri).",
-   "oblast": "srbija",
-   "stanje": "nije_procitan"
-  },
-  {
-   "izvor": "Informer",
-   "napomena": "Naslovna/rubrika odbijena: PROVENANCE_REQUIRED: dozvola za citanje nove adrese nije odobrena u ovom terminu (niko nije prisutan da odobri).",
-   "oblast": "srbija",
-   "stanje": "nije_procitan"
-  },
-  {
-   "izvor": "Kurir",
-   "napomena": "Naslovna/rubrika odbijena: PROVENANCE_REQUIRED: dozvola za citanje nove adrese nije odobrena u ovom terminu (niko nije prisutan da odobri).",
-   "oblast": "srbija",
-   "stanje": "nije_procitan"
-  },
-  {
    "izvor": "RTS",
-   "napomena": "Naslovna/rubrika odbijena: PROVENANCE_REQUIRED: dozvola za citanje nove adrese nije odobrena u ovom terminu (niko nije prisutan da odobri).",
+   "napomena": "Nije pregledan u vecernjem terminu: posle pregleda glavnih tema preko pretrage i agregatora (Naslovi.net, N1 i Telegraf najnovije) izvor nije posebno otvaran.",
    "oblast": "srbija",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "Tanjug",
-   "napomena": "Naslovna/rubrika odbijena: PROVENANCE_REQUIRED: dozvola za citanje nove adrese nije odobrena u ovom terminu (niko nije prisutan da odobri).",
+   "napomena": "Preko K1info (Savet NBS) i direktno (privremeno finansiranje).",
    "oblast": "srbija",
-   "stanje": "nije_procitan"
-  },
-  {
-   "izvor": "Blic",
-   "napomena": "Naslovna/rubrika odbijena: PROVENANCE_REQUIRED: dozvola za citanje nove adrese nije odobrena u ovom terminu (niko nije prisutan da odobri).",
-   "oblast": "srbija",
-   "stanje": "nije_procitan"
-  },
-  {
-   "izvor": "Telegraf",
-   "napomena": "Naslovna/rubrika odbijena: PROVENANCE_REQUIRED: dozvola za citanje nove adrese nije odobrena u ovom terminu (niko nije prisutan da odobri).",
-   "oblast": "srbija",
-   "stanje": "nije_procitan"
-  },
-  {
-   "izvor": "Politika",
-   "napomena": "Naslovna/rubrika odbijena: PROVENANCE_REQUIRED: dozvola za citanje nove adrese nije odobrena u ovom terminu (niko nije prisutan da odobri).",
-   "oblast": "srbija",
-   "stanje": "nije_procitan"
-  },
-  {
-   "izvor": "Reuters",
-   "napomena": "Posredno: Reuters tekstovi na Al-Monitoru (27.12) i Khaleej Timesu (18.12, star); direktno nije otvaran.",
-   "oblast": "svet",
    "stanje": "procitan"
-  },
-  {
-   "izvor": "Al Jazeera English",
-   "napomena": "Lista odbijena: PROVENANCE_REQUIRED: dozvola za citanje nove adrese nije odobrena u ovom terminu (niko nije prisutan da odobri).",
-   "oblast": "svet",
-   "stanje": "nije_procitan"
-  },
-  {
-   "izvor": "Interfax (van registra)",
-   "napomena": "Tri teksta o Kubi i jedan o Iranu.",
-   "oblast": "svet",
-   "stanje": "procitan"
-  },
-  {
-   "izvor": "ISW",
-   "napomena": "Najnovija dostupna procena je od 26.12. (vec u listi); procene za 27. i 28.12. nisu nadjene.",
-   "oblast": "geopolitika",
-   "stanje": "prazan"
-  },
-  {
-   "izvor": "NBS",
-   "napomena": "Posredno preko Vecernjih novosti (srednji kurs EUR za 28.12. 117,6486); kursna lista za 29.12. nije nadjena; strana NBS odbijena (PROVENANCE_REQUIRED: dozvola za citanje nove adrese nije odobrena u ovom terminu (niko nije prisutan da odobri)).",
-   "oblast": "ekonomija",
-   "stanje": "procitan"
-  },
-  {
-   "izvor": "Fastmarkets (papir i celuloza)",
-   "napomena": "Preko Packaging Dive (21.12) - starije od 3 dana, nije uneto.",
-   "oblast": "ekonomija",
-   "stanje": "prazan"
-  },
-  {
-   "izvor": "Biznis.rs",
-   "napomena": "Naslovna odbijena: PROVENANCE_REQUIRED: dozvola za citanje nove adrese nije odobrena u ovom terminu (niko nije prisutan da odobri).",
-   "oblast": "ekonomija",
-   "stanje": "nije_procitan"
-  },
-  {
-   "izvor": "National Geographic Travel",
-   "napomena": "Uneta lista Best of the World 2027; tekst Where to travel in February je iz 2026, nije unet.",
-   "oblast": "putovanja",
-   "stanje": "procitan"
-  },
-  {
-   "izvor": "Lonely Planet",
-   "napomena": "Clanak za februar vec u listi.",
-   "oblast": "putovanja",
-   "stanje": "prazan"
-  },
-  {
-   "izvor": "Jungle Tribe",
-   "napomena": "Mauricijus Nova godina uneto; Singapur-Bali-KL (25.12) je vec krenuo.",
-   "oblast": "ponude",
-   "stanje": "procitan"
-  },
-  {
-   "izvor": "Travelland",
-   "napomena": "Kurir 23.12: Hurgada i Dubai vec u listi; Kipar i Malta nisu egzoticne.",
-   "oblast": "ponude",
-   "stanje": "prazan"
-  },
-  {
-   "izvor": "Harvard Business Review",
-   "napomena": "HBR IdeaCast: na strani kanala nove epizode do 17.12, strane epizoda nisu otvorene pa nisu unete.",
-   "oblast": "razvoj",
-   "stanje": "prazan"
-  },
-  {
-   "izvor": "Huberman Lab (van registra)",
-   "napomena": "Epizoda od 28.12. uneta.",
-   "oblast": "razvoj",
-   "stanje": "procitan"
-  },
-  {
-   "izvor": "Tim Ferriss (van registra)",
-   "napomena": "Strana epizode od 17.12. odbijena: PROVENANCE_REQUIRED: dozvola za citanje nove adrese nije odobrena u ovom terminu (niko nije prisutan da odobri).",
-   "oblast": "razvoj",
-   "stanje": "nije_procitan"
-  },
-  {
-   "izvor": "Black Swan Group",
-   "napomena": "Najnoviji tekst (15.12) vec u listi.",
-   "oblast": "komunikacija",
-   "stanje": "prazan"
-  },
-  {
-   "izvor": "Harvard Program on Negotiation",
-   "napomena": "Novi tekst '10 Negotiation Training Skills' ima dva razlicita datuma (23.12. i 24.09.), nije unet.",
-   "oblast": "komunikacija",
-   "stanje": "prazan"
-  },
-  {
-   "izvor": "Kellogg Insight",
-   "napomena": "Otvoreni tekst je iz avgusta 2026, nije unet.",
-   "oblast": "komunikacija",
-   "stanje": "prazan"
   },
   {
    "izvor": "Beta",
-   "napomena": "Nije pregledan u ovom terminu: dozvola za citanje novih adresa nije bila odobrena (vecina pokusaja odbijena sa PROVENANCE_REQUIRED), pa izvor nije otvaran.",
+   "napomena": "Odbor za finansije i Savet guvernera NBS.",
    "oblast": "srbija",
-   "stanje": "nije_procitan"
+   "stanje": "procitan"
   },
   {
    "izvor": "FoNet",
-   "napomena": "Nije pregledan u ovom terminu: dozvola za citanje novih adresa nije bila odobrena (vecina pokusaja odbijena sa PROVENANCE_REQUIRED), pa izvor nije otvaran.",
+   "napomena": "Nije pregledan u vecernjem terminu: posle pregleda glavnih tema preko pretrage i agregatora (Naslovi.net, N1 i Telegraf najnovije) izvor nije posebno otvaran.",
    "oblast": "srbija",
    "stanje": "nije_procitan"
   },
   {
+   "izvor": "N1",
+   "napomena": "Pregledana lista najnovijih (29.12); tekst o hapsenju Vucevica je od 21.12, nije novo.",
+   "oblast": "srbija",
+   "stanje": "procitan"
+  },
+  {
+   "izvor": "Nova",
+   "napomena": "Nije pregledan u vecernjem terminu: posle pregleda glavnih tema preko pretrage i agregatora (Naslovi.net, N1 i Telegraf najnovije) izvor nije posebno otvaran.",
+   "oblast": "srbija",
+   "stanje": "nije_procitan"
+  },
+  {
+   "izvor": "Danas",
+   "napomena": "Tekst o rezultatima RIK (28.12) vec je u pokrivanju postojeceg zapisa; nista novo nije uneto.",
+   "oblast": "srbija",
+   "stanje": "procitan"
+  },
+  {
    "izvor": "Radar",
-   "napomena": "Nije pregledan u ovom terminu: dozvola za citanje novih adresa nije bila odobrena (vecina pokusaja odbijena sa PROVENANCE_REQUIRED), pa izvor nije otvaran.",
+   "napomena": "Nije pregledan u vecernjem terminu: posle pregleda glavnih tema preko pretrage i agregatora (Naslovi.net, N1 i Telegraf najnovije) izvor nije posebno otvaran.",
    "oblast": "srbija",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "Vreme",
-   "napomena": "Nije pregledan u ovom terminu: dozvola za citanje novih adresa nije bila odobrena (vecina pokusaja odbijena sa PROVENANCE_REQUIRED), pa izvor nije otvaran.",
+   "napomena": "Savet guvernera NBS.",
+   "oblast": "srbija",
+   "stanje": "procitan"
+  },
+  {
+   "izvor": "Politika",
+   "napomena": "Nije pregledan u vecernjem terminu: posle pregleda glavnih tema preko pretrage i agregatora (Naslovi.net, N1 i Telegraf najnovije) izvor nije posebno otvaran.",
+   "oblast": "srbija",
+   "stanje": "nije_procitan"
+  },
+  {
+   "izvor": "Vecernje novosti",
+   "napomena": "Nije pregledan u vecernjem terminu: posle pregleda glavnih tema preko pretrage i agregatora (Naslovi.net, N1 i Telegraf najnovije) izvor nije posebno otvaran.",
    "oblast": "srbija",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "NIN",
-   "napomena": "Nije pregledan u ovom terminu: dozvola za citanje novih adresa nije bila odobrena (vecina pokusaja odbijena sa PROVENANCE_REQUIRED), pa izvor nije otvaran.",
+   "napomena": "Nije pregledan u vecernjem terminu: posle pregleda glavnih tema preko pretrage i agregatora (Naslovi.net, N1 i Telegraf najnovije) izvor nije posebno otvaran.",
    "oblast": "srbija",
    "stanje": "nije_procitan"
   },
   {
+   "izvor": "Blic",
+   "napomena": "Nije pregledan u vecernjem terminu: posle pregleda glavnih tema preko pretrage i agregatora (Naslovi.net, N1 i Telegraf najnovije) izvor nije posebno otvaran.",
+   "oblast": "srbija",
+   "stanje": "nije_procitan"
+  },
+  {
+   "izvor": "B92",
+   "napomena": "Preliminarni rezultati RIK (28.12) vec su u pokrivanju postojeceg zapisa; nista novo nije uneto.",
+   "oblast": "srbija",
+   "stanje": "procitan"
+  },
+  {
+   "izvor": "Kurir",
+   "napomena": "Vucicev govor posle izbora (28.12).",
+   "oblast": "srbija",
+   "stanje": "procitan"
+  },
+  {
+   "izvor": "Informer",
+   "napomena": "Vucic najavio gostovanje na Euronewsu.",
+   "oblast": "srbija",
+   "stanje": "procitan"
+  },
+  {
    "izvor": "Euronews Srbija",
-   "napomena": "Nije pregledan u ovom terminu: dozvola za citanje novih adresa nije bila odobrena (vecina pokusaja odbijena sa PROVENANCE_REQUIRED), pa izvor nije otvaran.",
+   "napomena": "Nije pregledan u vecernjem terminu: posle pregleda glavnih tema preko pretrage i agregatora (Naslovi.net, N1 i Telegraf najnovije) izvor nije posebno otvaran.",
    "oblast": "srbija",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "BIRN / Balkan Insight",
-   "napomena": "Nije pregledan u ovom terminu: dozvola za citanje novih adresa nije bila odobrena (vecina pokusaja odbijena sa PROVENANCE_REQUIRED), pa izvor nije otvaran.",
+   "napomena": "Nije pregledan u vecernjem terminu: posle pregleda glavnih tema preko pretrage i agregatora (Naslovi.net, N1 i Telegraf najnovije) izvor nije posebno otvaran.",
    "oblast": "srbija",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "KRIK",
-   "napomena": "Nije pregledan u ovom terminu: dozvola za citanje novih adresa nije bila odobrena (vecina pokusaja odbijena sa PROVENANCE_REQUIRED), pa izvor nije otvaran.",
+   "napomena": "Nije pregledan u vecernjem terminu: posle pregleda glavnih tema preko pretrage i agregatora (Naslovi.net, N1 i Telegraf najnovije) izvor nije posebno otvaran.",
    "oblast": "srbija",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "CINS",
-   "napomena": "Nije pregledan u ovom terminu: dozvola za citanje novih adresa nije bila odobrena (vecina pokusaja odbijena sa PROVENANCE_REQUIRED), pa izvor nije otvaran.",
+   "napomena": "Nije pregledan u vecernjem terminu: posle pregleda glavnih tema preko pretrage i agregatora (Naslovi.net, N1 i Telegraf najnovije) izvor nije posebno otvaran.",
    "oblast": "srbija",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "Insajder",
-   "napomena": "Nije pregledan u ovom terminu: dozvola za citanje novih adresa nije bila odobrena (vecina pokusaja odbijena sa PROVENANCE_REQUIRED), pa izvor nije otvaran.",
+   "napomena": "Nije pregledan u vecernjem terminu: posle pregleda glavnih tema preko pretrage i agregatora (Naslovi.net, N1 i Telegraf najnovije) izvor nije posebno otvaran.",
    "oblast": "srbija",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "BBC na srpskom",
-   "napomena": "Nije pregledan u ovom terminu: dozvola za citanje novih adresa nije bila odobrena (vecina pokusaja odbijena sa PROVENANCE_REQUIRED), pa izvor nije otvaran.",
+   "napomena": "Nije pregledan u vecernjem terminu: posle pregleda glavnih tema preko pretrage i agregatora (Naslovi.net, N1 i Telegraf najnovije) izvor nije posebno otvaran.",
    "oblast": "srbija",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "Radio Slobodna Evropa",
-   "napomena": "Nije pregledan u ovom terminu: dozvola za citanje novih adresa nije bila odobrena (vecina pokusaja odbijena sa PROVENANCE_REQUIRED), pa izvor nije otvaran.",
+   "napomena": "Nije pregledan u vecernjem terminu: posle pregleda glavnih tema preko pretrage i agregatora (Naslovi.net, N1 i Telegraf najnovije) izvor nije posebno otvaran.",
    "oblast": "srbija",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "021.rs",
-   "napomena": "Nije pregledan u ovom terminu: dozvola za citanje novih adresa nije bila odobrena (vecina pokusaja odbijena sa PROVENANCE_REQUIRED), pa izvor nije otvaran.",
+   "napomena": "Nije pregledan u vecernjem terminu: posle pregleda glavnih tema preko pretrage i agregatora (Naslovi.net, N1 i Telegraf najnovije) izvor nije posebno otvaran.",
    "oblast": "srbija",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "Istinomer",
-   "napomena": "Nije pregledan u ovom terminu: dozvola za citanje novih adresa nije bila odobrena (vecina pokusaja odbijena sa PROVENANCE_REQUIRED), pa izvor nije otvaran.",
+   "napomena": "Nije pregledan u vecernjem terminu: posle pregleda glavnih tema preko pretrage i agregatora (Naslovi.net, N1 i Telegraf najnovije) izvor nije posebno otvaran.",
    "oblast": "srbija",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "TV Pink",
-   "napomena": "Nije pregledan u ovom terminu: dozvola za citanje novih adresa nije bila odobrena (vecina pokusaja odbijena sa PROVENANCE_REQUIRED), pa izvor nije otvaran.",
+   "napomena": "Nije pregledan u vecernjem terminu: posle pregleda glavnih tema preko pretrage i agregatora (Naslovi.net, N1 i Telegraf najnovije) izvor nije posebno otvaran.",
    "oblast": "srbija",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "Prva",
-   "napomena": "Nije pregledan u ovom terminu: dozvola za citanje novih adresa nije bila odobrena (vecina pokusaja odbijena sa PROVENANCE_REQUIRED), pa izvor nije otvaran.",
+   "napomena": "Nije pregledan u vecernjem terminu: posle pregleda glavnih tema preko pretrage i agregatora (Naslovi.net, N1 i Telegraf najnovije) izvor nije posebno otvaran.",
    "oblast": "srbija",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "Happy",
-   "napomena": "Nije pregledan u ovom terminu: dozvola za citanje novih adresa nije bila odobrena (vecina pokusaja odbijena sa PROVENANCE_REQUIRED), pa izvor nije otvaran.",
+   "napomena": "Nije pregledan u vecernjem terminu: posle pregleda glavnih tema preko pretrage i agregatora (Naslovi.net, N1 i Telegraf najnovije) izvor nije posebno otvaran.",
    "oblast": "srbija",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "Alo",
-   "napomena": "Nije pregledan u ovom terminu: dozvola za citanje novih adresa nije bila odobrena (vecina pokusaja odbijena sa PROVENANCE_REQUIRED), pa izvor nije otvaran.",
+   "napomena": "Nije pregledan u vecernjem terminu: posle pregleda glavnih tema preko pretrage i agregatora (Naslovi.net, N1 i Telegraf najnovije) izvor nije posebno otvaran.",
    "oblast": "srbija",
    "stanje": "nije_procitan"
   },
   {
+   "izvor": "Telegraf",
+   "napomena": "Pregledana lista najnovijih vesti; clanci nisu posebno otvarani.",
+   "oblast": "srbija",
+   "stanje": "procitan"
+  },
+  {
    "izvor": "Vlada Srbije",
-   "napomena": "Nije pregledan u ovom terminu: dozvola za citanje novih adresa nije bila odobrena (vecina pokusaja odbijena sa PROVENANCE_REQUIRED), pa izvor nije otvaran.",
+   "napomena": "Nije pregledan u vecernjem terminu: posle pregleda glavnih tema preko pretrage i agregatora (Naslovi.net, N1 i Telegraf najnovije) izvor nije posebno otvaran.",
    "oblast": "srbija",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "Predsednik Republike",
-   "napomena": "Nije pregledan u ovom terminu: dozvola za citanje novih adresa nije bila odobrena (vecina pokusaja odbijena sa PROVENANCE_REQUIRED), pa izvor nije otvaran.",
+   "napomena": "Nije pregledan u vecernjem terminu: posle pregleda glavnih tema preko pretrage i agregatora (Naslovi.net, N1 i Telegraf najnovije) izvor nije posebno otvaran.",
    "oblast": "srbija",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "Narodna skupstina",
-   "napomena": "Nije pregledan u ovom terminu: dozvola za citanje novih adresa nije bila odobrena (vecina pokusaja odbijena sa PROVENANCE_REQUIRED), pa izvor nije otvaran.",
+   "napomena": "Nije pregledan u vecernjem terminu: posle pregleda glavnih tema preko pretrage i agregatora (Naslovi.net, N1 i Telegraf najnovije) izvor nije posebno otvaran.",
    "oblast": "srbija",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "RIK",
-   "napomena": "Nije pregledan u ovom terminu: dozvola za citanje novih adresa nije bila odobrena (vecina pokusaja odbijena sa PROVENANCE_REQUIRED), pa izvor nije otvaran.",
+   "napomena": "Rezultati izbora preko Danasa, B92 i K1info; vec u listi.",
    "oblast": "srbija",
-   "stanje": "nije_procitan"
+   "stanje": "prazan"
+  },
+  {
+   "izvor": "Reuters",
+   "napomena": "Preko West Hawaii Today: Iran o uslovima za pregovore.",
+   "oblast": "svet",
+   "stanje": "procitan"
   },
   {
    "izvor": "AP",
-   "napomena": "Nije pregledan u ovom terminu: dozvola za citanje novih adresa nije bila odobrena (vecina pokusaja odbijena sa PROVENANCE_REQUIRED), pa izvor nije otvaran.",
+   "napomena": "Preko 2News: sednica SB o Kubi.",
    "oblast": "svet",
-   "stanje": "nije_procitan"
+   "stanje": "procitan"
   },
   {
    "izvor": "AFP",
-   "napomena": "Nije pregledan u ovom terminu: dozvola za citanje novih adresa nije bila odobrena (vecina pokusaja odbijena sa PROVENANCE_REQUIRED), pa izvor nije otvaran.",
+   "napomena": "Preko Arab News i Gulf News (pokrivanje).",
    "oblast": "svet",
-   "stanje": "nije_procitan"
+   "stanje": "procitan"
   },
   {
    "izvor": "BBC News",
-   "napomena": "Nije pregledan u ovom terminu: dozvola za citanje novih adresa nije bila odobrena (vecina pokusaja odbijena sa PROVENANCE_REQUIRED), pa izvor nije otvaran.",
+   "napomena": "Nije pregledan u vecernjem terminu: posle pregleda glavnih tema preko pretrage i agregatora (Naslovi.net, N1 i Telegraf najnovije) izvor nije posebno otvaran.",
    "oblast": "svet",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "Deutsche Welle",
-   "napomena": "Nije pregledan u ovom terminu: dozvola za citanje novih adresa nije bila odobrena (vecina pokusaja odbijena sa PROVENANCE_REQUIRED), pa izvor nije otvaran.",
+   "napomena": "Nije pregledan u vecernjem terminu: posle pregleda glavnih tema preko pretrage i agregatora (Naslovi.net, N1 i Telegraf najnovije) izvor nije posebno otvaran.",
    "oblast": "svet",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "France 24",
-   "napomena": "Nije pregledan u ovom terminu: dozvola za citanje novih adresa nije bila odobrena (vecina pokusaja odbijena sa PROVENANCE_REQUIRED), pa izvor nije otvaran.",
+   "napomena": "Live blog o SB odbijen: robots_disallowed.",
    "oblast": "svet",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "The Guardian",
-   "napomena": "Nije pregledan u ovom terminu: dozvola za citanje novih adresa nije bila odobrena (vecina pokusaja odbijena sa PROVENANCE_REQUIRED), pa izvor nije otvaran.",
+   "napomena": "Nije pregledan u vecernjem terminu: posle pregleda glavnih tema preko pretrage i agregatora (Naslovi.net, N1 i Telegraf najnovije) izvor nije posebno otvaran.",
    "oblast": "svet",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "Wall Street Journal",
-   "napomena": "Nije pregledan u ovom terminu: dozvola za citanje novih adresa nije bila odobrena (vecina pokusaja odbijena sa PROVENANCE_REQUIRED), pa izvor nije otvaran.",
+   "napomena": "Nije pregledan u vecernjem terminu: posle pregleda glavnih tema preko pretrage i agregatora (Naslovi.net, N1 i Telegraf najnovije) izvor nije posebno otvaran.",
    "oblast": "svet",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "Fox News",
-   "napomena": "Nije pregledan u ovom terminu: dozvola za citanje novih adresa nije bila odobrena (vecina pokusaja odbijena sa PROVENANCE_REQUIRED), pa izvor nije otvaran.",
+   "napomena": "Nije pregledan u vecernjem terminu: posle pregleda glavnih tema preko pretrage i agregatora (Naslovi.net, N1 i Telegraf najnovije) izvor nije posebno otvaran.",
    "oblast": "svet",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "Politico Europe",
-   "napomena": "Nije pregledan u ovom terminu: dozvola za citanje novih adresa nije bila odobrena (vecina pokusaja odbijena sa PROVENANCE_REQUIRED), pa izvor nije otvaran.",
+   "napomena": "Nije pregledan u vecernjem terminu: posle pregleda glavnih tema preko pretrage i agregatora (Naslovi.net, N1 i Telegraf najnovije) izvor nije posebno otvaran.",
    "oblast": "svet",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "Euronews",
-   "napomena": "Nije pregledan u ovom terminu: dozvola za citanje novih adresa nije bila odobrena (vecina pokusaja odbijena sa PROVENANCE_REQUIRED), pa izvor nije otvaran.",
+   "napomena": "Nije pregledan u vecernjem terminu: posle pregleda glavnih tema preko pretrage i agregatora (Naslovi.net, N1 i Telegraf najnovije) izvor nije posebno otvaran.",
+   "oblast": "svet",
+   "stanje": "nije_procitan"
+  },
+  {
+   "izvor": "Al Jazeera English",
+   "napomena": "Nije pregledan u vecernjem terminu: posle pregleda glavnih tema preko pretrage i agregatora (Naslovi.net, N1 i Telegraf najnovije) izvor nije posebno otvaran.",
    "oblast": "svet",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "Xinhua",
-   "napomena": "Nije pregledan u ovom terminu: dozvola za citanje novih adresa nije bila odobrena (vecina pokusaja odbijena sa PROVENANCE_REQUIRED), pa izvor nije otvaran.",
+   "napomena": "Nije pregledan u vecernjem terminu: posle pregleda glavnih tema preko pretrage i agregatora (Naslovi.net, N1 i Telegraf najnovije) izvor nije posebno otvaran.",
    "oblast": "svet",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "TASS",
-   "napomena": "Nije pregledan u ovom terminu: dozvola za citanje novih adresa nije bila odobrena (vecina pokusaja odbijena sa PROVENANCE_REQUIRED), pa izvor nije otvaran.",
+   "napomena": "Saopstenje ruske misije o sednici SB.",
    "oblast": "svet",
+   "stanje": "procitan"
+  },
+  {
+   "izvor": "ISW",
+   "napomena": "Nije pregledan u vecernjem terminu: posle pregleda glavnih tema preko pretrage i agregatora (Naslovi.net, N1 i Telegraf najnovije) izvor nije posebno otvaran.",
+   "oblast": "geopolitika",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "Chatham House",
-   "napomena": "Nije pregledan u ovom terminu: dozvola za citanje novih adresa nije bila odobrena (vecina pokusaja odbijena sa PROVENANCE_REQUIRED), pa izvor nije otvaran.",
+   "napomena": "Nije pregledan u vecernjem terminu: posle pregleda glavnih tema preko pretrage i agregatora (Naslovi.net, N1 i Telegraf najnovije) izvor nije posebno otvaran.",
    "oblast": "geopolitika",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "CSIS",
-   "napomena": "Nije pregledan u ovom terminu: dozvola za citanje novih adresa nije bila odobrena (vecina pokusaja odbijena sa PROVENANCE_REQUIRED), pa izvor nije otvaran.",
+   "napomena": "Nije pregledan u vecernjem terminu: posle pregleda glavnih tema preko pretrage i agregatora (Naslovi.net, N1 i Telegraf najnovije) izvor nije posebno otvaran.",
    "oblast": "geopolitika",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "ECFR",
-   "napomena": "Nije pregledan u ovom terminu: dozvola za citanje novih adresa nije bila odobrena (vecina pokusaja odbijena sa PROVENANCE_REQUIRED), pa izvor nije otvaran.",
+   "napomena": "Nije pregledan u vecernjem terminu: posle pregleda glavnih tema preko pretrage i agregatora (Naslovi.net, N1 i Telegraf najnovije) izvor nije posebno otvaran.",
    "oblast": "geopolitika",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "Carnegie Endowment",
-   "napomena": "Nije pregledan u ovom terminu: dozvola za citanje novih adresa nije bila odobrena (vecina pokusaja odbijena sa PROVENANCE_REQUIRED), pa izvor nije otvaran.",
+   "napomena": "Nije pregledan u vecernjem terminu: posle pregleda glavnih tema preko pretrage i agregatora (Naslovi.net, N1 i Telegraf najnovije) izvor nije posebno otvaran.",
    "oblast": "geopolitika",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "IISS",
-   "napomena": "Nije pregledan u ovom terminu: dozvola za citanje novih adresa nije bila odobrena (vecina pokusaja odbijena sa PROVENANCE_REQUIRED), pa izvor nije otvaran.",
+   "napomena": "Nije pregledan u vecernjem terminu: posle pregleda glavnih tema preko pretrage i agregatora (Naslovi.net, N1 i Telegraf najnovije) izvor nije posebno otvaran.",
    "oblast": "geopolitika",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "Security Council Report",
-   "napomena": "Nije pregledan u ovom terminu: dozvola za citanje novih adresa nije bila odobrena (vecina pokusaja odbijena sa PROVENANCE_REQUIRED), pa izvor nije otvaran.",
+   "napomena": "Nije pregledan u vecernjem terminu: posle pregleda glavnih tema preko pretrage i agregatora (Naslovi.net, N1 i Telegraf najnovije) izvor nije posebno otvaran.",
    "oblast": "geopolitika",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "Foreign Affairs",
-   "napomena": "Nije pregledan u ovom terminu: dozvola za citanje novih adresa nije bila odobrena (vecina pokusaja odbijena sa PROVENANCE_REQUIRED), pa izvor nije otvaran.",
+   "napomena": "Nije pregledan u vecernjem terminu: posle pregleda glavnih tema preko pretrage i agregatora (Naslovi.net, N1 i Telegraf najnovije) izvor nije posebno otvaran.",
    "oblast": "geopolitika",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "Foreign Policy",
-   "napomena": "Nije pregledan u ovom terminu: dozvola za citanje novih adresa nije bila odobrena (vecina pokusaja odbijena sa PROVENANCE_REQUIRED), pa izvor nije otvaran.",
+   "napomena": "Nije pregledan u vecernjem terminu: posle pregleda glavnih tema preko pretrage i agregatora (Naslovi.net, N1 i Telegraf najnovije) izvor nije posebno otvaran.",
    "oblast": "geopolitika",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "War on the Rocks",
-   "napomena": "Nije pregledan u ovom terminu: dozvola za citanje novih adresa nije bila odobrena (vecina pokusaja odbijena sa PROVENANCE_REQUIRED), pa izvor nije otvaran.",
+   "napomena": "Nije pregledan u vecernjem terminu: posle pregleda glavnih tema preko pretrage i agregatora (Naslovi.net, N1 i Telegraf najnovije) izvor nije posebno otvaran.",
    "oblast": "geopolitika",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "Responsible Statecraft",
-   "napomena": "Nije pregledan u ovom terminu: dozvola za citanje novih adresa nije bila odobrena (vecina pokusaja odbijena sa PROVENANCE_REQUIRED), pa izvor nije otvaran.",
+   "napomena": "Nije pregledan u vecernjem terminu: posle pregleda glavnih tema preko pretrage i agregatora (Naslovi.net, N1 i Telegraf najnovije) izvor nije posebno otvaran.",
    "oblast": "geopolitika",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "The Diplomat",
-   "napomena": "Nije pregledan u ovom terminu: dozvola za citanje novih adresa nije bila odobrena (vecina pokusaja odbijena sa PROVENANCE_REQUIRED), pa izvor nije otvaran.",
+   "napomena": "Nije pregledan u vecernjem terminu: posle pregleda glavnih tema preko pretrage i agregatora (Naslovi.net, N1 i Telegraf najnovije) izvor nije posebno otvaran.",
    "oblast": "geopolitika",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "European Western Balkans",
-   "napomena": "Nije pregledan u ovom terminu: dozvola za citanje novih adresa nije bila odobrena (vecina pokusaja odbijena sa PROVENANCE_REQUIRED), pa izvor nije otvaran.",
+   "napomena": "Nije pregledan u vecernjem terminu: posle pregleda glavnih tema preko pretrage i agregatora (Naslovi.net, N1 i Telegraf najnovije) izvor nije posebno otvaran.",
    "oblast": "geopolitika",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "Al Jazeera Balkans",
-   "napomena": "Nije pregledan u ovom terminu: dozvola za citanje novih adresa nije bila odobrena (vecina pokusaja odbijena sa PROVENANCE_REQUIRED), pa izvor nije otvaran.",
+   "napomena": "Nije pregledan u vecernjem terminu: posle pregleda glavnih tema preko pretrage i agregatora (Naslovi.net, N1 i Telegraf najnovije) izvor nije posebno otvaran.",
    "oblast": "geopolitika",
    "stanje": "nije_procitan"
   },
   {
+   "izvor": "NBS",
+   "napomena": "Strana 'Zvanicni srednji kurs dinara' procitana: lista br. 249 za 29.12. Kupovni i prodajni kurs nisu procitani.",
+   "oblast": "ekonomija",
+   "stanje": "procitan"
+  },
+  {
    "izvor": "RZS",
-   "napomena": "Nije pregledan u ovom terminu: dozvola za citanje novih adresa nije bila odobrena (vecina pokusaja odbijena sa PROVENANCE_REQUIRED), pa izvor nije otvaran.",
+   "napomena": "Nije pregledan u vecernjem terminu: posle pregleda glavnih tema preko pretrage i agregatora (Naslovi.net, N1 i Telegraf najnovije) izvor nije posebno otvaran.",
    "oblast": "ekonomija",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "Ministarstvo finansija",
-   "napomena": "Nije pregledan u ovom terminu: dozvola za citanje novih adresa nije bila odobrena (vecina pokusaja odbijena sa PROVENANCE_REQUIRED), pa izvor nije otvaran.",
+   "napomena": "Uredba o privremenom finansiranju preko Tanjuga i Nedeljnika.",
    "oblast": "ekonomija",
-   "stanje": "nije_procitan"
+   "stanje": "procitan"
   },
   {
    "izvor": "Fiskalni savet",
-   "napomena": "Nije pregledan u ovom terminu: dozvola za citanje novih adresa nije bila odobrena (vecina pokusaja odbijena sa PROVENANCE_REQUIRED), pa izvor nije otvaran.",
+   "napomena": "Nije pregledan u vecernjem terminu: posle pregleda glavnih tema preko pretrage i agregatora (Naslovi.net, N1 i Telegraf najnovije) izvor nije posebno otvaran.",
    "oblast": "ekonomija",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "ECB",
-   "napomena": "Nije pregledan u ovom terminu: dozvola za citanje novih adresa nije bila odobrena (vecina pokusaja odbijena sa PROVENANCE_REQUIRED), pa izvor nije otvaran.",
+   "napomena": "Nije pregledan u vecernjem terminu: posle pregleda glavnih tema preko pretrage i agregatora (Naslovi.net, N1 i Telegraf najnovije) izvor nije posebno otvaran.",
    "oblast": "ekonomija",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "Eurostat",
-   "napomena": "Nije pregledan u ovom terminu: dozvola za citanje novih adresa nije bila odobrena (vecina pokusaja odbijena sa PROVENANCE_REQUIRED), pa izvor nije otvaran.",
+   "napomena": "Nije pregledan u vecernjem terminu: posle pregleda glavnih tema preko pretrage i agregatora (Naslovi.net, N1 i Telegraf najnovije) izvor nije posebno otvaran.",
    "oblast": "ekonomija",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "Fed",
-   "napomena": "Nije pregledan u ovom terminu: dozvola za citanje novih adresa nije bila odobrena (vecina pokusaja odbijena sa PROVENANCE_REQUIRED), pa izvor nije otvaran.",
+   "napomena": "Nije pregledan u vecernjem terminu: posle pregleda glavnih tema preko pretrage i agregatora (Naslovi.net, N1 i Telegraf najnovije) izvor nije posebno otvaran.",
    "oblast": "ekonomija",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "BLS",
-   "napomena": "Nije pregledan u ovom terminu: dozvola za citanje novih adresa nije bila odobrena (vecina pokusaja odbijena sa PROVENANCE_REQUIRED), pa izvor nije otvaran.",
+   "napomena": "Nije pregledan u vecernjem terminu: posle pregleda glavnih tema preko pretrage i agregatora (Naslovi.net, N1 i Telegraf najnovije) izvor nije posebno otvaran.",
    "oblast": "ekonomija",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "BEA",
-   "napomena": "Nije pregledan u ovom terminu: dozvola za citanje novih adresa nije bila odobrena (vecina pokusaja odbijena sa PROVENANCE_REQUIRED), pa izvor nije otvaran.",
+   "napomena": "Nije pregledan u vecernjem terminu: posle pregleda glavnih tema preko pretrage i agregatora (Naslovi.net, N1 i Telegraf najnovije) izvor nije posebno otvaran.",
    "oblast": "ekonomija",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "MMF",
-   "napomena": "Nije pregledan u ovom terminu: dozvola za citanje novih adresa nije bila odobrena (vecina pokusaja odbijena sa PROVENANCE_REQUIRED), pa izvor nije otvaran.",
+   "napomena": "Nije pregledan u vecernjem terminu: posle pregleda glavnih tema preko pretrage i agregatora (Naslovi.net, N1 i Telegraf najnovije) izvor nije posebno otvaran.",
    "oblast": "ekonomija",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "Svetska banka",
-   "napomena": "Nije pregledan u ovom terminu: dozvola za citanje novih adresa nije bila odobrena (vecina pokusaja odbijena sa PROVENANCE_REQUIRED), pa izvor nije otvaran.",
+   "napomena": "Nije pregledan u vecernjem terminu: posle pregleda glavnih tema preko pretrage i agregatora (Naslovi.net, N1 i Telegraf najnovije) izvor nije posebno otvaran.",
    "oblast": "ekonomija",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "IEA",
-   "napomena": "Nije pregledan u ovom terminu: dozvola za citanje novih adresa nije bila odobrena (vecina pokusaja odbijena sa PROVENANCE_REQUIRED), pa izvor nije otvaran.",
+   "napomena": "Nije pregledan u vecernjem terminu: posle pregleda glavnih tema preko pretrage i agregatora (Naslovi.net, N1 i Telegraf najnovije) izvor nije posebno otvaran.",
    "oblast": "ekonomija",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "EIA",
-   "napomena": "Nije pregledan u ovom terminu: dozvola za citanje novih adresa nije bila odobrena (vecina pokusaja odbijena sa PROVENANCE_REQUIRED), pa izvor nije otvaran.",
+   "napomena": "Nije pregledan u vecernjem terminu: posle pregleda glavnih tema preko pretrage i agregatora (Naslovi.net, N1 i Telegraf najnovije) izvor nije posebno otvaran.",
    "oblast": "ekonomija",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "OPEC",
-   "napomena": "Nije pregledan u ovom terminu: dozvola za citanje novih adresa nije bila odobrena (vecina pokusaja odbijena sa PROVENANCE_REQUIRED), pa izvor nije otvaran.",
+   "napomena": "Nije pregledan u vecernjem terminu: posle pregleda glavnih tema preko pretrage i agregatora (Naslovi.net, N1 i Telegraf najnovije) izvor nije posebno otvaran.",
    "oblast": "ekonomija",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "Reuters Business",
-   "napomena": "Nije pregledan u ovom terminu: dozvola za citanje novih adresa nije bila odobrena (vecina pokusaja odbijena sa PROVENANCE_REQUIRED), pa izvor nije otvaran.",
+   "napomena": "Nije pregledan u vecernjem terminu: posle pregleda glavnih tema preko pretrage i agregatora (Naslovi.net, N1 i Telegraf najnovije) izvor nije posebno otvaran.",
    "oblast": "ekonomija",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "Financial Times",
-   "napomena": "Nije pregledan u ovom terminu: dozvola za citanje novih adresa nije bila odobrena (vecina pokusaja odbijena sa PROVENANCE_REQUIRED), pa izvor nije otvaran.",
+   "napomena": "Nije pregledan u vecernjem terminu: posle pregleda glavnih tema preko pretrage i agregatora (Naslovi.net, N1 i Telegraf najnovije) izvor nije posebno otvaran.",
+   "oblast": "ekonomija",
+   "stanje": "nije_procitan"
+  },
+  {
+   "izvor": "Biznis.rs",
+   "napomena": "Nije pregledan u vecernjem terminu: posle pregleda glavnih tema preko pretrage i agregatora (Naslovi.net, N1 i Telegraf najnovije) izvor nije posebno otvaran.",
    "oblast": "ekonomija",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "Nova ekonomija",
-   "napomena": "Nije pregledan u ovom terminu: dozvola za citanje novih adresa nije bila odobrena (vecina pokusaja odbijena sa PROVENANCE_REQUIRED), pa izvor nije otvaran.",
+   "napomena": "Nije pregledan u vecernjem terminu: posle pregleda glavnih tema preko pretrage i agregatora (Naslovi.net, N1 i Telegraf najnovije) izvor nije posebno otvaran.",
    "oblast": "ekonomija",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "eKapija",
-   "napomena": "Nije pregledan u ovom terminu: dozvola za citanje novih adresa nije bila odobrena (vecina pokusaja odbijena sa PROVENANCE_REQUIRED), pa izvor nije otvaran.",
+   "napomena": "Nije pregledan u vecernjem terminu: posle pregleda glavnih tema preko pretrage i agregatora (Naslovi.net, N1 i Telegraf najnovije) izvor nije posebno otvaran.",
    "oblast": "ekonomija",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "Bloomberg Adria",
-   "napomena": "Nije pregledan u ovom terminu: dozvola za citanje novih adresa nije bila odobrena (vecina pokusaja odbijena sa PROVENANCE_REQUIRED), pa izvor nije otvaran.",
+   "napomena": "Nije pregledan u vecernjem terminu: posle pregleda glavnih tema preko pretrage i agregatora (Naslovi.net, N1 i Telegraf najnovije) izvor nije posebno otvaran.",
+   "oblast": "ekonomija",
+   "stanje": "nije_procitan"
+  },
+  {
+   "izvor": "Fastmarkets (papir i celuloza)",
+   "napomena": "Nije pregledan u vecernjem terminu: posle pregleda glavnih tema preko pretrage i agregatora (Naslovi.net, N1 i Telegraf najnovije) izvor nije posebno otvaran.",
    "oblast": "ekonomija",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "EUWID Pulp and Paper",
-   "napomena": "Nije pregledan u ovom terminu: dozvola za citanje novih adresa nije bila odobrena (vecina pokusaja odbijena sa PROVENANCE_REQUIRED), pa izvor nije otvaran.",
+   "napomena": "Nije pregledan u vecernjem terminu: posle pregleda glavnih tema preko pretrage i agregatora (Naslovi.net, N1 i Telegraf najnovije) izvor nije posebno otvaran.",
    "oblast": "ekonomija",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "PrintWeek",
-   "napomena": "Nije pregledan u ovom terminu: dozvola za citanje novih adresa nije bila odobrena (vecina pokusaja odbijena sa PROVENANCE_REQUIRED), pa izvor nije otvaran.",
+   "napomena": "Nije pregledan u vecernjem terminu: posle pregleda glavnih tema preko pretrage i agregatora (Naslovi.net, N1 i Telegraf najnovije) izvor nije posebno otvaran.",
    "oblast": "ekonomija",
    "stanje": "nije_procitan"
   },
   {
+   "izvor": "Lonely Planet",
+   "napomena": "Tekst za februar vec u listi.",
+   "oblast": "putovanja",
+   "stanje": "prazan"
+  },
+  {
    "izvor": "Conde Nast Traveler",
-   "napomena": "Nije pregledan u ovom terminu: dozvola za citanje novih adresa nije bila odobrena (vecina pokusaja odbijena sa PROVENANCE_REQUIRED), pa izvor nije otvaran.",
+   "napomena": "Nije pregledan u vecernjem terminu: posle pregleda glavnih tema preko pretrage i agregatora (Naslovi.net, N1 i Telegraf najnovije) izvor nije posebno otvaran.",
    "oblast": "putovanja",
    "stanje": "nije_procitan"
   },
   {
+   "izvor": "National Geographic Travel",
+   "napomena": "Best of the World 2027 vec u listi.",
+   "oblast": "putovanja",
+   "stanje": "prazan"
+  },
+  {
    "izvor": "BBC Travel",
-   "napomena": "Nije pregledan u ovom terminu: dozvola za citanje novih adresa nije bila odobrena (vecina pokusaja odbijena sa PROVENANCE_REQUIRED), pa izvor nije otvaran.",
+   "napomena": "Nije pregledan u vecernjem terminu: posle pregleda glavnih tema preko pretrage i agregatora (Naslovi.net, N1 i Telegraf najnovije) izvor nije posebno otvaran.",
    "oblast": "putovanja",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "Guardian Travel",
-   "napomena": "Nije pregledan u ovom terminu: dozvola za citanje novih adresa nije bila odobrena (vecina pokusaja odbijena sa PROVENANCE_REQUIRED), pa izvor nije otvaran.",
+   "napomena": "Nije pregledan u vecernjem terminu: posle pregleda glavnih tema preko pretrage i agregatora (Naslovi.net, N1 i Telegraf najnovije) izvor nije posebno otvaran.",
    "oblast": "putovanja",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "Travel + Leisure",
-   "napomena": "Nije pregledan u ovom terminu: dozvola za citanje novih adresa nije bila odobrena (vecina pokusaja odbijena sa PROVENANCE_REQUIRED), pa izvor nije otvaran.",
+   "napomena": "Nije pregledan u vecernjem terminu: posle pregleda glavnih tema preko pretrage i agregatora (Naslovi.net, N1 i Telegraf najnovije) izvor nije posebno otvaran.",
    "oblast": "putovanja",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "Atlas Obscura",
-   "napomena": "Nije pregledan u ovom terminu: dozvola za citanje novih adresa nije bila odobrena (vecina pokusaja odbijena sa PROVENANCE_REQUIRED), pa izvor nije otvaran.",
+   "napomena": "Nije pregledan u vecernjem terminu: posle pregleda glavnih tema preko pretrage i agregatora (Naslovi.net, N1 i Telegraf najnovije) izvor nije posebno otvaran.",
    "oblast": "putovanja",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "The Points Guy",
-   "napomena": "Nije pregledan u ovom terminu: dozvola za citanje novih adresa nije bila odobrena (vecina pokusaja odbijena sa PROVENANCE_REQUIRED), pa izvor nije otvaran.",
+   "napomena": "Nije pregledan u vecernjem terminu: posle pregleda glavnih tema preko pretrage i agregatora (Naslovi.net, N1 i Telegraf najnovije) izvor nije posebno otvaran.",
    "oblast": "putovanja",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "Travel Magazine",
-   "napomena": "Nije pregledan u ovom terminu: dozvola za citanje novih adresa nije bila odobrena (vecina pokusaja odbijena sa PROVENANCE_REQUIRED), pa izvor nije otvaran.",
+   "napomena": "Nije pregledan u vecernjem terminu: posle pregleda glavnih tema preko pretrage i agregatora (Naslovi.net, N1 i Telegraf najnovije) izvor nije posebno otvaran.",
    "oblast": "putovanja",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "B92 Putovanja",
-   "napomena": "Nije pregledan u ovom terminu: dozvola za citanje novih adresa nije bila odobrena (vecina pokusaja odbijena sa PROVENANCE_REQUIRED), pa izvor nije otvaran.",
+   "napomena": "Nije pregledan u vecernjem terminu: posle pregleda glavnih tema preko pretrage i agregatora (Naslovi.net, N1 i Telegraf najnovije) izvor nije posebno otvaran.",
    "oblast": "putovanja",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "EX-YU Aviation News",
-   "napomena": "Nije pregledan u ovom terminu: dozvola za citanje novih adresa nije bila odobrena (vecina pokusaja odbijena sa PROVENANCE_REQUIRED), pa izvor nije otvaran.",
+   "napomena": "Nije pregledan u vecernjem terminu: posle pregleda glavnih tema preko pretrage i agregatora (Naslovi.net, N1 i Telegraf najnovije) izvor nije posebno otvaran.",
    "oblast": "putovanja",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "Tango Six",
-   "napomena": "Nije pregledan u ovom terminu: dozvola za citanje novih adresa nije bila odobrena (vecina pokusaja odbijena sa PROVENANCE_REQUIRED), pa izvor nije otvaran.",
+   "napomena": "Nije pregledan u vecernjem terminu: posle pregleda glavnih tema preko pretrage i agregatora (Naslovi.net, N1 i Telegraf najnovije) izvor nije posebno otvaran.",
    "oblast": "putovanja",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "YUTA",
-   "napomena": "Nije pregledan u ovom terminu: dozvola za citanje novih adresa nije bila odobrena (vecina pokusaja odbijena sa PROVENANCE_REQUIRED), pa izvor nije otvaran.",
+   "napomena": "Nije pregledan u vecernjem terminu: posle pregleda glavnih tema preko pretrage i agregatora (Naslovi.net, N1 i Telegraf najnovije) izvor nije posebno otvaran.",
    "oblast": "putovanja",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "MSP Srbije - putna upozorenja",
-   "napomena": "Nije pregledan u ovom terminu: dozvola za citanje novih adresa nije bila odobrena (vecina pokusaja odbijena sa PROVENANCE_REQUIRED), pa izvor nije otvaran.",
+   "napomena": "Nije pregledan u vecernjem terminu: posle pregleda glavnih tema preko pretrage i agregatora (Naslovi.net, N1 i Telegraf najnovije) izvor nije posebno otvaran.",
    "oblast": "putovanja",
    "stanje": "nije_procitan"
   },
   {
+   "izvor": "Jungle Tribe",
+   "napomena": "Nije pregledan u vecernjem terminu: posle pregleda glavnih tema preko pretrage i agregatora (Naslovi.net, N1 i Telegraf najnovije) izvor nije posebno otvaran.",
+   "oblast": "ponude",
+   "stanje": "nije_procitan"
+  },
+  {
    "izvor": "GlobeTracker",
-   "napomena": "Nije pregledan u ovom terminu: dozvola za citanje novih adresa nije bila odobrena (vecina pokusaja odbijena sa PROVENANCE_REQUIRED), pa izvor nije otvaran.",
+   "napomena": "Nije pregledan u vecernjem terminu: posle pregleda glavnih tema preko pretrage i agregatora (Naslovi.net, N1 i Telegraf najnovije) izvor nije posebno otvaran.",
    "oblast": "ponude",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "Your Way",
-   "napomena": "Nije pregledan u ovom terminu: dozvola za citanje novih adresa nije bila odobrena (vecina pokusaja odbijena sa PROVENANCE_REQUIRED), pa izvor nije otvaran.",
+   "napomena": "Nije pregledan u vecernjem terminu: posle pregleda glavnih tema preko pretrage i agregatora (Naslovi.net, N1 i Telegraf najnovije) izvor nije posebno otvaran.",
    "oblast": "ponude",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "Kontiki",
-   "napomena": "Nije pregledan u ovom terminu: dozvola za citanje novih adresa nije bila odobrena (vecina pokusaja odbijena sa PROVENANCE_REQUIRED), pa izvor nije otvaran.",
+   "napomena": "Nije pregledan u vecernjem terminu: posle pregleda glavnih tema preko pretrage i agregatora (Naslovi.net, N1 i Telegraf najnovije) izvor nije posebno otvaran.",
    "oblast": "ponude",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "Filip Travel",
-   "napomena": "Nije pregledan u ovom terminu: dozvola za citanje novih adresa nije bila odobrena (vecina pokusaja odbijena sa PROVENANCE_REQUIRED), pa izvor nije otvaran.",
+   "napomena": "Nije pregledan u vecernjem terminu: posle pregleda glavnih tema preko pretrage i agregatora (Naslovi.net, N1 i Telegraf najnovije) izvor nije posebno otvaran.",
    "oblast": "ponude",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "Odeon World Travel",
-   "napomena": "Nije pregledan u ovom terminu: dozvola za citanje novih adresa nije bila odobrena (vecina pokusaja odbijena sa PROVENANCE_REQUIRED), pa izvor nije otvaran.",
+   "napomena": "Nije pregledan u vecernjem terminu: posle pregleda glavnih tema preko pretrage i agregatora (Naslovi.net, N1 i Telegraf najnovije) izvor nije posebno otvaran.",
    "oblast": "ponude",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "Fantast",
-   "napomena": "Nije pregledan u ovom terminu: dozvola za citanje novih adresa nije bila odobrena (vecina pokusaja odbijena sa PROVENANCE_REQUIRED), pa izvor nije otvaran.",
+   "napomena": "Nije pregledan u vecernjem terminu: posle pregleda glavnih tema preko pretrage i agregatora (Naslovi.net, N1 i Telegraf najnovije) izvor nije posebno otvaran.",
    "oblast": "ponude",
    "stanje": "nije_procitan"
   },
   {
+   "izvor": "Travelland",
+   "napomena": "Nadjeni tekst Kurira sa ponudama Travellanda je iz januara 2021, nije unet.",
+   "oblast": "ponude",
+   "stanje": "prazan"
+  },
+  {
    "izvor": "Big Blue",
-   "napomena": "Nije pregledan u ovom terminu: dozvola za citanje novih adresa nije bila odobrena (vecina pokusaja odbijena sa PROVENANCE_REQUIRED), pa izvor nije otvaran.",
+   "napomena": "Nije pregledan u vecernjem terminu: posle pregleda glavnih tema preko pretrage i agregatora (Naslovi.net, N1 i Telegraf najnovije) izvor nije posebno otvaran.",
    "oblast": "ponude",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "Argus Tours",
-   "napomena": "Nije pregledan u ovom terminu: dozvola za citanje novih adresa nije bila odobrena (vecina pokusaja odbijena sa PROVENANCE_REQUIRED), pa izvor nije otvaran.",
+   "napomena": "Nije pregledan u vecernjem terminu: posle pregleda glavnih tema preko pretrage i agregatora (Naslovi.net, N1 i Telegraf najnovije) izvor nije posebno otvaran.",
    "oblast": "ponude",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "Ponte Travel",
-   "napomena": "Nije pregledan u ovom terminu: dozvola za citanje novih adresa nije bila odobrena (vecina pokusaja odbijena sa PROVENANCE_REQUIRED), pa izvor nije otvaran.",
+   "napomena": "Nije pregledan u vecernjem terminu: posle pregleda glavnih tema preko pretrage i agregatora (Naslovi.net, N1 i Telegraf najnovije) izvor nije posebno otvaran.",
    "oblast": "ponude",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "Robinson Adventure Team",
-   "napomena": "Nije pregledan u ovom terminu: dozvola za citanje novih adresa nije bila odobrena (vecina pokusaja odbijena sa PROVENANCE_REQUIRED), pa izvor nije otvaran.",
+   "napomena": "Nije pregledan u vecernjem terminu: posle pregleda glavnih tema preko pretrage i agregatora (Naslovi.net, N1 i Telegraf najnovije) izvor nije posebno otvaran.",
    "oblast": "ponude",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "1A Travel",
-   "napomena": "Nije pregledan u ovom terminu: dozvola za citanje novih adresa nije bila odobrena (vecina pokusaja odbijena sa PROVENANCE_REQUIRED), pa izvor nije otvaran.",
+   "napomena": "Nije pregledan u vecernjem terminu: posle pregleda glavnih tema preko pretrage i agregatora (Naslovi.net, N1 i Telegraf najnovije) izvor nije posebno otvaran.",
    "oblast": "ponude",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "Viva Travel",
-   "napomena": "Nije pregledan u ovom terminu: dozvola za citanje novih adresa nije bila odobrena (vecina pokusaja odbijena sa PROVENANCE_REQUIRED), pa izvor nije otvaran.",
+   "napomena": "Nije pregledan u vecernjem terminu: posle pregleda glavnih tema preko pretrage i agregatora (Naslovi.net, N1 i Telegraf najnovije) izvor nije posebno otvaran.",
    "oblast": "ponude",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "Dreamland",
-   "napomena": "Nije pregledan u ovom terminu: dozvola za citanje novih adresa nije bila odobrena (vecina pokusaja odbijena sa PROVENANCE_REQUIRED), pa izvor nije otvaran.",
+   "napomena": "Nije pregledan u vecernjem terminu: posle pregleda glavnih tema preko pretrage i agregatora (Naslovi.net, N1 i Telegraf najnovije) izvor nije posebno otvaran.",
    "oblast": "ponude",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "Manga Trip",
-   "napomena": "Nije pregledan u ovom terminu: dozvola za citanje novih adresa nije bila odobrena (vecina pokusaja odbijena sa PROVENANCE_REQUIRED), pa izvor nije otvaran.",
+   "napomena": "Nije pregledan u vecernjem terminu: posle pregleda glavnih tema preko pretrage i agregatora (Naslovi.net, N1 i Telegraf najnovije) izvor nije posebno otvaran.",
    "oblast": "ponude",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "Air Serbia",
-   "napomena": "Nije pregledan u ovom terminu: dozvola za citanje novih adresa nije bila odobrena (vecina pokusaja odbijena sa PROVENANCE_REQUIRED), pa izvor nije otvaran.",
+   "napomena": "Nije pregledan u vecernjem terminu: posle pregleda glavnih tema preko pretrage i agregatora (Naslovi.net, N1 i Telegraf najnovije) izvor nije posebno otvaran.",
    "oblast": "ponude",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "Turkish Airlines",
-   "napomena": "Nije pregledan u ovom terminu: dozvola za citanje novih adresa nije bila odobrena (vecina pokusaja odbijena sa PROVENANCE_REQUIRED), pa izvor nije otvaran.",
+   "napomena": "Nije pregledan u vecernjem terminu: posle pregleda glavnih tema preko pretrage i agregatora (Naslovi.net, N1 i Telegraf najnovije) izvor nije posebno otvaran.",
    "oblast": "ponude",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "Qatar Airways",
-   "napomena": "Nije pregledan u ovom terminu: dozvola za citanje novih adresa nije bila odobrena (vecina pokusaja odbijena sa PROVENANCE_REQUIRED), pa izvor nije otvaran.",
+   "napomena": "Nije pregledan u vecernjem terminu: posle pregleda glavnih tema preko pretrage i agregatora (Naslovi.net, N1 i Telegraf najnovije) izvor nije posebno otvaran.",
    "oblast": "ponude",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "Emirates",
-   "napomena": "Nije pregledan u ovom terminu: dozvola za citanje novih adresa nije bila odobrena (vecina pokusaja odbijena sa PROVENANCE_REQUIRED), pa izvor nije otvaran.",
+   "napomena": "Nije pregledan u vecernjem terminu: posle pregleda glavnih tema preko pretrage i agregatora (Naslovi.net, N1 i Telegraf najnovije) izvor nije posebno otvaran.",
    "oblast": "ponude",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "flydubai",
-   "napomena": "Nije pregledan u ovom terminu: dozvola za citanje novih adresa nije bila odobrena (vecina pokusaja odbijena sa PROVENANCE_REQUIRED), pa izvor nije otvaran.",
+   "napomena": "Nije pregledan u vecernjem terminu: posle pregleda glavnih tema preko pretrage i agregatora (Naslovi.net, N1 i Telegraf najnovije) izvor nije posebno otvaran.",
    "oblast": "ponude",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "Etihad",
-   "napomena": "Nije pregledan u ovom terminu: dozvola za citanje novih adresa nije bila odobrena (vecina pokusaja odbijena sa PROVENANCE_REQUIRED), pa izvor nije otvaran.",
+   "napomena": "Nije pregledan u vecernjem terminu: posle pregleda glavnih tema preko pretrage i agregatora (Naslovi.net, N1 i Telegraf najnovije) izvor nije posebno otvaran.",
    "oblast": "ponude",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "Wizz Air",
-   "napomena": "Nije pregledan u ovom terminu: dozvola za citanje novih adresa nije bila odobrena (vecina pokusaja odbijena sa PROVENANCE_REQUIRED), pa izvor nije otvaran.",
+   "napomena": "Nije pregledan u vecernjem terminu: posle pregleda glavnih tema preko pretrage i agregatora (Naslovi.net, N1 i Telegraf najnovije) izvor nije posebno otvaran.",
    "oblast": "ponude",
    "stanje": "nije_procitan"
   },
   {
+   "izvor": "Harvard Business Review",
+   "napomena": "Spisak novih tekstova preko TagTeam feeda odbijen (preusmerenje 302 na drugi domen).",
+   "oblast": "razvoj",
+   "stanje": "nije_procitan"
+  },
+  {
    "izvor": "McKinsey Insights",
-   "napomena": "Nije pregledan u ovom terminu: dozvola za citanje novih adresa nije bila odobrena (vecina pokusaja odbijena sa PROVENANCE_REQUIRED), pa izvor nije otvaran.",
+   "napomena": "Nije pregledan u vecernjem terminu: posle pregleda glavnih tema preko pretrage i agregatora (Naslovi.net, N1 i Telegraf najnovije) izvor nije posebno otvaran.",
    "oblast": "razvoj",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "MIT Sloan Management Review",
-   "napomena": "Nije pregledan u ovom terminu: dozvola za citanje novih adresa nije bila odobrena (vecina pokusaja odbijena sa PROVENANCE_REQUIRED), pa izvor nije otvaran.",
+   "napomena": "Nije pregledan u vecernjem terminu: posle pregleda glavnih tema preko pretrage i agregatora (Naslovi.net, N1 i Telegraf najnovije) izvor nije posebno otvaran.",
    "oblast": "razvoj",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "Knowledge at Wharton",
-   "napomena": "Nije pregledan u ovom terminu: dozvola za citanje novih adresa nije bila odobrena (vecina pokusaja odbijena sa PROVENANCE_REQUIRED), pa izvor nije otvaran.",
+   "napomena": "Nije pregledan u vecernjem terminu: posle pregleda glavnih tema preko pretrage i agregatora (Naslovi.net, N1 i Telegraf najnovije) izvor nije posebno otvaran.",
    "oblast": "razvoj",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "Stanford GSB Insights",
-   "napomena": "Nije pregledan u ovom terminu: dozvola za citanje novih adresa nije bila odobrena (vecina pokusaja odbijena sa PROVENANCE_REQUIRED), pa izvor nije otvaran.",
+   "napomena": "Nije pregledan u vecernjem terminu: posle pregleda glavnih tema preko pretrage i agregatora (Naslovi.net, N1 i Telegraf najnovije) izvor nije posebno otvaran.",
    "oblast": "razvoj",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "Behavioral Scientist",
-   "napomena": "Nije pregledan u ovom terminu: dozvola za citanje novih adresa nije bila odobrena (vecina pokusaja odbijena sa PROVENANCE_REQUIRED), pa izvor nije otvaran.",
+   "napomena": "Nije pregledan u vecernjem terminu: posle pregleda glavnih tema preko pretrage i agregatora (Naslovi.net, N1 i Telegraf najnovije) izvor nije posebno otvaran.",
    "oblast": "razvoj",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "Greater Good",
-   "napomena": "Nije pregledan u ovom terminu: dozvola za citanje novih adresa nije bila odobrena (vecina pokusaja odbijena sa PROVENANCE_REQUIRED), pa izvor nije otvaran.",
+   "napomena": "Nije pregledan u vecernjem terminu: posle pregleda glavnih tema preko pretrage i agregatora (Naslovi.net, N1 i Telegraf najnovije) izvor nije posebno otvaran.",
    "oblast": "razvoj",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "Farnam Street",
-   "napomena": "Nije pregledan u ovom terminu: dozvola za citanje novih adresa nije bila odobrena (vecina pokusaja odbijena sa PROVENANCE_REQUIRED), pa izvor nije otvaran.",
+   "napomena": "Nije pregledan u vecernjem terminu: posle pregleda glavnih tema preko pretrage i agregatora (Naslovi.net, N1 i Telegraf najnovije) izvor nije posebno otvaran.",
    "oblast": "razvoj",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "James Clear",
-   "napomena": "Nije pregledan u ovom terminu: dozvola za citanje novih adresa nije bila odobrena (vecina pokusaja odbijena sa PROVENANCE_REQUIRED), pa izvor nije otvaran.",
+   "napomena": "Nije pregledan u vecernjem terminu: posle pregleda glavnih tema preko pretrage i agregatora (Naslovi.net, N1 i Telegraf najnovije) izvor nije posebno otvaran.",
    "oblast": "razvoj",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "Cal Newport",
-   "napomena": "Nije pregledan u ovom terminu: dozvola za citanje novih adresa nije bila odobrena (vecina pokusaja odbijena sa PROVENANCE_REQUIRED), pa izvor nije otvaran.",
+   "napomena": "Nije pregledan u vecernjem terminu: posle pregleda glavnih tema preko pretrage i agregatora (Naslovi.net, N1 i Telegraf najnovije) izvor nije posebno otvaran.",
    "oblast": "razvoj",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "Big Think",
-   "napomena": "Nije pregledan u ovom terminu: dozvola za citanje novih adresa nije bila odobrena (vecina pokusaja odbijena sa PROVENANCE_REQUIRED), pa izvor nije otvaran.",
+   "napomena": "Nije pregledan u vecernjem terminu: posle pregleda glavnih tema preko pretrage i agregatora (Naslovi.net, N1 i Telegraf najnovije) izvor nije posebno otvaran.",
    "oblast": "razvoj",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "Psyche",
-   "napomena": "Nije pregledan u ovom terminu: dozvola za citanje novih adresa nije bila odobrena (vecina pokusaja odbijena sa PROVENANCE_REQUIRED), pa izvor nije otvaran.",
+   "napomena": "Nije pregledan u vecernjem terminu: posle pregleda glavnih tema preko pretrage i agregatora (Naslovi.net, N1 i Telegraf najnovije) izvor nije posebno otvaran.",
    "oblast": "razvoj",
    "stanje": "nije_procitan"
   },
   {
+   "izvor": "Harvard Program on Negotiation",
+   "napomena": "Nije pregledan u vecernjem terminu: posle pregleda glavnih tema preko pretrage i agregatora (Naslovi.net, N1 i Telegraf najnovije) izvor nije posebno otvaran.",
+   "oblast": "komunikacija",
+   "stanje": "nije_procitan"
+  },
+  {
+   "izvor": "Black Swan Group",
+   "napomena": "Nije pregledan u vecernjem terminu: posle pregleda glavnih tema preko pretrage i agregatora (Naslovi.net, N1 i Telegraf najnovije) izvor nije posebno otvaran.",
+   "oblast": "komunikacija",
+   "stanje": "nije_procitan"
+  },
+  {
+   "izvor": "Kellogg Insight",
+   "napomena": "Nije pregledan u vecernjem terminu: posle pregleda glavnih tema preko pretrage i agregatora (Naslovi.net, N1 i Telegraf najnovije) izvor nije posebno otvaran.",
+   "oblast": "komunikacija",
+   "stanje": "nije_procitan"
+  },
+  {
    "izvor": "Think Fast Talk Smart (Stanford)",
-   "napomena": "Nije pregledan u ovom terminu: dozvola za citanje novih adresa nije bila odobrena (vecina pokusaja odbijena sa PROVENANCE_REQUIRED), pa izvor nije otvaran.",
+   "napomena": "Nije pregledan u vecernjem terminu: posle pregleda glavnih tema preko pretrage i agregatora (Naslovi.net, N1 i Telegraf najnovije) izvor nije posebno otvaran.",
    "oblast": "komunikacija",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "Center for Creative Leadership",
-   "napomena": "Nije pregledan u ovom terminu: dozvola za citanje novih adresa nije bila odobrena (vecina pokusaja odbijena sa PROVENANCE_REQUIRED), pa izvor nije otvaran.",
+   "napomena": "Nije pregledan u vecernjem terminu: posle pregleda glavnih tema preko pretrage i agregatora (Naslovi.net, N1 i Telegraf najnovije) izvor nije posebno otvaran.",
    "oblast": "komunikacija",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "Gallup Workplace",
-   "napomena": "Nije pregledan u ovom terminu: dozvola za citanje novih adresa nije bila odobrena (vecina pokusaja odbijena sa PROVENANCE_REQUIRED), pa izvor nije otvaran.",
+   "napomena": "Nije pregledan u vecernjem terminu: posle pregleda glavnih tema preko pretrage i agregatora (Naslovi.net, N1 i Telegraf najnovije) izvor nije posebno otvaran.",
    "oblast": "komunikacija",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "First Round Review",
-   "napomena": "Nije pregledan u ovom terminu: dozvola za citanje novih adresa nije bila odobrena (vecina pokusaja odbijena sa PROVENANCE_REQUIRED), pa izvor nije otvaran.",
+   "napomena": "Nije pregledan u vecernjem terminu: posle pregleda glavnih tema preko pretrage i agregatora (Naslovi.net, N1 i Telegraf najnovije) izvor nije posebno otvaran.",
    "oblast": "komunikacija",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "Radical Candor",
-   "napomena": "Nije pregledan u ovom terminu: dozvola za citanje novih adresa nije bila odobrena (vecina pokusaja odbijena sa PROVENANCE_REQUIRED), pa izvor nije otvaran.",
+   "napomena": "Nije pregledan u vecernjem terminu: posle pregleda glavnih tema preko pretrage i agregatora (Naslovi.net, N1 i Telegraf najnovije) izvor nije posebno otvaran.",
    "oblast": "komunikacija",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "Admired Leadership",
-   "napomena": "Nije pregledan u ovom terminu: dozvola za citanje novih adresa nije bila odobrena (vecina pokusaja odbijena sa PROVENANCE_REQUIRED), pa izvor nije otvaran.",
+   "napomena": "Nije pregledan u vecernjem terminu: posle pregleda glavnih tema preko pretrage i agregatora (Naslovi.net, N1 i Telegraf najnovije) izvor nije posebno otvaran.",
    "oblast": "komunikacija",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "Duarte",
-   "napomena": "Nije pregledan u ovom terminu: dozvola za citanje novih adresa nije bila odobrena (vecina pokusaja odbijena sa PROVENANCE_REQUIRED), pa izvor nije otvaran.",
+   "napomena": "Nije pregledan u vecernjem terminu: posle pregleda glavnih tema preko pretrage i agregatora (Naslovi.net, N1 i Telegraf najnovije) izvor nije posebno otvaran.",
    "oblast": "komunikacija",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "Six Minutes",
-   "napomena": "Nije pregledan u ovom terminu: dozvola za citanje novih adresa nije bila odobrena (vecina pokusaja odbijena sa PROVENANCE_REQUIRED), pa izvor nije otvaran.",
+   "napomena": "Nije pregledan u vecernjem terminu: posle pregleda glavnih tema preko pretrage i agregatora (Naslovi.net, N1 i Telegraf najnovije) izvor nije posebno otvaran.",
    "oblast": "komunikacija",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "Toastmasters Magazine",
-   "napomena": "Nije pregledan u ovom terminu: dozvola za citanje novih adresa nije bila odobrena (vecina pokusaja odbijena sa PROVENANCE_REQUIRED), pa izvor nije otvaran.",
+   "napomena": "Nije pregledan u vecernjem terminu: posle pregleda glavnih tema preko pretrage i agregatora (Naslovi.net, N1 i Telegraf najnovije) izvor nije posebno otvaran.",
    "oblast": "komunikacija",
    "stanje": "nije_procitan"
+  },
+  {
+   "izvor": "The Hill (van registra)",
+   "napomena": "Live blog o sednici SB.",
+   "oblast": "svet",
+   "stanje": "procitan"
+  },
+  {
+   "izvor": "UNN (van registra)",
+   "napomena": "Najava sednice SB.",
+   "oblast": "svet",
+   "stanje": "procitan"
+  },
+  {
+   "izvor": "CBC (van registra)",
+   "napomena": "Live blog o Kubi odbijen: client_error.",
+   "oblast": "svet",
+   "stanje": "nije_procitan"
+  },
+  {
+   "izvor": "Washington Times (van registra)",
+   "napomena": "Tekst o razmeni 700 zarobljenika (29.12) odbijen: client_error; vest nije uneta.",
+   "oblast": "svet",
+   "stanje": "nije_procitan"
+  },
+  {
+   "izvor": "CNBC (van registra)",
+   "napomena": "Tekst o Ormuzu i nafti odbijen: client_error.",
+   "oblast": "svet",
+   "stanje": "nije_procitan"
+  },
+  {
+   "izvor": "Sabq i Gulf News (van registra)",
+   "napomena": "Iran, Ormuz, tankeri.",
+   "oblast": "geopolitika",
+   "stanje": "procitan"
+  },
+  {
+   "izvor": "Srbija Danas i Mondo (van registra)",
+   "napomena": "Vucic najava; Savet NBS.",
+   "oblast": "srbija",
+   "stanje": "procitan"
+  },
+  {
+   "izvor": "Serbian Times (van registra)",
+   "napomena": "Savet NBS (preuzeto od Bete).",
+   "oblast": "srbija",
+   "stanje": "procitan"
+  },
+  {
+   "izvor": "Nedeljnik (van registra)",
+   "napomena": "Privremeno finansiranje.",
+   "oblast": "ekonomija",
+   "stanje": "procitan"
+  },
+  {
+   "izvor": "Dan u Beogradu, Mondo, zlato.ai (van registra)",
+   "napomena": "Srednji kurs za 29.12; zlato.ai prikazuje kurs koji se ne poklapa sa NBS (verovatno lista od 28.12), nije koriscen.",
+   "oblast": "ekonomija",
+   "stanje": "procitan"
+  },
+  {
+   "izvor": "Jetpac (van registra)",
+   "napomena": "Pregled za januar 2027 procitan, ali je vec u listi.",
+   "oblast": "putovanja",
+   "stanje": "prazan"
+  },
+  {
+   "izvor": "Odynovo (van registra)",
+   "napomena": "Strana za februar 2027 azurirana 26.02.2026 i navodi datume iz 2026, nije uneta.",
+   "oblast": "putovanja",
+   "stanje": "prazan"
   }
  ],
  "rezime": "",
  "tumacenja": [],
- "ukupno": 1090
+ "ukupno": 1065
 }
