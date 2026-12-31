@@ -1,5 +1,5 @@
 {
- "izracunato": "2026-12-31T08:30:00+01:00",
+ "izracunato": "2026-12-31T18:00:00+01:00",
  "prag_izvora": 30,
  "izvori_merenje": {
   "021.rs": {
@@ -858,18 +858,18 @@
   "AP (preko ClickOnDetroit)": {
    "citira": {
     "svet:EU_institucije": 1,
-    "svet:Rusija": 1,
-    "svet:Ukrajina": 2,
-    "svet:zapadne_vlade": 2
+    "svet:Rusija": 2,
+    "svet:Ukrajina": 3,
+    "svet:zapadne_vlade": 3
    },
    "komentar": 0,
-   "n": 2,
+   "n": 3,
    "naslov_jaci": 0,
    "oblasti": {
-    "svet": 2
+    "svet": 3
    },
    "osnov": {
-    "imenovan": 2
+    "imenovan": 3
    }
   },
   "AP (preko ClickOrlando)": {
@@ -1201,28 +1201,28 @@
     "svet:Iran": 32,
     "svet:Izrael": 20,
     "svet:Kina": 6,
-    "svet:Rusija": 13,
-    "svet:Ukrajina": 13,
+    "svet:Rusija": 14,
+    "svet:Ukrajina": 14,
     "svet:anonimni": 11,
-    "svet:medjunarodne_org": 13,
+    "svet:medjunarodne_org": 14,
     "svet:niko": 12,
     "svet:strucnjaci": 30,
     "svet:zalivske_drzave": 16,
     "svet:zapadne_vlade": 42
    },
    "komentar": 39,
-   "n": 122,
+   "n": 123,
    "naslov_jaci": 3,
    "oblasti": {
     "geopolitika": 21,
     "srbija": 1,
-    "svet": 100
+    "svet": 101
    },
    "osnov": {
     "anoniman": 4,
     "bez_izvora": 3,
     "dokument": 5,
-    "imenovan": 91
+    "imenovan": 92
    },
    "ton_SL": {
     "ne_odnosi_se": 1
@@ -4782,7 +4782,7 @@
   "Kurir": {
    "citira": {
     "srbija:EU_strani": 7,
-    "srbija:SL": 32,
+    "srbija:SL": 33,
     "srbija:SNS": 24,
     "srbija:institucije": 24,
     "srbija:niko": 6,
@@ -4790,28 +4790,28 @@
     "srbija:strucnjaci": 13
    },
    "komentar": 6,
-   "n": 78,
+   "n": 79,
    "naslov_jaci": 26,
    "obe_strane": 7,
    "oblasti": {
-    "srbija": 78
+    "srbija": 79
    },
    "osnov": {
     "anoniman": 11,
     "bez_izvora": 1,
     "dokument": 7,
-    "imenovan": 44
+    "imenovan": 45
    },
    "ton_SL": {
     "kritican": 6,
     "naklonjen": 3,
     "ne_odnosi_se": 25,
-    "neutralan": 29
+    "neutralan": 30
    },
    "ton_SNS": {
     "kritican": 1,
     "naklonjen": 6,
-    "ne_odnosi_se": 40,
+    "ne_odnosi_se": 41,
     "neutralan": 16
    }
   },
@@ -5297,16 +5297,18 @@
   },
   "Meduza (van registra)": {
    "citira": {
-    "svet:Ukrajina": 1
+    "svet:Rusija": 1,
+    "svet:Ukrajina": 2,
+    "svet:zapadne_vlade": 1
    },
    "komentar": 0,
-   "n": 1,
-   "naslov_jaci": 0,
+   "n": 2,
+   "naslov_jaci": 1,
    "oblasti": {
-    "svet": 1
+    "svet": 2
    },
    "osnov": {
-    "imenovan": 1
+    "imenovan": 2
    }
   },
   "Mezha": {
@@ -31035,12 +31037,12 @@
    },
    "AP (preko ClickOnDetroit)": {
     "komentar": 0,
-    "n": 2,
+    "n": 3,
     "n_srbija": 0,
     "naslov_jaci": 0,
     "obe_strane": 0,
     "osnov": {
-     "imenovan": 2
+     "imenovan": 3
     },
     "ton_SL": {},
     "ton_SNS": {}
@@ -31273,7 +31275,7 @@
    },
    "Al Jazeera English": {
     "komentar": 39,
-    "n": 122,
+    "n": 123,
     "n_srbija": 1,
     "naslov_jaci": 3,
     "obe_strane": 0,
@@ -31281,7 +31283,7 @@
      "anoniman": 4,
      "bez_izvora": 3,
      "dokument": 5,
-     "imenovan": 91
+     "imenovan": 92
     },
     "ton_SL": {
      "ne_odnosi_se": 1
@@ -33946,26 +33948,26 @@
    },
    "Kurir": {
     "komentar": 6,
-    "n": 78,
-    "n_srbija": 78,
+    "n": 79,
+    "n_srbija": 79,
     "naslov_jaci": 26,
     "obe_strane": 7,
     "osnov": {
      "anoniman": 11,
      "bez_izvora": 1,
      "dokument": 7,
-     "imenovan": 44
+     "imenovan": 45
     },
     "ton_SL": {
      "kritican": 6,
      "naklonjen": 3,
      "ne_odnosi_se": 25,
-     "neutralan": 29
+     "neutralan": 30
     },
     "ton_SNS": {
      "kritican": 1,
      "naklonjen": 6,
-     "ne_odnosi_se": 40,
+     "ne_odnosi_se": 41,
      "neutralan": 16
     }
    },
@@ -34320,12 +34322,12 @@
    },
    "Meduza (van registra)": {
     "komentar": 0,
-    "n": 1,
+    "n": 2,
     "n_srbija": 0,
-    "naslov_jaci": 0,
+    "naslov_jaci": 1,
     "obe_strane": 0,
     "osnov": {
-     "imenovan": 1
+     "imenovan": 2
     },
     "ton_SL": {},
     "ton_SNS": {}
