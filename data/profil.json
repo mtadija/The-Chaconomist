@@ -1,34 +1,34 @@
 {
- "izracunato": "2027-01-01T08:35:00+01:00",
+ "izracunato": "2027-01-01T18:10:00+01:00",
  "prag_izvora": 30,
  "izvori_merenje": {
   "021.rs": {
    "citira": {
     "srbija:EU_strani": 4,
-    "srbija:SL": 7,
+    "srbija:SL": 8,
     "srbija:SNS": 7,
     "srbija:institucije": 9,
     "srbija:ostale_stranke": 8,
     "srbija:strucnjaci": 1
    },
    "komentar": 0,
-   "n": 26,
+   "n": 27,
    "naslov_jaci": 2,
    "obe_strane": 2,
    "oblasti": {
-    "srbija": 26
+    "srbija": 27
    },
    "osnov": {
     "anoniman": 2,
-    "dokument": 2,
+    "dokument": 3,
     "imenovan": 18
    },
    "ton_SL": {
     "ne_odnosi_se": 14,
-    "neutralan": 8
+    "neutralan": 9
    },
    "ton_SNS": {
-    "kritican": 1,
+    "kritican": 2,
     "naklonjen": 1,
     "ne_odnosi_se": 14,
     "neutralan": 6
@@ -88,23 +88,24 @@
   "021.rs (FoNet)": {
    "citira": {
     "srbija:SL": 1,
-    "srbija:institucije": 1
+    "srbija:institucije": 2
    },
    "komentar": 0,
-   "n": 2,
+   "n": 3,
    "naslov_jaci": 0,
    "oblasti": {
-    "srbija": 2
+    "srbija": 3
    },
    "osnov": {
     "anoniman": 1,
-    "imenovan": 1
+    "imenovan": 2
    },
    "ton_SL": {
+    "ne_odnosi_se": 1,
     "neutralan": 2
    },
    "ton_SNS": {
-    "ne_odnosi_se": 1,
+    "ne_odnosi_se": 2,
     "neutralan": 1
    }
   },
@@ -1761,6 +1762,22 @@
     "imenovan": 1
    }
   },
+  "Anadolu Agency (van registra)": {
+   "citira": {
+    "svet:Rusija": 1,
+    "svet:Ukrajina": 1,
+    "svet:zapadne_vlade": 1
+   },
+   "komentar": 0,
+   "n": 1,
+   "naslov_jaci": 0,
+   "oblasti": {
+    "svet": 1
+   },
+   "osnov": {
+    "imenovan": 1
+   }
+  },
   "Arab News": {
    "citira": {
     "svet:Izrael": 1,
@@ -1848,7 +1865,7 @@
     "srbija:EU_strani": 5,
     "srbija:SL": 13,
     "srbija:SNS": 6,
-    "srbija:institucije": 18,
+    "srbija:institucije": 19,
     "srbija:niko": 1,
     "srbija:ostale_stranke": 3,
     "srbija:strucnjaci": 3,
@@ -1857,27 +1874,27 @@
     "svet:zapadne_vlade": 1
    },
    "komentar": 0,
-   "n": 41,
-   "naslov_jaci": 7,
+   "n": 42,
+   "naslov_jaci": 8,
    "obe_strane": 1,
    "oblasti": {
-    "srbija": 39,
+    "srbija": 40,
     "svet": 2
    },
    "osnov": {
     "anoniman": 4,
     "dokument": 6,
-    "imenovan": 20
+    "imenovan": 21
    },
    "ton_SL": {
     "kritican": 2,
-    "ne_odnosi_se": 14,
+    "ne_odnosi_se": 15,
     "neutralan": 14
    },
    "ton_SNS": {
     "kritican": 1,
     "naklonjen": 1,
-    "ne_odnosi_se": 24,
+    "ne_odnosi_se": 25,
     "neutralan": 4
    }
   },
@@ -4800,7 +4817,7 @@
   "Kurir": {
    "citira": {
     "srbija:EU_strani": 7,
-    "srbija:SL": 34,
+    "srbija:SL": 35,
     "srbija:SNS": 25,
     "srbija:institucije": 24,
     "srbija:niko": 6,
@@ -4808,28 +4825,28 @@
     "srbija:strucnjaci": 13
    },
    "komentar": 6,
-   "n": 81,
-   "naslov_jaci": 26,
+   "n": 82,
+   "naslov_jaci": 27,
    "obe_strane": 7,
    "oblasti": {
-    "srbija": 81
+    "srbija": 82
    },
    "osnov": {
     "anoniman": 11,
     "bez_izvora": 1,
-    "dokument": 7,
+    "dokument": 8,
     "imenovan": 47
    },
    "ton_SL": {
     "kritican": 6,
     "naklonjen": 3,
     "ne_odnosi_se": 26,
-    "neutralan": 31
+    "neutralan": 32
    },
    "ton_SNS": {
     "kritican": 1,
     "naklonjen": 7,
-    "ne_odnosi_se": 42,
+    "ne_odnosi_se": 43,
     "neutralan": 16
    }
   },
@@ -5172,16 +5189,16 @@
   },
   "LIGA.net (van registra)": {
    "citira": {
-    "svet:Ukrajina": 1
+    "svet:Ukrajina": 2
    },
    "komentar": 0,
-   "n": 1,
+   "n": 2,
    "naslov_jaci": 0,
    "oblasti": {
-    "svet": 1
+    "svet": 2
    },
    "osnov": {
-    "imenovan": 1
+    "imenovan": 2
    }
   },
   "Malay Mail (AFP)": {
@@ -5628,28 +5645,28 @@
     "srbija:EU_strani": 1,
     "srbija:SL": 3,
     "srbija:SNS": 2,
-    "srbija:institucije": 4,
+    "srbija:institucije": 5,
     "srbija:niko": 2,
     "srbija:ostale_stranke": 2,
     "srbija:strucnjaci": 1
    },
    "komentar": 0,
-   "n": 13,
+   "n": 14,
    "naslov_jaci": 0,
    "oblasti": {
-    "srbija": 13
+    "srbija": 14
    },
    "osnov": {
     "dokument": 1,
-    "imenovan": 11
+    "imenovan": 12
    },
    "ton_SL": {
-    "ne_odnosi_se": 6,
+    "ne_odnosi_se": 7,
     "neutralan": 6
    },
    "ton_SNS": {
     "kritican": 1,
-    "ne_odnosi_se": 9,
+    "ne_odnosi_se": 10,
     "neutralan": 2
    }
   },
@@ -9003,16 +9020,17 @@
   "UNN (van registra)": {
    "citira": {
     "svet:Rusija": 1,
+    "svet:Ukrajina": 1,
     "svet:medjunarodne_org": 1
    },
    "komentar": 0,
-   "n": 1,
+   "n": 2,
    "naslov_jaci": 1,
    "oblasti": {
-    "svet": 1
+    "svet": 2
    },
    "osnov": {
-    "imenovan": 1
+    "imenovan": 2
    }
   },
   "USA Today (preko Yahoo News)": {
@@ -30447,21 +30465,21 @@
   "2026-W53": {
    "021.rs": {
     "komentar": 0,
-    "n": 26,
-    "n_srbija": 26,
+    "n": 27,
+    "n_srbija": 27,
     "naslov_jaci": 2,
     "obe_strane": 2,
     "osnov": {
      "anoniman": 2,
-     "dokument": 2,
+     "dokument": 3,
      "imenovan": 18
     },
     "ton_SL": {
      "ne_odnosi_se": 14,
-     "neutralan": 8
+     "neutralan": 9
     },
     "ton_SNS": {
-     "kritican": 1,
+     "kritican": 2,
      "naklonjen": 1,
      "ne_odnosi_se": 14,
      "neutralan": 6
@@ -30507,19 +30525,20 @@
    },
    "021.rs (FoNet)": {
     "komentar": 0,
-    "n": 2,
-    "n_srbija": 2,
+    "n": 3,
+    "n_srbija": 3,
     "naslov_jaci": 0,
     "obe_strane": 0,
     "osnov": {
      "anoniman": 1,
-     "imenovan": 1
+     "imenovan": 2
     },
     "ton_SL": {
+     "ne_odnosi_se": 1,
      "neutralan": 2
     },
     "ton_SNS": {
-     "ne_odnosi_se": 1,
+     "ne_odnosi_se": 2,
      "neutralan": 1
     }
    },
@@ -31736,6 +31755,18 @@
     "ton_SL": {},
     "ton_SNS": {}
    },
+   "Anadolu Agency (van registra)": {
+    "komentar": 0,
+    "n": 1,
+    "n_srbija": 0,
+    "naslov_jaci": 0,
+    "obe_strane": 0,
+    "osnov": {
+     "imenovan": 1
+    },
+    "ton_SL": {},
+    "ton_SNS": {}
+   },
    "Arab News": {
     "komentar": 0,
     "n": 3,
@@ -31800,24 +31831,24 @@
    },
    "B92": {
     "komentar": 0,
-    "n": 41,
-    "n_srbija": 39,
-    "naslov_jaci": 7,
+    "n": 42,
+    "n_srbija": 40,
+    "naslov_jaci": 8,
     "obe_strane": 1,
     "osnov": {
      "anoniman": 4,
      "dokument": 6,
-     "imenovan": 20
+     "imenovan": 21
     },
     "ton_SL": {
      "kritican": 2,
-     "ne_odnosi_se": 14,
+     "ne_odnosi_se": 15,
      "neutralan": 14
     },
     "ton_SNS": {
      "kritican": 1,
      "naklonjen": 1,
-     "ne_odnosi_se": 24,
+     "ne_odnosi_se": 25,
      "neutralan": 4
     }
    },
@@ -34017,26 +34048,26 @@
    },
    "Kurir": {
     "komentar": 6,
-    "n": 81,
-    "n_srbija": 81,
-    "naslov_jaci": 26,
+    "n": 82,
+    "n_srbija": 82,
+    "naslov_jaci": 27,
     "obe_strane": 7,
     "osnov": {
      "anoniman": 11,
      "bez_izvora": 1,
-     "dokument": 7,
+     "dokument": 8,
      "imenovan": 47
     },
     "ton_SL": {
      "kritican": 6,
      "naklonjen": 3,
      "ne_odnosi_se": 26,
-     "neutralan": 31
+     "neutralan": 32
     },
     "ton_SNS": {
      "kritican": 1,
      "naklonjen": 7,
-     "ne_odnosi_se": 42,
+     "ne_odnosi_se": 43,
      "neutralan": 16
     }
    },
@@ -34284,12 +34315,12 @@
    },
    "LIGA.net (van registra)": {
     "komentar": 0,
-    "n": 1,
+    "n": 2,
     "n_srbija": 0,
     "naslov_jaci": 0,
     "obe_strane": 0,
     "osnov": {
-     "imenovan": 1
+     "imenovan": 2
     },
     "ton_SL": {},
     "ton_SNS": {}
@@ -34624,21 +34655,21 @@
    },
    "N1 (FoNet)": {
     "komentar": 0,
-    "n": 13,
-    "n_srbija": 13,
+    "n": 14,
+    "n_srbija": 14,
     "naslov_jaci": 0,
     "obe_strane": 0,
     "osnov": {
      "dokument": 1,
-     "imenovan": 11
+     "imenovan": 12
     },
     "ton_SL": {
-     "ne_odnosi_se": 6,
+     "ne_odnosi_se": 7,
      "neutralan": 6
     },
     "ton_SNS": {
      "kritican": 1,
-     "ne_odnosi_se": 9,
+     "ne_odnosi_se": 10,
      "neutralan": 2
     }
    },
@@ -37196,12 +37227,12 @@
    },
    "UNN (van registra)": {
     "komentar": 0,
-    "n": 1,
+    "n": 2,
     "n_srbija": 0,
     "naslov_jaci": 1,
     "obe_strane": 0,
     "osnov": {
-     "imenovan": 1
+     "imenovan": 2
     },
     "ton_SL": {},
     "ton_SNS": {}
