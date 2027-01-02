@@ -19,25 +19,25 @@
   ]
  },
  "nove_po_oblasti": {
-  "ekonomija": 0,
-  "geopolitika": 0,
+  "ekonomija": 2,
+  "geopolitika": 2,
   "komunikacija": 0,
-  "ponude": 0,
+  "ponude": 2,
   "putovanja": 0,
   "razvoj": 1,
-  "srbija": 1,
-  "svet": 0
+  "srbija": 2,
+  "svet": 1
  },
- "osvezeno": "2027-01-01T18:10:00+01:00",
+ "osvezeno": "2027-01-02T08:30:00+01:00",
  "po_oblasti": {
-  "ekonomija": 174,
-  "geopolitika": 105,
+  "ekonomija": 176,
+  "geopolitika": 107,
   "komunikacija": 97,
   "ponude": 61,
   "putovanja": 70,
-  "razvoj": 101,
-  "srbija": 165,
-  "svet": 186
+  "razvoj": 102,
+  "srbija": 167,
+  "svet": 187
  },
  "pocetak": "2026-11-27T15:00:00+01:00",
  "pokazatelji": [
@@ -81,930 +81,978 @@
  "pokrivenost": [
   {
    "izvor": "RTS",
-   "napomena": "Nije pojedinacno pregledan u vecernjem terminu 01.01. (praznik); oblast pokrivena opstim pretragama.",
+   "napomena": "Vidjen samo naslov preko agregatora naslovi.net; originalni tekst nije otvoren.",
    "oblast": "srbija",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "Tanjug",
-   "napomena": "Nije pojedinacno pregledan u vecernjem terminu 01.01. (praznik); oblast pokrivena opstim pretragama.",
+   "napomena": "Saopstenje SL (uzorak medija).",
    "oblast": "srbija",
-   "stanje": "nije_procitan"
+   "stanje": "procitan"
   },
   {
    "izvor": "Beta",
-   "napomena": "Nije pojedinacno pregledan u vecernjem terminu 01.01. (praznik); oblast pokrivena opstim pretragama.",
+   "napomena": "Procitana preko 021.rs i N1.",
    "oblast": "srbija",
-   "stanje": "nije_procitan"
+   "stanje": "procitan"
   },
   {
    "izvor": "FoNet",
-   "napomena": "Nije pojedinacno pregledan u vecernjem terminu 01.01. (praznik); oblast pokrivena opstim pretragama.",
+   "napomena": "Nije pojedinacno pregledan u jutarnjem terminu 02.01. (praznik, malo novih tekstova); oblast pokrivena pretragama i uzorkom medija o saopstenju SL.",
    "oblast": "srbija",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "N1",
-   "napomena": "Moravski koridor (30.12) i uvid u BIA temu; uneto/dopunjeno.",
+   "napomena": "Saopstenje SL preko Beta (engleska strana).",
    "oblast": "srbija",
    "stanje": "procitan"
   },
   {
    "izvor": "Nova",
-   "napomena": "Procitan tekst Aleksic/NPS (29.12) - vec star za unos kao novo; novijeg politickog teksta nije nadjeno.",
+   "napomena": "Srdanovic o roku za vladu (31.12).",
    "oblast": "srbija",
-   "stanje": "prazan"
+   "stanje": "procitan"
   },
   {
    "izvor": "Danas",
-   "napomena": "Nije pojedinacno pregledan u vecernjem terminu 01.01. (praznik); oblast pokrivena opstim pretragama.",
+   "napomena": "Nije pojedinacno pregledan u jutarnjem terminu 02.01. (praznik, malo novih tekstova); oblast pokrivena pretragama i uzorkom medija o saopstenju SL.",
    "oblast": "srbija",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "Radar",
-   "napomena": "Nije pojedinacno pregledan u vecernjem terminu 01.01. (praznik); oblast pokrivena opstim pretragama.",
+   "napomena": "Nije pojedinacno pregledan u jutarnjem terminu 02.01. (praznik, malo novih tekstova); oblast pokrivena pretragama i uzorkom medija o saopstenju SL.",
    "oblast": "srbija",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "Vreme",
-   "napomena": "Nije pojedinacno pregledan u vecernjem terminu 01.01. (praznik); oblast pokrivena opstim pretragama.",
+   "napomena": "Nije pojedinacno pregledan u jutarnjem terminu 02.01. (praznik, malo novih tekstova); oblast pokrivena pretragama i uzorkom medija o saopstenju SL.",
    "oblast": "srbija",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "Politika",
-   "napomena": "Nije pojedinacno pregledan u vecernjem terminu 01.01. (praznik); oblast pokrivena opstim pretragama.",
+   "napomena": "Nije pojedinacno pregledan u jutarnjem terminu 02.01. (praznik, malo novih tekstova); oblast pokrivena pretragama i uzorkom medija o saopstenju SL.",
    "oblast": "srbija",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "Vecernje novosti",
-   "napomena": "Sajt odbio automatsko citanje (pet clanaka sa naslovne od 31.12-01.01: Baric, Moravski koridor, BIA, kineski ambasador). Naslovi su vidjeni samo u spisku, clanci nisu procitani pa nisu uneti.",
+   "napomena": "Nije pojedinacno pregledan u jutarnjem terminu 02.01. (praznik, malo novih tekstova); oblast pokrivena pretragama i uzorkom medija o saopstenju SL.",
    "oblast": "srbija",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "NIN",
-   "napomena": "Nije pojedinacno pregledan u vecernjem terminu 01.01. (praznik); oblast pokrivena opstim pretragama.",
+   "napomena": "Nije pojedinacno pregledan u jutarnjem terminu 02.01. (praznik, malo novih tekstova); oblast pokrivena pretragama i uzorkom medija o saopstenju SL.",
    "oblast": "srbija",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "Blic",
-   "napomena": "Nije pojedinacno pregledan u vecernjem terminu 01.01. (praznik); oblast pokrivena opstim pretragama.",
+   "napomena": "Nije pojedinacno pregledan u jutarnjem terminu 02.01. (praznik, malo novih tekstova); oblast pokrivena pretragama i uzorkom medija o saopstenju SL.",
    "oblast": "srbija",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "B92",
-   "napomena": "Moravski koridor (30.12) - upisano u pokrivanje.",
+   "napomena": "Nije pojedinacno pregledan u jutarnjem terminu 02.01. (praznik, malo novih tekstova); oblast pokrivena pretragama i uzorkom medija o saopstenju SL.",
    "oblast": "srbija",
-   "stanje": "procitan"
+   "stanje": "nije_procitan"
   },
   {
    "izvor": "Kurir",
-   "napomena": "Emisija o BIA (30.12) upisana u pokrivanje; tekst o mandataru (23.12) procitan, star.",
+   "napomena": "Analiza o formiranju vlade; unet zapis.",
    "oblast": "srbija",
    "stanje": "procitan"
   },
   {
    "izvor": "Informer",
-   "napomena": "Nije pojedinacno pregledan u vecernjem terminu 01.01. (praznik); oblast pokrivena opstim pretragama.",
+   "napomena": "Pretraga dala samo tekstove od 29.12. i ranije (vec u listi); novijeg nije nadjeno.",
    "oblast": "srbija",
-   "stanje": "nije_procitan"
+   "stanje": "prazan"
   },
   {
    "izvor": "Euronews Srbija",
-   "napomena": "Nije pojedinacno pregledan u vecernjem terminu 01.01. (praznik); oblast pokrivena opstim pretragama.",
+   "napomena": "Vidjen samo naslov preko agregatora naslovi.net; originalni tekst nije otvoren.",
    "oblast": "srbija",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "BIRN / Balkan Insight",
-   "napomena": "Nije pojedinacno pregledan u vecernjem terminu 01.01. (praznik); oblast pokrivena opstim pretragama.",
+   "napomena": "Nije pojedinacno pregledan u jutarnjem terminu 02.01. (praznik, malo novih tekstova); oblast pokrivena pretragama i uzorkom medija o saopstenju SL.",
    "oblast": "srbija",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "KRIK",
-   "napomena": "Nije pojedinacno pregledan u vecernjem terminu 01.01. (praznik); oblast pokrivena opstim pretragama.",
+   "napomena": "Nije pojedinacno pregledan u jutarnjem terminu 02.01. (praznik, malo novih tekstova); oblast pokrivena pretragama i uzorkom medija o saopstenju SL.",
    "oblast": "srbija",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "CINS",
-   "napomena": "Nije pojedinacno pregledan u vecernjem terminu 01.01. (praznik); oblast pokrivena opstim pretragama.",
+   "napomena": "Nije pojedinacno pregledan u jutarnjem terminu 02.01. (praznik, malo novih tekstova); oblast pokrivena pretragama i uzorkom medija o saopstenju SL.",
    "oblast": "srbija",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "Insajder",
-   "napomena": "Nije pojedinacno pregledan u vecernjem terminu 01.01. (praznik); oblast pokrivena opstim pretragama.",
+   "napomena": "Nije pojedinacno pregledan u jutarnjem terminu 02.01. (praznik, malo novih tekstova); oblast pokrivena pretragama i uzorkom medija o saopstenju SL.",
    "oblast": "srbija",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "BBC na srpskom",
-   "napomena": "Nije pojedinacno pregledan u vecernjem terminu 01.01. (praznik); oblast pokrivena opstim pretragama.",
+   "napomena": "Nije pojedinacno pregledan u jutarnjem terminu 02.01. (praznik, malo novih tekstova); oblast pokrivena pretragama i uzorkom medija o saopstenju SL.",
    "oblast": "srbija",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "Radio Slobodna Evropa",
-   "napomena": "Nije pojedinacno pregledan u vecernjem terminu 01.01. (praznik); oblast pokrivena opstim pretragama.",
+   "napomena": "Nije pojedinacno pregledan u jutarnjem terminu 02.01. (praznik, malo novih tekstova); oblast pokrivena pretragama i uzorkom medija o saopstenju SL.",
    "oblast": "srbija",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "021.rs",
-   "napomena": "Moravski koridor (30.12) i zahtev za ukidanje BIA (29.12) - upisano u pokrivanje.",
+   "napomena": "Saopstenje SL (Beta); unet zapis.",
    "oblast": "srbija",
    "stanje": "procitan"
   },
   {
    "izvor": "Istinomer",
-   "napomena": "Nije pojedinacno pregledan u vecernjem terminu 01.01. (praznik); oblast pokrivena opstim pretragama.",
+   "napomena": "Nije pojedinacno pregledan u jutarnjem terminu 02.01. (praznik, malo novih tekstova); oblast pokrivena pretragama i uzorkom medija o saopstenju SL.",
    "oblast": "srbija",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "TV Pink",
-   "napomena": "Nije pojedinacno pregledan u vecernjem terminu 01.01. (praznik); oblast pokrivena opstim pretragama.",
+   "napomena": "Nije pojedinacno pregledan u jutarnjem terminu 02.01. (praznik, malo novih tekstova); oblast pokrivena pretragama i uzorkom medija o saopstenju SL.",
    "oblast": "srbija",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "Prva",
-   "napomena": "Nije pojedinacno pregledan u vecernjem terminu 01.01. (praznik); oblast pokrivena opstim pretragama.",
+   "napomena": "Nije pojedinacno pregledan u jutarnjem terminu 02.01. (praznik, malo novih tekstova); oblast pokrivena pretragama i uzorkom medija o saopstenju SL.",
    "oblast": "srbija",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "Happy",
-   "napomena": "Nije pojedinacno pregledan u vecernjem terminu 01.01. (praznik); oblast pokrivena opstim pretragama.",
+   "napomena": "Nije pojedinacno pregledan u jutarnjem terminu 02.01. (praznik, malo novih tekstova); oblast pokrivena pretragama i uzorkom medija o saopstenju SL.",
    "oblast": "srbija",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "Alo",
-   "napomena": "Nije pojedinacno pregledan u vecernjem terminu 01.01. (praznik); oblast pokrivena opstim pretragama.",
+   "napomena": "Nije pojedinacno pregledan u jutarnjem terminu 02.01. (praznik, malo novih tekstova); oblast pokrivena pretragama i uzorkom medija o saopstenju SL.",
    "oblast": "srbija",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "Telegraf",
-   "napomena": "Nije pojedinacno pregledan u vecernjem terminu 01.01. (praznik); oblast pokrivena opstim pretragama.",
+   "napomena": "Saopstenje SL (uzorak medija).",
    "oblast": "srbija",
-   "stanje": "nije_procitan"
+   "stanje": "procitan"
   },
   {
    "izvor": "Vlada Srbije",
-   "napomena": "Nije pojedinacno pregledan u vecernjem terminu 01.01. (praznik); oblast pokrivena opstim pretragama.",
+   "napomena": "Nije pojedinacno pregledan u jutarnjem terminu 02.01. (praznik, malo novih tekstova); oblast pokrivena pretragama i uzorkom medija o saopstenju SL.",
    "oblast": "srbija",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "Predsednik Republike",
-   "napomena": "Nije pojedinacno pregledan u vecernjem terminu 01.01. (praznik); oblast pokrivena opstim pretragama.",
+   "napomena": "Nije pojedinacno pregledan u jutarnjem terminu 02.01. (praznik, malo novih tekstova); oblast pokrivena pretragama i uzorkom medija o saopstenju SL.",
    "oblast": "srbija",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "Narodna skupstina",
-   "napomena": "Nije pojedinacno pregledan u vecernjem terminu 01.01. (praznik); oblast pokrivena opstim pretragama.",
+   "napomena": "Nije pojedinacno pregledan u jutarnjem terminu 02.01. (praznik, malo novih tekstova); oblast pokrivena pretragama i uzorkom medija o saopstenju SL.",
    "oblast": "srbija",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "RIK",
-   "napomena": "Nije pojedinacno pregledan u vecernjem terminu 01.01. (praznik); oblast pokrivena opstim pretragama.",
+   "napomena": "Nije pojedinacno pregledan u jutarnjem terminu 02.01. (praznik, malo novih tekstova); oblast pokrivena pretragama i uzorkom medija o saopstenju SL.",
    "oblast": "srbija",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "Reuters",
-   "napomena": "Nije pojedinacno pregledan u vecernjem terminu 01.01. (praznik); oblast pokrivena opstim pretragama.",
+   "napomena": "Nije pojedinacno pregledan 02.01; glavne teme (Iran, Ukrajina) pokrivene preko drugih izvora.",
    "oblast": "svet",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "AP",
-   "napomena": "Nije pojedinacno pregledan u vecernjem terminu 01.01. (praznik); oblast pokrivena opstim pretragama.",
+   "napomena": "Nije pojedinacno pregledan 02.01; glavne teme (Iran, Ukrajina) pokrivene preko drugih izvora.",
    "oblast": "svet",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "AFP",
-   "napomena": "Nije pojedinacno pregledan u vecernjem terminu 01.01. (praznik); oblast pokrivena opstim pretragama.",
+   "napomena": "Preko Euronews (AFP naveden kao izvor).",
    "oblast": "svet",
-   "stanje": "nije_procitan"
+   "stanje": "procitan"
   },
   {
    "izvor": "BBC News",
-   "napomena": "Nije pojedinacno pregledan u vecernjem terminu 01.01. (praznik); oblast pokrivena opstim pretragama.",
+   "napomena": "Nije pojedinacno pregledan 02.01; glavne teme (Iran, Ukrajina) pokrivene preko drugih izvora.",
    "oblast": "svet",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "Deutsche Welle",
-   "napomena": "Nije pojedinacno pregledan u vecernjem terminu 01.01. (praznik); oblast pokrivena opstim pretragama.",
+   "napomena": "Nije pojedinacno pregledan 02.01; glavne teme (Iran, Ukrajina) pokrivene preko drugih izvora.",
    "oblast": "svet",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "France 24",
-   "napomena": "Nije pojedinacno pregledan u vecernjem terminu 01.01. (praznik); oblast pokrivena opstim pretragama.",
+   "napomena": "Sajt odbija automatsko citanje (robots.txt).",
    "oblast": "svet",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "The Guardian",
-   "napomena": "Nije pojedinacno pregledan u vecernjem terminu 01.01. (praznik); oblast pokrivena opstim pretragama.",
+   "napomena": "Nije pojedinacno pregledan 02.01; glavne teme (Iran, Ukrajina) pokrivene preko drugih izvora.",
    "oblast": "svet",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "Wall Street Journal",
-   "napomena": "Nije pojedinacno pregledan u vecernjem terminu 01.01. (praznik); oblast pokrivena opstim pretragama.",
+   "napomena": "Nije pojedinacno pregledan 02.01; glavne teme (Iran, Ukrajina) pokrivene preko drugih izvora.",
    "oblast": "svet",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "Fox News",
-   "napomena": "Nije pojedinacno pregledan u vecernjem terminu 01.01. (praznik); oblast pokrivena opstim pretragama.",
+   "napomena": "Udari na Iran; tekst delimicno procitan.",
    "oblast": "svet",
-   "stanje": "nije_procitan"
+   "stanje": "procitan"
   },
   {
    "izvor": "Politico Europe",
-   "napomena": "Nije pojedinacno pregledan u vecernjem terminu 01.01. (praznik); oblast pokrivena opstim pretragama.",
+   "napomena": "Nije pojedinacno pregledan 02.01; glavne teme (Iran, Ukrajina) pokrivene preko drugih izvora.",
    "oblast": "svet",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "Euronews",
-   "napomena": "Nije pojedinacno pregledan u vecernjem terminu 01.01. (praznik); oblast pokrivena opstim pretragama.",
+   "napomena": "ISW bilans 2026.",
    "oblast": "svet",
-   "stanje": "nije_procitan"
+   "stanje": "procitan"
   },
   {
    "izvor": "Al Jazeera English",
-   "napomena": "Nije pojedinacno pregledan u vecernjem terminu 01.01. (praznik); oblast pokrivena opstim pretragama.",
+   "napomena": "Iranski odgovor na udare.",
    "oblast": "svet",
-   "stanje": "nije_procitan"
+   "stanje": "procitan"
   },
   {
    "izvor": "Xinhua",
-   "napomena": "Nije pojedinacno pregledan u vecernjem terminu 01.01. (praznik); oblast pokrivena opstim pretragama.",
+   "napomena": "Nije pojedinacno pregledan 02.01; glavne teme (Iran, Ukrajina) pokrivene preko drugih izvora.",
    "oblast": "svet",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "TASS",
-   "napomena": "Nije pojedinacno pregledan u vecernjem terminu 01.01. (praznik); oblast pokrivena opstim pretragama.",
+   "napomena": "Kraj primirja i zahtev Irana za sednicu SB UN.",
    "oblast": "svet",
-   "stanje": "nije_procitan"
+   "stanje": "procitan"
   },
   {
    "izvor": "ISW",
-   "napomena": "Nije pojedinacno pregledan u vecernjem terminu 01.01. (praznik); oblast pokrivena opstim pretragama.",
+   "napomena": "Preko Euronews i Ukraine Today (prognoza za 2027).",
    "oblast": "geopolitika",
-   "stanje": "nije_procitan"
+   "stanje": "procitan"
   },
   {
    "izvor": "Chatham House",
-   "napomena": "Nije pojedinacno pregledan u vecernjem terminu 01.01. (praznik); oblast pokrivena opstim pretragama.",
+   "napomena": "Nije pojedinacno pregledan 02.01; glavne teme (Iran, Ukrajina) pokrivene preko drugih izvora.",
    "oblast": "geopolitika",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "CSIS",
-   "napomena": "Nije pojedinacno pregledan u vecernjem terminu 01.01. (praznik); oblast pokrivena opstim pretragama.",
+   "napomena": "Nije pojedinacno pregledan 02.01; glavne teme (Iran, Ukrajina) pokrivene preko drugih izvora.",
    "oblast": "geopolitika",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "ECFR",
-   "napomena": "Nije pojedinacno pregledan u vecernjem terminu 01.01. (praznik); oblast pokrivena opstim pretragama.",
+   "napomena": "Nije pojedinacno pregledan 02.01; glavne teme (Iran, Ukrajina) pokrivene preko drugih izvora.",
    "oblast": "geopolitika",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "Carnegie Endowment",
-   "napomena": "Nije pojedinacno pregledan u vecernjem terminu 01.01. (praznik); oblast pokrivena opstim pretragama.",
+   "napomena": "Nije pojedinacno pregledan 02.01; glavne teme (Iran, Ukrajina) pokrivene preko drugih izvora.",
    "oblast": "geopolitika",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "IISS",
-   "napomena": "Nije pojedinacno pregledan u vecernjem terminu 01.01. (praznik); oblast pokrivena opstim pretragama.",
+   "napomena": "Nije pojedinacno pregledan 02.01; glavne teme (Iran, Ukrajina) pokrivene preko drugih izvora.",
    "oblast": "geopolitika",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "Security Council Report",
-   "napomena": "Nije pojedinacno pregledan u vecernjem terminu 01.01. (praznik); oblast pokrivena opstim pretragama.",
+   "napomena": "Nije pojedinacno pregledan 02.01; glavne teme (Iran, Ukrajina) pokrivene preko drugih izvora.",
    "oblast": "geopolitika",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "Foreign Affairs",
-   "napomena": "Nije pojedinacno pregledan u vecernjem terminu 01.01. (praznik); oblast pokrivena opstim pretragama.",
+   "napomena": "Nije pojedinacno pregledan 02.01; glavne teme (Iran, Ukrajina) pokrivene preko drugih izvora.",
    "oblast": "geopolitika",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "Foreign Policy",
-   "napomena": "Nije pojedinacno pregledan u vecernjem terminu 01.01. (praznik); oblast pokrivena opstim pretragama.",
+   "napomena": "Nije pojedinacno pregledan 02.01; glavne teme (Iran, Ukrajina) pokrivene preko drugih izvora.",
    "oblast": "geopolitika",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "War on the Rocks",
-   "napomena": "Nije pojedinacno pregledan u vecernjem terminu 01.01. (praznik); oblast pokrivena opstim pretragama.",
+   "napomena": "Nije pojedinacno pregledan 02.01; glavne teme (Iran, Ukrajina) pokrivene preko drugih izvora.",
    "oblast": "geopolitika",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "Responsible Statecraft",
-   "napomena": "Nije pojedinacno pregledan u vecernjem terminu 01.01. (praznik); oblast pokrivena opstim pretragama.",
+   "napomena": "Nije pojedinacno pregledan 02.01; glavne teme (Iran, Ukrajina) pokrivene preko drugih izvora.",
    "oblast": "geopolitika",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "The Diplomat",
-   "napomena": "Nije pojedinacno pregledan u vecernjem terminu 01.01. (praznik); oblast pokrivena opstim pretragama.",
+   "napomena": "Nije pojedinacno pregledan 02.01; glavne teme (Iran, Ukrajina) pokrivene preko drugih izvora.",
    "oblast": "geopolitika",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "European Western Balkans",
-   "napomena": "Nije pojedinacno pregledan u vecernjem terminu 01.01. (praznik); oblast pokrivena opstim pretragama.",
+   "napomena": "Nije pojedinacno pregledan 02.01; glavne teme (Iran, Ukrajina) pokrivene preko drugih izvora.",
    "oblast": "geopolitika",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "Al Jazeera Balkans",
-   "napomena": "Nije pojedinacno pregledan u vecernjem terminu 01.01. (praznik); oblast pokrivena opstim pretragama.",
+   "napomena": "Nije pojedinacno pregledan 02.01; glavne teme (Iran, Ukrajina) pokrivene preko drugih izvora.",
    "oblast": "geopolitika",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "NBS",
-   "napomena": "Nije pojedinacno pregledan u vecernjem terminu 01.01. (praznik); oblast pokrivena opstim pretragama.",
+   "napomena": "Praznik 1-2.1: nova kursna lista nije formirana; kursevi i pokazatelji preneti bez izmene.",
    "oblast": "ekonomija",
-   "stanje": "nije_procitan"
+   "stanje": "prazan"
   },
   {
    "izvor": "RZS",
-   "napomena": "Nije pojedinacno pregledan u vecernjem terminu 01.01. (praznik); oblast pokrivena opstim pretragama.",
+   "napomena": "Nije pojedinacno pregledan 02.01. (praznik); oblast pokrivena pretragama o nafti, gorivu i papiru.",
    "oblast": "ekonomija",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "Ministarstvo finansija",
-   "napomena": "Nije pojedinacno pregledan u vecernjem terminu 01.01. (praznik); oblast pokrivena opstim pretragama.",
+   "napomena": "Nije pojedinacno pregledan 02.01. (praznik); oblast pokrivena pretragama o nafti, gorivu i papiru.",
    "oblast": "ekonomija",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "Fiskalni savet",
-   "napomena": "Nije pojedinacno pregledan u vecernjem terminu 01.01. (praznik); oblast pokrivena opstim pretragama.",
+   "napomena": "Nije pojedinacno pregledan 02.01. (praznik); oblast pokrivena pretragama o nafti, gorivu i papiru.",
    "oblast": "ekonomija",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "ECB",
-   "napomena": "Nije pojedinacno pregledan u vecernjem terminu 01.01. (praznik); oblast pokrivena opstim pretragama.",
+   "napomena": "Nije pojedinacno pregledan 02.01. (praznik); oblast pokrivena pretragama o nafti, gorivu i papiru.",
    "oblast": "ekonomija",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "Eurostat",
-   "napomena": "Nije pojedinacno pregledan u vecernjem terminu 01.01. (praznik); oblast pokrivena opstim pretragama.",
+   "napomena": "Nije pojedinacno pregledan 02.01. (praznik); oblast pokrivena pretragama o nafti, gorivu i papiru.",
    "oblast": "ekonomija",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "Fed",
-   "napomena": "Nije pojedinacno pregledan u vecernjem terminu 01.01. (praznik); oblast pokrivena opstim pretragama.",
+   "napomena": "Nije pojedinacno pregledan 02.01. (praznik); oblast pokrivena pretragama o nafti, gorivu i papiru.",
    "oblast": "ekonomija",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "BLS",
-   "napomena": "Nije pojedinacno pregledan u vecernjem terminu 01.01. (praznik); oblast pokrivena opstim pretragama.",
+   "napomena": "Nije pojedinacno pregledan 02.01. (praznik); oblast pokrivena pretragama o nafti, gorivu i papiru.",
    "oblast": "ekonomija",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "BEA",
-   "napomena": "Nije pojedinacno pregledan u vecernjem terminu 01.01. (praznik); oblast pokrivena opstim pretragama.",
+   "napomena": "Nije pojedinacno pregledan 02.01. (praznik); oblast pokrivena pretragama o nafti, gorivu i papiru.",
    "oblast": "ekonomija",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "MMF",
-   "napomena": "Nije pojedinacno pregledan u vecernjem terminu 01.01. (praznik); oblast pokrivena opstim pretragama.",
+   "napomena": "Nije pojedinacno pregledan 02.01. (praznik); oblast pokrivena pretragama o nafti, gorivu i papiru.",
    "oblast": "ekonomija",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "Svetska banka",
-   "napomena": "Nije pojedinacno pregledan u vecernjem terminu 01.01. (praznik); oblast pokrivena opstim pretragama.",
+   "napomena": "Nije pojedinacno pregledan 02.01. (praznik); oblast pokrivena pretragama o nafti, gorivu i papiru.",
    "oblast": "ekonomija",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "IEA",
-   "napomena": "Nije pojedinacno pregledan u vecernjem terminu 01.01. (praznik); oblast pokrivena opstim pretragama.",
+   "napomena": "Nije pojedinacno pregledan 02.01. (praznik); oblast pokrivena pretragama o nafti, gorivu i papiru.",
    "oblast": "ekonomija",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "EIA",
-   "napomena": "Nije pojedinacno pregledan u vecernjem terminu 01.01. (praznik); oblast pokrivena opstim pretragama.",
+   "napomena": "Nije pojedinacno pregledan 02.01. (praznik); oblast pokrivena pretragama o nafti, gorivu i papiru.",
    "oblast": "ekonomija",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "OPEC",
-   "napomena": "Nije pojedinacno pregledan u vecernjem terminu 01.01. (praznik); oblast pokrivena opstim pretragama.",
+   "napomena": "Nije pojedinacno pregledan 02.01. (praznik); oblast pokrivena pretragama o nafti, gorivu i papiru.",
    "oblast": "ekonomija",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "Reuters Business",
-   "napomena": "Nije pojedinacno pregledan u vecernjem terminu 01.01. (praznik); oblast pokrivena opstim pretragama.",
+   "napomena": "Nije pojedinacno pregledan; cena nafte procitana preko The National i Seoul Economic Daily.",
    "oblast": "ekonomija",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "Financial Times",
-   "napomena": "Nije pojedinacno pregledan u vecernjem terminu 01.01. (praznik); oblast pokrivena opstim pretragama.",
+   "napomena": "Nije pojedinacno pregledan 02.01. (praznik); oblast pokrivena pretragama o nafti, gorivu i papiru.",
    "oblast": "ekonomija",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "Biznis.rs",
-   "napomena": "Nije pojedinacno pregledan u vecernjem terminu 01.01. (praznik); oblast pokrivena opstim pretragama.",
+   "napomena": "Nije pojedinacno pregledan 02.01. (praznik); oblast pokrivena pretragama o nafti, gorivu i papiru.",
    "oblast": "ekonomija",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "Nova ekonomija",
-   "napomena": "Nije pojedinacno pregledan u vecernjem terminu 01.01. (praznik); oblast pokrivena opstim pretragama.",
+   "napomena": "Nije pojedinacno pregledan 02.01. (praznik); oblast pokrivena pretragama o nafti, gorivu i papiru.",
    "oblast": "ekonomija",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "eKapija",
-   "napomena": "Nije pojedinacno pregledan u vecernjem terminu 01.01. (praznik); oblast pokrivena opstim pretragama.",
+   "napomena": "Nije pojedinacno pregledan 02.01. (praznik); oblast pokrivena pretragama o nafti, gorivu i papiru.",
    "oblast": "ekonomija",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "Bloomberg Adria",
-   "napomena": "Nije pojedinacno pregledan u vecernjem terminu 01.01. (praznik); oblast pokrivena opstim pretragama.",
+   "napomena": "Bloomberg clanak o Iranu sajt odbija (robots.txt).",
    "oblast": "ekonomija",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "Fastmarkets (papir i celuloza)",
-   "napomena": "Nije pojedinacno pregledan u vecernjem terminu 01.01. (praznik); oblast pokrivena opstim pretragama.",
+   "napomena": "Nije pojedinacno pregledan 02.01. (praznik); oblast pokrivena pretragama o nafti, gorivu i papiru.",
    "oblast": "ekonomija",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "EUWID Pulp and Paper",
-   "napomena": "Nije pojedinacno pregledan u vecernjem terminu 01.01. (praznik); oblast pokrivena opstim pretragama.",
+   "napomena": "Nije pojedinacno pregledan 02.01. (praznik); oblast pokrivena pretragama o nafti, gorivu i papiru.",
    "oblast": "ekonomija",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "PrintWeek",
-   "napomena": "Nije pojedinacno pregledan u vecernjem terminu 01.01. (praznik); oblast pokrivena opstim pretragama.",
+   "napomena": "Nije pojedinacno pregledan 02.01. (praznik); oblast pokrivena pretragama o nafti, gorivu i papiru.",
    "oblast": "ekonomija",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "Lonely Planet",
-   "napomena": "Nije pojedinacno pregledan u vecernjem terminu 01.01. (praznik); oblast pokrivena opstim pretragama.",
+   "napomena": "Nije pojedinacno pregledan 02.01; oblast pokrivena pretragama 'where to go in February 2027'.",
    "oblast": "putovanja",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "Conde Nast Traveler",
-   "napomena": "Nije pojedinacno pregledan u vecernjem terminu 01.01. (praznik); oblast pokrivena opstim pretragama.",
+   "napomena": "Nije pojedinacno pregledan 02.01; oblast pokrivena pretragama 'where to go in February 2027'.",
    "oblast": "putovanja",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "National Geographic Travel",
-   "napomena": "Nije pojedinacno pregledan u vecernjem terminu 01.01. (praznik); oblast pokrivena opstim pretragama.",
+   "napomena": "Nije pojedinacno pregledan 02.01; oblast pokrivena pretragama 'where to go in February 2027'.",
    "oblast": "putovanja",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "BBC Travel",
-   "napomena": "Nije pojedinacno pregledan u vecernjem terminu 01.01. (praznik); oblast pokrivena opstim pretragama.",
+   "napomena": "Nije pojedinacno pregledan 02.01; oblast pokrivena pretragama 'where to go in February 2027'.",
    "oblast": "putovanja",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "Guardian Travel",
-   "napomena": "Nije pojedinacno pregledan u vecernjem terminu 01.01. (praznik); oblast pokrivena opstim pretragama.",
+   "napomena": "Nije pojedinacno pregledan 02.01; oblast pokrivena pretragama 'where to go in February 2027'.",
    "oblast": "putovanja",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "Travel + Leisure",
-   "napomena": "Nije pojedinacno pregledan u vecernjem terminu 01.01. (praznik); oblast pokrivena opstim pretragama.",
+   "napomena": "Nije pojedinacno pregledan 02.01; oblast pokrivena pretragama 'where to go in February 2027'.",
    "oblast": "putovanja",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "Atlas Obscura",
-   "napomena": "Nije pojedinacno pregledan u vecernjem terminu 01.01. (praznik); oblast pokrivena opstim pretragama.",
+   "napomena": "Nije pojedinacno pregledan 02.01; oblast pokrivena pretragama 'where to go in February 2027'.",
    "oblast": "putovanja",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "The Points Guy",
-   "napomena": "Nije pojedinacno pregledan u vecernjem terminu 01.01. (praznik); oblast pokrivena opstim pretragama.",
+   "napomena": "Nije pojedinacno pregledan 02.01; oblast pokrivena pretragama 'where to go in February 2027'.",
    "oblast": "putovanja",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "Travel Magazine",
-   "napomena": "Nije pojedinacno pregledan u vecernjem terminu 01.01. (praznik); oblast pokrivena opstim pretragama.",
+   "napomena": "Nije pojedinacno pregledan 02.01; oblast pokrivena pretragama 'where to go in February 2027'.",
    "oblast": "putovanja",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "B92 Putovanja",
-   "napomena": "Nije pojedinacno pregledan u vecernjem terminu 01.01. (praznik); oblast pokrivena opstim pretragama.",
+   "napomena": "Nije pojedinacno pregledan 02.01; oblast pokrivena pretragama 'where to go in February 2027'.",
    "oblast": "putovanja",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "EX-YU Aviation News",
-   "napomena": "Nije pojedinacno pregledan u vecernjem terminu 01.01. (praznik); oblast pokrivena opstim pretragama.",
+   "napomena": "Nije pojedinacno pregledan 02.01; oblast pokrivena pretragama 'where to go in February 2027'.",
    "oblast": "putovanja",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "Tango Six",
-   "napomena": "Nije pojedinacno pregledan u vecernjem terminu 01.01. (praznik); oblast pokrivena opstim pretragama.",
+   "napomena": "Nije pojedinacno pregledan 02.01; oblast pokrivena pretragama 'where to go in February 2027'.",
    "oblast": "putovanja",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "YUTA",
-   "napomena": "Nije pojedinacno pregledan u vecernjem terminu 01.01. (praznik); oblast pokrivena opstim pretragama.",
+   "napomena": "Nije pojedinacno pregledan 02.01; oblast pokrivena pretragama 'where to go in February 2027'.",
    "oblast": "putovanja",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "MSP Srbije - putna upozorenja",
-   "napomena": "Nije pojedinacno pregledan u vecernjem terminu 01.01. (praznik); oblast pokrivena opstim pretragama.",
+   "napomena": "Nije pojedinacno pregledan 02.01; oblast pokrivena pretragama 'where to go in February 2027'.",
    "oblast": "putovanja",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "Jungle Tribe",
-   "napomena": "Nije pojedinacno pregledan u vecernjem terminu 01.01. (praznik); oblast pokrivena opstim pretragama.",
+   "napomena": "Pretraga dala samo PDF programe; ponude su vec u listi.",
    "oblast": "ponude",
-   "stanje": "nije_procitan"
+   "stanje": "prazan"
   },
   {
    "izvor": "GlobeTracker",
-   "napomena": "Nije pojedinacno pregledan u vecernjem terminu 01.01. (praznik); oblast pokrivena opstim pretragama.",
+   "napomena": "Nije pojedinacno pregledan 02.01.",
    "oblast": "ponude",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "Your Way",
-   "napomena": "Nije pojedinacno pregledan u vecernjem terminu 01.01. (praznik); oblast pokrivena opstim pretragama.",
+   "napomena": "Ponude Meksiko, Puket, Indokina i Maldivi bez datuma polaska na listi; Puket i Meksiko vec su u listi.",
    "oblast": "ponude",
-   "stanje": "nije_procitan"
+   "stanje": "prazan"
   },
   {
    "izvor": "Kontiki",
-   "napomena": "Nije pojedinacno pregledan u vecernjem terminu 01.01. (praznik); oblast pokrivena opstim pretragama.",
+   "napomena": "Nije pojedinacno pregledan 02.01.",
    "oblast": "ponude",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "Filip Travel",
-   "napomena": "Nije pojedinacno pregledan u vecernjem terminu 01.01. (praznik); oblast pokrivena opstim pretragama.",
+   "napomena": "Nije pojedinacno pregledan 02.01.",
    "oblast": "ponude",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "Odeon World Travel",
-   "napomena": "Nije pojedinacno pregledan u vecernjem terminu 01.01. (praznik); oblast pokrivena opstim pretragama.",
+   "napomena": "Nije pojedinacno pregledan 02.01.",
    "oblast": "ponude",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "Fantast",
-   "napomena": "Nije pojedinacno pregledan u vecernjem terminu 01.01. (praznik); oblast pokrivena opstim pretragama.",
+   "napomena": "Nije pojedinacno pregledan 02.01.",
    "oblast": "ponude",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "Travelland",
-   "napomena": "Nije pojedinacno pregledan u vecernjem terminu 01.01. (praznik); oblast pokrivena opstim pretragama.",
+   "napomena": "Nije pojedinacno pregledan 02.01.",
    "oblast": "ponude",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "Big Blue",
-   "napomena": "Nije pojedinacno pregledan u vecernjem terminu 01.01. (praznik); oblast pokrivena opstim pretragama.",
+   "napomena": "Nije pojedinacno pregledan 02.01.",
    "oblast": "ponude",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "Argus Tours",
-   "napomena": "Nije pojedinacno pregledan u vecernjem terminu 01.01. (praznik); oblast pokrivena opstim pretragama.",
+   "napomena": "Na naslovnoj nema egzoticnih ponuda, samo Evropa i Mediteran.",
    "oblast": "ponude",
-   "stanje": "nije_procitan"
+   "stanje": "prazan"
   },
   {
    "izvor": "Ponte Travel",
-   "napomena": "Nije pojedinacno pregledan u vecernjem terminu 01.01. (praznik); oblast pokrivena opstim pretragama.",
+   "napomena": "Nije pojedinacno pregledan 02.01.",
    "oblast": "ponude",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "Robinson Adventure Team",
-   "napomena": "Nije pojedinacno pregledan u vecernjem terminu 01.01. (praznik); oblast pokrivena opstim pretragama.",
+   "napomena": "Nije pojedinacno pregledan 02.01.",
    "oblast": "ponude",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "1A Travel",
-   "napomena": "Nije pojedinacno pregledan u vecernjem terminu 01.01. (praznik); oblast pokrivena opstim pretragama.",
+   "napomena": "Nije pojedinacno pregledan 02.01.",
    "oblast": "ponude",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "Viva Travel",
-   "napomena": "Nije pojedinacno pregledan u vecernjem terminu 01.01. (praznik); oblast pokrivena opstim pretragama.",
+   "napomena": "Nije pojedinacno pregledan 02.01.",
    "oblast": "ponude",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "Dreamland",
-   "napomena": "Nije pojedinacno pregledan u vecernjem terminu 01.01. (praznik); oblast pokrivena opstim pretragama.",
+   "napomena": "Strana zimskih putovanja ima samo evropske gradove; strana dalekih destinacija nije mogla da se otvori (dozvola nije odobrena).",
    "oblast": "ponude",
-   "stanje": "nije_procitan"
+   "stanje": "prazan"
   },
   {
    "izvor": "Manga Trip",
-   "napomena": "Nije pojedinacno pregledan u vecernjem terminu 01.01. (praznik); oblast pokrivena opstim pretragama.",
+   "napomena": "Nije pojedinacno pregledan 02.01.",
    "oblast": "ponude",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "Air Serbia",
-   "napomena": "Nije pojedinacno pregledan u vecernjem terminu 01.01. (praznik); oblast pokrivena opstim pretragama.",
+   "napomena": "Nije pojedinacno pregledan 02.01.",
    "oblast": "ponude",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "Turkish Airlines",
-   "napomena": "Nije pojedinacno pregledan u vecernjem terminu 01.01. (praznik); oblast pokrivena opstim pretragama.",
+   "napomena": "Nije pojedinacno pregledan 02.01.",
    "oblast": "ponude",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "Qatar Airways",
-   "napomena": "Nije pojedinacno pregledan u vecernjem terminu 01.01. (praznik); oblast pokrivena opstim pretragama.",
+   "napomena": "Nije pojedinacno pregledan 02.01.",
    "oblast": "ponude",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "Emirates",
-   "napomena": "Nije pojedinacno pregledan u vecernjem terminu 01.01. (praznik); oblast pokrivena opstim pretragama.",
+   "napomena": "Nije pojedinacno pregledan 02.01.",
    "oblast": "ponude",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "flydubai",
-   "napomena": "Nije pojedinacno pregledan u vecernjem terminu 01.01. (praznik); oblast pokrivena opstim pretragama.",
+   "napomena": "Nije pojedinacno pregledan 02.01.",
    "oblast": "ponude",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "Etihad",
-   "napomena": "Nije pojedinacno pregledan u vecernjem terminu 01.01. (praznik); oblast pokrivena opstim pretragama.",
+   "napomena": "Nije pojedinacno pregledan 02.01.",
    "oblast": "ponude",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "Wizz Air",
-   "napomena": "Nije pojedinacno pregledan u vecernjem terminu 01.01. (praznik); oblast pokrivena opstim pretragama.",
+   "napomena": "Nije pojedinacno pregledan 02.01.",
    "oblast": "ponude",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "Harvard Business Review",
-   "napomena": "Nije pojedinacno pregledan u vecernjem terminu 01.01. (praznik); oblast pokrivena opstim pretragama.",
+   "napomena": "Nije pojedinacno pregledan 02.01; pregledani Huberman Lab, The Diary of a CEO, Coaching for Leaders i PON.",
    "oblast": "razvoj",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "McKinsey Insights",
-   "napomena": "Nije pojedinacno pregledan u vecernjem terminu 01.01. (praznik); oblast pokrivena opstim pretragama.",
+   "napomena": "Nije pojedinacno pregledan 02.01; pregledani Huberman Lab, The Diary of a CEO, Coaching for Leaders i PON.",
    "oblast": "razvoj",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "MIT Sloan Management Review",
-   "napomena": "Nije pojedinacno pregledan u vecernjem terminu 01.01. (praznik); oblast pokrivena opstim pretragama.",
+   "napomena": "Nije pojedinacno pregledan 02.01; pregledani Huberman Lab, The Diary of a CEO, Coaching for Leaders i PON.",
    "oblast": "razvoj",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "Knowledge at Wharton",
-   "napomena": "Nije pojedinacno pregledan u vecernjem terminu 01.01. (praznik); oblast pokrivena opstim pretragama.",
+   "napomena": "Nije pojedinacno pregledan 02.01; pregledani Huberman Lab, The Diary of a CEO, Coaching for Leaders i PON.",
    "oblast": "razvoj",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "Stanford GSB Insights",
-   "napomena": "Nije pojedinacno pregledan u vecernjem terminu 01.01. (praznik); oblast pokrivena opstim pretragama.",
+   "napomena": "Nije pojedinacno pregledan 02.01; pregledani Huberman Lab, The Diary of a CEO, Coaching for Leaders i PON.",
    "oblast": "razvoj",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "Behavioral Scientist",
-   "napomena": "Nije pojedinacno pregledan u vecernjem terminu 01.01. (praznik); oblast pokrivena opstim pretragama.",
+   "napomena": "Nije pojedinacno pregledan 02.01; pregledani Huberman Lab, The Diary of a CEO, Coaching for Leaders i PON.",
    "oblast": "razvoj",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "Greater Good",
-   "napomena": "Nije pojedinacno pregledan u vecernjem terminu 01.01. (praznik); oblast pokrivena opstim pretragama.",
+   "napomena": "Nije pojedinacno pregledan 02.01; pregledani Huberman Lab, The Diary of a CEO, Coaching for Leaders i PON.",
    "oblast": "razvoj",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "Farnam Street",
-   "napomena": "Nije pojedinacno pregledan u vecernjem terminu 01.01. (praznik); oblast pokrivena opstim pretragama.",
+   "napomena": "Nije pojedinacno pregledan 02.01; pregledani Huberman Lab, The Diary of a CEO, Coaching for Leaders i PON.",
    "oblast": "razvoj",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "James Clear",
-   "napomena": "Nije pojedinacno pregledan u vecernjem terminu 01.01. (praznik); oblast pokrivena opstim pretragama.",
+   "napomena": "Nije pojedinacno pregledan 02.01; pregledani Huberman Lab, The Diary of a CEO, Coaching for Leaders i PON.",
    "oblast": "razvoj",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "Cal Newport",
-   "napomena": "Nije pojedinacno pregledan u vecernjem terminu 01.01. (praznik); oblast pokrivena opstim pretragama.",
+   "napomena": "Nije pojedinacno pregledan 02.01; pregledani Huberman Lab, The Diary of a CEO, Coaching for Leaders i PON.",
    "oblast": "razvoj",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "Big Think",
-   "napomena": "Nije pojedinacno pregledan u vecernjem terminu 01.01. (praznik); oblast pokrivena opstim pretragama.",
+   "napomena": "Nije pojedinacno pregledan 02.01; pregledani Huberman Lab, The Diary of a CEO, Coaching for Leaders i PON.",
    "oblast": "razvoj",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "Psyche",
-   "napomena": "Nije pojedinacno pregledan u vecernjem terminu 01.01. (praznik); oblast pokrivena opstim pretragama.",
+   "napomena": "Nije pojedinacno pregledan 02.01; pregledani Huberman Lab, The Diary of a CEO, Coaching for Leaders i PON.",
    "oblast": "razvoj",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "Harvard Program on Negotiation",
-   "napomena": "Nije pojedinacno pregledan u vecernjem terminu 01.01. (praznik); oblast pokrivena opstim pretragama.",
+   "napomena": "Dostupne kopije bloga su iz novembra; novih tekstova u poslednjih 30 dana nije nadjeno van vec unetih.",
    "oblast": "komunikacija",
-   "stanje": "nije_procitan"
+   "stanje": "prazan"
   },
   {
    "izvor": "Black Swan Group",
-   "napomena": "Nije pojedinacno pregledan u vecernjem terminu 01.01. (praznik); oblast pokrivena opstim pretragama.",
+   "napomena": "Nije pojedinacno pregledan 02.01; pregledani Huberman Lab, The Diary of a CEO, Coaching for Leaders i PON.",
    "oblast": "komunikacija",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "Kellogg Insight",
-   "napomena": "Nije pojedinacno pregledan u vecernjem terminu 01.01. (praznik); oblast pokrivena opstim pretragama.",
+   "napomena": "Nije pojedinacno pregledan 02.01; pregledani Huberman Lab, The Diary of a CEO, Coaching for Leaders i PON.",
    "oblast": "komunikacija",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "Think Fast Talk Smart (Stanford)",
-   "napomena": "Nije pojedinacno pregledan u vecernjem terminu 01.01. (praznik); oblast pokrivena opstim pretragama.",
+   "napomena": "Nije pojedinacno pregledan 02.01; pregledani Huberman Lab, The Diary of a CEO, Coaching for Leaders i PON.",
    "oblast": "komunikacija",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "Center for Creative Leadership",
-   "napomena": "Nije pojedinacno pregledan u vecernjem terminu 01.01. (praznik); oblast pokrivena opstim pretragama.",
+   "napomena": "Nije pojedinacno pregledan 02.01; pregledani Huberman Lab, The Diary of a CEO, Coaching for Leaders i PON.",
    "oblast": "komunikacija",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "Gallup Workplace",
-   "napomena": "Nije pojedinacno pregledan u vecernjem terminu 01.01. (praznik); oblast pokrivena opstim pretragama.",
+   "napomena": "Nije pojedinacno pregledan 02.01; pregledani Huberman Lab, The Diary of a CEO, Coaching for Leaders i PON.",
    "oblast": "komunikacija",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "First Round Review",
-   "napomena": "Nije pojedinacno pregledan u vecernjem terminu 01.01. (praznik); oblast pokrivena opstim pretragama.",
+   "napomena": "Nije pojedinacno pregledan 02.01; pregledani Huberman Lab, The Diary of a CEO, Coaching for Leaders i PON.",
    "oblast": "komunikacija",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "Radical Candor",
-   "napomena": "Nije pojedinacno pregledan u vecernjem terminu 01.01. (praznik); oblast pokrivena opstim pretragama.",
+   "napomena": "Nije pojedinacno pregledan 02.01; pregledani Huberman Lab, The Diary of a CEO, Coaching for Leaders i PON.",
    "oblast": "komunikacija",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "Admired Leadership",
-   "napomena": "Nije pojedinacno pregledan u vecernjem terminu 01.01. (praznik); oblast pokrivena opstim pretragama.",
+   "napomena": "Nije pojedinacno pregledan 02.01; pregledani Huberman Lab, The Diary of a CEO, Coaching for Leaders i PON.",
    "oblast": "komunikacija",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "Duarte",
-   "napomena": "Nije pojedinacno pregledan u vecernjem terminu 01.01. (praznik); oblast pokrivena opstim pretragama.",
+   "napomena": "Nije pojedinacno pregledan 02.01; pregledani Huberman Lab, The Diary of a CEO, Coaching for Leaders i PON.",
    "oblast": "komunikacija",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "Six Minutes",
-   "napomena": "Nije pojedinacno pregledan u vecernjem terminu 01.01. (praznik); oblast pokrivena opstim pretragama.",
+   "napomena": "Nije pojedinacno pregledan 02.01; pregledani Huberman Lab, The Diary of a CEO, Coaching for Leaders i PON.",
    "oblast": "komunikacija",
    "stanje": "nije_procitan"
   },
   {
    "izvor": "Toastmasters Magazine",
-   "napomena": "Nije pojedinacno pregledan u vecernjem terminu 01.01. (praznik); oblast pokrivena opstim pretragama.",
+   "napomena": "Nije pojedinacno pregledan 02.01; pregledani Huberman Lab, The Diary of a CEO, Coaching for Leaders i PON.",
    "oblast": "komunikacija",
    "stanje": "nije_procitan"
   },
   {
-   "izvor": "UNN",
-   "napomena": "Van registra: pocetak novogodisnjeg primirja (30.12) - dopuna pokrivanja.",
+   "izvor": "Axios (van registra)",
+   "napomena": "Udari na Iran; unet zapis.",
+   "oblast": "geopolitika",
+   "stanje": "procitan"
+  },
+  {
+   "izvor": "Iran International (van registra)",
+   "napomena": "Live blog o udarima.",
+   "oblast": "geopolitika",
+   "stanje": "procitan"
+  },
+  {
+   "izvor": "CNN (van registra)",
+   "napomena": "Sajt odbija automatsko citanje (robots.txt).",
+   "oblast": "geopolitika",
+   "stanje": "nije_procitan"
+  },
+  {
+   "izvor": "Euromaidan Press (van registra)",
+   "napomena": "Kraj primirja; unet zapis.",
    "oblast": "svet",
    "stanje": "procitan"
   },
   {
-   "izvor": "LIGA.net",
-   "napomena": "Van registra: pocetak novogodisnjeg primirja (30.12) - dopuna pokrivanja.",
+   "izvor": "RTE (van registra)",
+   "napomena": "Greska pri ucitavanju (4xx).",
    "oblast": "svet",
+   "stanje": "nije_procitan"
+  },
+  {
+   "izvor": "Kyiv Independent i Ukraine Today (van registra)",
+   "napomena": "Dopuna zapisa o ISW bilansu.",
+   "oblast": "geopolitika",
    "stanje": "procitan"
   },
   {
-   "izvor": "Anadolu Agency",
-   "napomena": "Van registra: primirje na snazi (31.12) - dopuna pokrivanja.",
-   "oblast": "svet",
+   "izvor": "Mondo, Direktno.rs, Srpski ugao (van registra)",
+   "napomena": "Uzorak medija o saopstenju SL.",
+   "oblast": "srbija",
    "stanje": "procitan"
   },
   {
-   "izvor": "London Business School (Think)",
-   "napomena": "Van registra: sedam lekcija za lidere 2027 (15.12) - uneto.",
-   "oblast": "razvoj",
+   "izvor": "The National, Seoul Economic Daily (van registra)",
+   "napomena": "Nafta posle udara na Iran.",
+   "oblast": "ekonomija",
    "stanje": "procitan"
   },
   {
-   "izvor": "Stanford GSB (Think Fast Talk Smart)",
-   "napomena": "Procitan tekst iz juna 2026 - star, nije unet.",
-   "oblast": "komunikacija",
+   "izvor": "Mondo (van registra)",
+   "napomena": "Produzenje smanjenja akciza na gorivo.",
+   "oblast": "ekonomija",
+   "stanje": "procitan"
+  },
+  {
+   "izvor": "Pretrage o papiru i celulozi",
+   "napomena": "Nadjena samo najava Sappi poskupljenja od 10-12 odsto od januara (iz novembra, starija od 3 dana).",
+   "oblast": "ekonomija",
    "stanje": "prazan"
   },
   {
-   "izvor": "Odynovo, NH Hotels",
-   "napomena": "Procitani pregledi za februar 2027 bez datuma objave (Odynovo azuriran 02/2026) - nisu uneti.",
+   "izvor": "Otta, The Edited Traveler, NH Hotels (van registra)",
+   "napomena": "Februar 2027; Otta je vec u listi, ostala dva ponavljaju iste datume ili nemaju datum objave.",
    "oblast": "putovanja",
    "stanje": "prazan"
   },
   {
-   "izvor": "Kurir Biznis",
-   "napomena": "Poskupljenja od Nove godine (26.12) i nove sifre delatnosti (25.12) procitani - stariji od 3 dana, nisu uneti.",
-   "oblast": "ekonomija",
+   "izvor": "Travel Boutique (van registra)",
+   "napomena": "Unete dve ponude (Sri Lanka, Sejseli).",
+   "oblast": "ponude",
+   "stanje": "procitan"
+  },
+  {
+   "izvor": "iTravel (van registra)",
+   "napomena": "Maldivi januar/februar/mart; februar je vec u listi.",
+   "oblast": "ponude",
    "stanje": "prazan"
   },
   {
-   "izvor": "B92 Biz",
-   "napomena": "Nove sifre delatnosti (25.12) procitan - star, nije unet.",
-   "oblast": "ekonomija",
+   "izvor": "The Diary Of A CEO",
+   "napomena": "Uneta epizoda sa Dzoom Dispenzom (1.1).",
+   "oblast": "razvoj",
+   "stanje": "procitan"
+  },
+  {
+   "izvor": "Huberman Lab",
+   "napomena": "Epizoda o fasciji (28.12) vec je u listi; Essentials 31.12. nije otvorena.",
+   "oblast": "razvoj",
+   "stanje": "prazan"
+  },
+  {
+   "izvor": "Coaching for Leaders",
+   "napomena": "Dostupna kopija liste epizoda je od 21.12; novije epizode nisu vidljive.",
+   "oblast": "komunikacija",
    "stanje": "prazan"
   }
  ],
  "rezime": "",
  "tumacenja": [],
- "ukupno": 959
+ "ukupno": 967
 }
